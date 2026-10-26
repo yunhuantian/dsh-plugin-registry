@@ -19,6 +19,7 @@ DSH 插件商店（[dsh-plugin-hub](https://github.com/yunhuantian/dsh-plugin-hu
 | `modpack-builder.dpmidx` | 整合包（kind=1） | 14 | 开发与调试 |
 | `modpack-daily.dpmidx` | 整合包（kind=1） | 13 | 日常增强 |
 | `sources.json` | 入口清单 | — | 一次列出上面全部资源，商店按它批量注册 |
+| `market-index.json` | 官方格式 1 | 116 | 给 DSH 内置「插件 → 发现」页读的索引，只收 npm 上可安装的条目 |
 | `entries/*.json` | 构建输入 | — | 可编辑的源数据；改完跑一下脚本就得到 `.dpmidx` |
 | `verification.json` | 校验结果 | — | 整合包成员的安装可用性验证记录 |
 | `*.json` / `*.md`（根目录） | 可读报告 | — | 统计与分类，给人看的，商店不读 |
@@ -26,6 +27,30 @@ DSH 插件商店（[dsh-plugin-hub](https://github.com/yunhuantian/dsh-plugin-hu
 
 `*.dpmidx` 是二进制格式（DPMIDX），商店读它，人不用直接看。同名 `.json` / `.md`
 是同一份内容的人类可读版，方便提 issue 时对照。
+
+`market-index.json` 是另一套格式：DSH **官方**插件页的「发现」区只认 JSON 索引（format 1），
+条目要写明确切版本和安装源，所以它单独生成、只收发布到 npm 的插件。
+
+---
+
+## 官方「发现」页
+
+DSH 桌面端的「插件 → 发现」默认是空的，需要一条索引地址。填：
+
+```
+https://raw.githubusercontent.com/yunhuantian/dsh-plugin-registry/main/market-index.json
+```
+
+之后 100+ 个插件会直接出现在官方发现页，点「安装」走的是官方自己的安装链路（npm 精确版本），
+不经过商店本体。想更新内容只要重跑：
+
+```bash
+node scripts/build-official-market-index.mjs           # 复用 .cache，只补新增条目
+node scripts/build-official-market-index.mjs --refresh # 忽略缓存重拉
+```
+
+脚本会给每个条目查 npm：命中就取 `dist-tags.latest` 与发布时间，没发 npm 的直接跳过
+（官方格式的 git 源要求 40 位 commit，暂不生成）。
 
 ---
 
