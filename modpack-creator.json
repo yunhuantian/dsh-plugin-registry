@@ -1,0 +1,66 @@
+{
+  "name": "读写与创作",
+  "publisher": "云幻天",
+  "createdAt": "2026-10-26T01:13:58.541Z",
+  "pitch": "读资料、看视频、写东西：文档表格、小说、字幕摘要、设计稿与图像。",
+  "total": 11,
+  "installOrder": [
+    {
+      "order": 1,
+      "name": "dsh-openwrite",
+      "role": null
+    },
+    {
+      "order": 2,
+      "name": "dsh-cuigengji-plugin",
+      "role": null
+    },
+    {
+      "order": 3,
+      "name": "dsh-univer-office",
+      "role": null
+    },
+    {
+      "order": 4,
+      "name": "@fylar/dsh-fylar-office-editor",
+      "role": null
+    },
+    {
+      "order": 5,
+      "name": "@zseven-w/dsh-openpencil",
+      "role": null
+    },
+    {
+      "order": 6,
+      "name": "dsh-better-display",
+      "role": null
+    },
+    {
+      "order": 7,
+      "name": "dsh-bili-scroll",
+      "role": null
+    },
+    {
+      "order": 8,
+      "name": "dsh-motion-ui",
+      "role": null
+    },
+    {
+      "order": 9,
+      "name": "@liustack/modlens",
+      "role": null
+    },
+    {
+      "order": 10,
+      "name": "dsh-image-gen",
+      "role": null
+    },
+    {
+      "order": 11,
+      "name": "@q253595422/dsh-imagegen-video",
+      "role": null
+    }
+  ],
+  "note": "成员为人工挑选；每个插件只属于一个整合包；同包内独占角色唯一。",
+  "intro": "面向「用 AI 处理内容」的场景：读（RSS、B 站字幕、网页原文）、写（小说、HTML 渲染、图像生成、TTS 配音）、看（文档表格直读、设计稿预览）。\n成员按独占角色挑选 —— 同类只留一个，装完即用，不需要在同类插件里二选一。"
+}

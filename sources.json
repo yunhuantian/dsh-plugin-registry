@@ -1,0 +1,34 @@
+{
+  "version": 1,
+  "updatedAt": "2026-10-26",
+  "sources": [
+    {
+      "kind": 0,
+      "name": "插件表",
+      "file": "plugin-table.dpmidx",
+      "entries": 150,
+      "description": "精选 150 个插件：热度、用量、新颖、活跃四维打分；已剔除官方内置功能与版本不兼容项。"
+    },
+    {
+      "kind": 1,
+      "name": "读写与创作",
+      "file": "modpack-creator.dpmidx",
+      "entries": 11,
+      "description": "读资料、看视频、写东西：文档表格、小说、字幕摘要、设计稿与图像。"
+    },
+    {
+      "kind": 1,
+      "name": "开发与调试",
+      "file": "modpack-builder.dpmidx",
+      "entries": 14,
+      "description": "写代码、调插件、排查问题：终端、上下文压缩、回滚、MCP 与移动端调试。"
+    },
+    {
+      "kind": 1,
+      "name": "日常增强",
+      "file": "modpack-daily.dpmidx",
+      "entries": 13,
+      "description": "每天都碰到的小事：费用与余额、免费模型、记忆、手机接管、通知与桌面。"
+    }
+  ]
+}

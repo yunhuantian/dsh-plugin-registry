@@ -1,0 +1,81 @@
+{
+  "name": "开发与调试",
+  "publisher": "云幻天",
+  "createdAt": "2026-10-26T01:13:58.541Z",
+  "pitch": "写代码、调插件、排查问题：终端、上下文压缩、回滚、MCP 与移动端调试。",
+  "total": 14,
+  "installOrder": [
+    {
+      "order": 1,
+      "name": "billion-context",
+      "role": null
+    },
+    {
+      "order": 2,
+      "name": "dsh-connect-workbuddy",
+      "role": "模型来源"
+    },
+    {
+      "order": 3,
+      "name": "@deepseek-harness-tui/dsh-tui",
+      "role": null
+    },
+    {
+      "order": 4,
+      "name": "seektty",
+      "role": null
+    },
+    {
+      "order": 5,
+      "name": "dsh-ops",
+      "role": null
+    },
+    {
+      "order": 6,
+      "name": "cc-safety-net",
+      "role": null
+    },
+    {
+      "order": 7,
+      "name": "dsh-block-ptc",
+      "role": null
+    },
+    {
+      "order": 8,
+      "name": "brooks-lint",
+      "role": null
+    },
+    {
+      "order": 9,
+      "name": "dsh-undo-savepoint",
+      "role": null
+    },
+    {
+      "order": 10,
+      "name": "dsh-config-manager",
+      "role": null
+    },
+    {
+      "order": 11,
+      "name": "@michengai/dsh-skills-manager",
+      "role": null
+    },
+    {
+      "order": 12,
+      "name": "@dhicoc/dsh-reverse-skill",
+      "role": null
+    },
+    {
+      "order": 13,
+      "name": "@zseven-w/dsh-android",
+      "role": null
+    },
+    {
+      "order": 14,
+      "name": "@zseven-w/dsh-ios",
+      "role": null
+    }
+  ],
+  "note": "成员为人工挑选；每个插件只属于一个整合包；同包内独占角色唯一。",
+  "intro": "面向「开发和调试」的场景：大上下文（billion-context）、终端（TUI / seektty）、运维巡检（dsh-ops）、安全网与回滚（cc-safety-net / undo-savepoint）、配置与技能管理，以及移动端（Android / iOS）与外部工具（Blender、立创 EDA）联动。\n适合把 DSH 当主力开发环境的用户；普通用户建议优先装「日常增强」。"
+}

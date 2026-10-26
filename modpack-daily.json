@@ -1,0 +1,76 @@
+{
+  "name": "日常增强",
+  "publisher": "云幻天",
+  "createdAt": "2026-10-26T01:13:58.541Z",
+  "pitch": "每天都碰到的小事：费用与余额、免费模型、记忆、手机接管、通知与桌面。",
+  "total": 13,
+  "installOrder": [
+    {
+      "order": 1,
+      "name": "dsh-our-free-model",
+      "role": "模型来源"
+    },
+    {
+      "order": 2,
+      "name": "dsh-mnemon",
+      "role": "记忆后端"
+    },
+    {
+      "order": 3,
+      "name": "dsh-pocket",
+      "role": null
+    },
+    {
+      "order": 4,
+      "name": "dsh-at-file",
+      "role": null
+    },
+    {
+      "order": 5,
+      "name": "dsh-cost-meter",
+      "role": null
+    },
+    {
+      "order": 6,
+      "name": "dsh-whale-widget",
+      "role": null
+    },
+    {
+      "order": 7,
+      "name": "@michengai/dsh-archive-manager",
+      "role": null
+    },
+    {
+      "order": 8,
+      "name": "@xmanrui/dsh-im",
+      "role": null
+    },
+    {
+      "order": 9,
+      "name": "dsh-deepcanary",
+      "role": null
+    },
+    {
+      "order": 10,
+      "name": "dsh-status-rotator",
+      "role": null
+    },
+    {
+      "order": 11,
+      "name": "@cocofhu/anime-find",
+      "role": null
+    },
+    {
+      "order": 12,
+      "name": "@ericwang1358/dsh-daily-flashcard",
+      "role": null
+    },
+    {
+      "order": 13,
+      "name": "dsh-plugin-wallpaper-engine",
+      "role": "界面皮肤"
+    }
+  ],
+  "note": "成员为人工挑选；每个插件只属于一个整合包；同包内独占角色唯一。",
+  "intro": "面向「每天都用得上」的场景：查费用、找免费模型、长期记忆、文件速览，以及手机接管、IM 通知、桌面状态牌这类把 DSH 接进日常的小工具。\n没有依赖门槛，是三个整合包里最推荐新用户先装的。"
+}

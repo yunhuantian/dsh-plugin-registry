@@ -1,0 +1,89 @@
+{
+  "kind": 1,
+  "meta": {
+    "name": "读写与创作",
+    "publisher": "云幻天",
+    "description": "读资料、看视频、写东西：文档表格、小说、字幕摘要、设计稿与图像。",
+    "createdAt": "2026-10-26T01:13:58.541Z",
+    "intro": "面向「用 AI 处理内容」的场景：读（RSS、B 站字幕、网页原文）、写（小说、HTML 渲染、图像生成、TTS 配音）、看（文档表格直读、设计稿预览）。\n成员按独占角色挑选 —— 同类只留一个，装完即用，不需要在同类插件里二选一。"
+  },
+  "entries": [
+    {
+      "name": "dsh-openwrite",
+      "url": "https://github.com/LiPu-jpg/Openwrite",
+      "category": "docs",
+      "description": "OpenWrite 长篇小说领域后端接入 DeepSeek Harness：统一创作 Agent 预设 + 原生创作工作台",
+      "flags": 2
+    },
+    {
+      "name": "dsh-cuigengji-plugin",
+      "url": "https://github.com/mistnest/dsh-cuigengji-plugin",
+      "category": "docs",
+      "description": "催更姬：给大肥鱼一个小说工作台，一起写正文、讨论情节、整理人物与世界设定。",
+      "flags": 2
+    },
+    {
+      "name": "dsh-univer-office",
+      "url": "https://github.com/dream-num/dsh-univer-office",
+      "category": "docs",
+      "description": "DSH × Univer integration with a bundled collaboration Gateway and Viewer: inline previews, live floating Worktree windows, and session-end review actions in Dee",
+      "flags": 2
+    },
+    {
+      "name": "@fylar/dsh-fylar-office-editor",
+      "url": "https://github.com/FylarOpen/dsh-fylar-office-editor",
+      "category": "docs",
+      "description": "Fylar Office Editor integration for the DeepSeek Harness Web profile, powered by Fylar Office SDK",
+      "flags": 2
+    },
+    {
+      "name": "@zseven-w/dsh-openpencil",
+      "url": "https://github.com/ZSeven-W/dsh-openpencil",
+      "category": "docs",
+      "description": "Preview, inspect, and edit real .op OpenPencil design documents inside DSH conversations — headless rendering, a read-only canvas, and a managed editor.",
+      "flags": 2
+    },
+    {
+      "name": "dsh-better-display",
+      "url": "https://github.com/aa2246740/dsh-better-display",
+      "category": "vision",
+      "description": "A calmer reading view for DeepSeek Harness: native process details, live reasoning, and clean final answers.",
+      "flags": 2
+    },
+    {
+      "name": "dsh-bili-scroll",
+      "url": "https://github.com/c1overzz/dsh-bili-scroll",
+      "category": "vision",
+      "description": "DSH 插件：每天替你刷一轮 B站 —— 读字幕挑出值得的、写一份日报，值得的就 @ 你",
+      "flags": 2
+    },
+    {
+      "name": "dsh-motion-ui",
+      "url": "https://github.com/Scorp1o117/dsh-motion-ui",
+      "category": "chat",
+      "description": "Readable conversational UI, interactive HTML/SVG, editable motion and local MP4 production for DeepSeek Harness.",
+      "flags": 2
+    },
+    {
+      "name": "@liustack/modlens",
+      "url": "https://github.com/liustack/modlens",
+      "category": "vision",
+      "description": "Plug-in vision for text-only LLMs, powered by the free Antigravity CLI",
+      "flags": 2
+    },
+    {
+      "name": "dsh-image-gen",
+      "url": "https://github.com/shanliuling/dsh-image-gen",
+      "category": "chat",
+      "description": "Bring ChatGPT-like image generation to DeepSeek Harness — Gemini, OpenAI, Seedream, DashScope, local ComfyUI & more.",
+      "flags": 2
+    },
+    {
+      "name": "@q253595422/dsh-imagegen-video",
+      "url": "https://github.com/q253595422/dsh-imagegen-video",
+      "category": "ui",
+      "description": "AI image AND video generation plugin for the dsh web GUI, with a complete video pipeline alongside the image pipeline. Images: text-to-image and image-to-image ",
+      "flags": 2
+    }
+  ]
+}
