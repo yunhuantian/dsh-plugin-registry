@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "updatedAt": "2026-10-26",
+  "updatedAt": "2026-10-28",
   "sources": [
     {
       "kind": 0,
       "name": "插件表",
       "file": "plugin-table.dpmidx",
-      "entries": 150,
+      "entries": 171,
       "description": "精选 150 个插件：热度、用量、新颖、活跃四维打分；已剔除官方内置功能与版本不兼容项。"
     },
     {

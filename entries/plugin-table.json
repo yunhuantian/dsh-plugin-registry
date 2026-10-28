@@ -1048,5 +1048,152 @@
     "category": "hub",
     "description": "Match and manage DeepSeek Harness model context windows using models.dev references and CLIProxyAPI model capacities.",
     "flags": 2
+  },
+  {
+    "name": "dsh-hyperframes",
+    "url": "https://github.com/STARDUSTLC666/dsh-hyperframes",
+    "category": "vision",
+    "description": "HyperFrames 视频工作台：内置技能、模板与素材管理，预览确认后本地导出 MP4。",
+    "flags": 2
+  },
+  {
+    "name": "dsh-remotion",
+    "url": "https://github.com/STARDUSTLC666/dsh-remotion",
+    "category": "vision",
+    "description": "Remotion 视频插件：用 React 写视频，带模板与素材工作台，官方 Studio 预览后导出本地 MP4。",
+    "flags": 2
+  },
+  {
+    "name": "dsh-unlag",
+    "url": "https://github.com/regrevia/dsh-unlag",
+    "category": "tool",
+    "description": "桌面端的刷新按钮：改完插件不用重启，开久了卡顿也能一键刷新，正在进行的会话不受影响。",
+    "flags": 2
+  },
+  {
+    "name": "dsh-rss",
+    "url": "https://github.com/STARDUSTLC666/dsh-rss",
+    "category": "tool",
+    "description": "在 DSH 里订阅和阅读 RSS / Atom，管理更新与未读条目。",
+    "flags": 2
+  },
+  {
+    "name": "dsh-codex-subscription",
+    "url": "https://github.com/WSL043/dsh-codex-subscription",
+    "category": "usage",
+    "description": "把 ChatGPT / Codex 订阅接入 DSH：OAuth 登录、额度显示与请求转发。",
+    "flags": 2
+  },
+  {
+    "name": "dsh-chat-manager",
+    "url": "https://github.com/WSL043/dsh-chat-manager",
+    "category": "chat",
+    "description": "会话历史管理：搜索、整理与批量处理 DSH 的对话记录。",
+    "flags": 2
+  },
+  {
+    "name": "dsh-file-review",
+    "url": "https://github.com/left0ver/dsh-file-review",
+    "category": "dev",
+    "description": "在侧栏里审阅 DSH 对文件的改动，逐处确认或回退。",
+    "flags": 2
+  },
+  {
+    "name": "dsh-model-switch",
+    "url": "https://github.com/vandoor7-droid/dsh-model-switch",
+    "category": "usage",
+    "description": "显式模型路由，并在输入框与 Plan 模式下提供模型选择器。",
+    "flags": 2
+  },
+  {
+    "name": "dsh-thinking-levels",
+    "url": "https://github.com/drscrewdriver/dsh-thinking-levels",
+    "category": "usage",
+    "description": "控制模型的思考等级（reasoning_effort），按会话切换推理深度。",
+    "flags": 2
+  },
+  {
+    "name": "@xbzbing/dsh-git-panel",
+    "url": "https://github.com/xbzbing/dsh-git-panel",
+    "category": "dev",
+    "description": "Web GUI 里的 IDE 式 Git 面板：暂存、提交、切分支、看差异。",
+    "flags": 2
+  },
+  {
+    "name": "dsh-composer-glass",
+    "url": "https://github.com/Lbunc/dsh-composer-glass",
+    "category": "ui",
+    "description": "给输入框等界面加统一的磨砂玻璃材质，透明度与模糊可调。",
+    "flags": 2
+  },
+  {
+    "name": "dsh-tg-bridge",
+    "url": "https://github.com/aleksvega/dsh-tg-bridge",
+    "category": "notify",
+    "description": "Telegram 桥：把文本、语音、图片和项目文件接进 DSH。",
+    "flags": 2
+  },
+  {
+    "name": "@michengai/dsh-im-connect",
+    "url": "https://github.com/MichengAI/dsh-im-connect",
+    "category": "notify",
+    "description": "把主流即时通讯平台接入本机 DSH，在聊天窗口里直接用 Agent。",
+    "flags": 2
+  },
+  {
+    "name": "dsh-plugin-tool-management",
+    "url": "https://github.com/ouli-1242/dsh-plugin-tool-management",
+    "category": "tool",
+    "description": "统一管理 MCP、技能、记忆、子智能体、提示词与归档会话，可存成场景一键切换环境。",
+    "flags": 2
+  },
+  {
+    "name": "@perrylink/dsh-plugin-doctor",
+    "url": "https://github.com/PerryLink/dsh-plugin-doctor",
+    "category": "dev",
+    "description": "零依赖的插件体检：静态检查加沙箱冒烟，提前发现装不上或起不来的插件。",
+    "flags": 2
+  },
+  {
+    "name": "@exagone313/dsh-podman",
+    "url": "https://github.com/Exagone313/dsh-podman",
+    "category": "dev",
+    "description": "用 Podman 容器执行 DSH 任务，把运行环境隔离开。",
+    "flags": 2
+  },
+  {
+    "name": "dsh-task-ledger",
+    "url": "https://github.com/cq-guojia/dsh-task-ledger",
+    "category": "tool",
+    "description": "任务台账看板：以只读面板查看 DSH 的任务与进度。",
+    "flags": 2
+  },
+  {
+    "name": "@iasiv5/dsh-quota-watch",
+    "url": "https://github.com/iasiv5/dsh-quota-watch",
+    "category": "usage",
+    "description": "侧栏配额监控：GLM Coding Plan 与 GitHub Copilot 的额度用量。",
+    "flags": 2
+  },
+  {
+    "name": "dsh-plugin-om",
+    "url": "https://github.com/FanetheDivine/dsh-plugin-om",
+    "category": "memory",
+    "description": "观察式记忆：上下文压缩配合原文回查，长会话里不丢细节。",
+    "flags": 2
+  },
+  {
+    "name": "dsh-router-core",
+    "url": "https://github.com/CARVIN94/dsh-router",
+    "category": "usage",
+    "description": "简化版 9router：在 DSH 里做多供应商的请求路由与分流。",
+    "flags": 2
+  },
+  {
+    "name": "wechat-clawbot",
+    "url": "https://github.com/Alphainfix/wechat-clawbot",
+    "category": "notify",
+    "description": "通过微信 ClawBot 把 DSH 接进微信，直接收发消息。",
+    "flags": 2
   }
 ]
