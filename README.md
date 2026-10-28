@@ -19,7 +19,8 @@ DSH 插件商店（[dsh-plugin-hub](https://github.com/yunhuantian/dsh-plugin-hu
 | `modpack-builder.dpmidx` | 整合包（kind=1） | 14 | 开发与调试 |
 | `modpack-daily.dpmidx` | 整合包（kind=1） | 13 | 日常增强 |
 | `sources.json` | 入口清单 | — | 一次列出上面全部资源，商店按它批量注册 |
-| `market-index.json` | 官方格式 1 | 116 | 给 DSH 内置「插件 → 发现」页读的索引，只收 npm 上可安装的条目 |
+| `market-index.json` | 官方格式 1 | 76 | 给 DSH 内置「插件 → 发现」页的索引，**只收认证通过的条目** |
+| `certified.json` | 认证记录 | 150 | 从商店数据库导出的认证快照（包名 + 认证版本 + 认证人） |
 | `entries/*.json` | 构建输入 | — | 可编辑的源数据；改完跑一下脚本就得到 `.dpmidx` |
 | `verification.json` | 校验结果 | — | 整合包成员的安装可用性验证记录 |
 | `*.json` / `*.md`（根目录） | 可读报告 | — | 统计与分类，给人看的，商店不读 |
@@ -38,19 +39,27 @@ DSH 插件商店（[dsh-plugin-hub](https://github.com/yunhuantian/dsh-plugin-hu
 DSH 桌面端的「插件 → 发现」默认是空的，需要一条索引地址。填：
 
 ```
-https://raw.githubusercontent.com/yunhuantian/dsh-plugin-registry/main/market-index.json
+https://gh-proxy.com/https://raw.githubusercontent.com/yunhuantian/dsh-plugin-hub/main/market-index.json
 ```
 
-之后 100+ 个插件会直接出现在官方发现页，点「安装」走的是官方自己的安装链路（npm 精确版本），
-不经过商店本体。想更新内容只要重跑：
+> 本机到 `raw.githubusercontent.com` 直连不通，所以套了一层 `gh-proxy.com` 转发；
+> 官方读取器要求索引地址不能 302，这个转发是直接 200。
+
+**只同步认证过的插件。** 索引不是「所有能装的东西」，而是我们逐个复核过的部分：
 
 ```bash
-node scripts/build-official-market-index.mjs           # 复用 .cache，只补新增条目
-node scripts/build-official-market-index.mjs --refresh # 忽略缓存重拉
+node scripts/export-certs.mjs            # 从 ~/.dsh 的商店库导出 certified.json
+node scripts/build-official-market-index.mjs
 ```
 
-脚本会给每个条目查 npm：命中就取 `dist-tags.latest` 与发布时间，没发 npm 的直接跳过
-（官方格式的 git 源要求 40 位 commit，暂不生成）。
+构建规则有三层：
+
+1. 必须在 npm 上真实存在（git 源要求 40 位 commit，暂不生成）；
+2. 必须有认证记录；
+3. **认证时的版本必须等于 npm 最新版本** —— 插件发了新版但没重新认证，状态是 legacy，
+   默认不进索引（`--include-legacy` 可放开）。这样官方发现页里不会出现没人复核过的版本。
+
+每条都会带 `certified` 标签，官方页可按标签筛选。
 
 ---
 

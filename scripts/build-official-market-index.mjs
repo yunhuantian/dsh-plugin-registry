@@ -10,8 +10,10 @@
  *   没发 npm → 跳过（官方格式的 git 源要求 40 位 commit，等需要时再补）
  *
  * 用法：
- *   node scripts/build-official-market-index.mjs            # 增量（复用 .cache/packuments.json）
- *   node scripts/build-official-market-index.mjs --refresh  # 忽略缓存重新拉
+ *   node scripts/export-certs.mjs                               # 先导出认证记录
+ *   node scripts/build-official-market-index.mjs                # 只收「认证版本 == npm 最新」的
+ *   node scripts/build-official-market-index.mjs --refresh      # 忽略 npm 缓存重拉
+ *   node scripts/build-official-market-index.mjs --include-legacy  # 版本变了的也收（默认不收）
  */
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
@@ -20,6 +22,10 @@ import { fileURLToPath } from 'node:url';
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const CACHE = join(root, '.cache', 'packuments.json');
 const REFRESH = process.argv.includes('--refresh');
+const INCLUDE_LEGACY = process.argv.includes('--include-legacy');
+/** 认证记录：包名 → 认证时的版本。缺失时退化为「全部收录」。 */
+const certFile = join(root, 'certified.json');
+const certs = existsSync(certFile) ? JSON.parse(readFileSync(certFile, 'utf8')).certs ?? {} : null;
 
 /** 分类 id → 展示名（与 hub 的 i18n 保持一致）。 */
 const CATEGORIES = {
@@ -86,6 +92,7 @@ mkdirSync(dirname(CACHE), { recursive: true });
 writeFileSync(CACHE, JSON.stringify(cache, null, 0));
 
 const usedCategories = new Set();
+let certifiedCount = 0;
 const plugins = [];
 const skipped = [];
 
@@ -100,6 +107,20 @@ for (const entry of entries) {
     skipped.push({ name: entry.name, reason: 'no publish time' });
     continue;
   }
+  // 只同步认证过的：认证记录里的版本必须与 npm 最新版本一致。
+  // 插件发了新版而没重新认证时状态是 legacy —— 默认不进索引，避免把没人复核过的版本推给官方发现页。
+  const cert = certs === null ? undefined : certs[entry.name];
+  if (certs !== null) {
+    if (cert === undefined) {
+      skipped.push({ name: entry.name, reason: 'not certified' });
+      continue;
+    }
+    if (cert.version !== hit.version && !INCLUDE_LEGACY) {
+      skipped.push({ name: entry.name, reason: `certified at ${cert.version}, latest ${hit.version}` });
+      continue;
+    }
+  }
+  certifiedCount += 1;
   const category = CATEGORIES[entry.category] ? entry.category : 'other';
   usedCategories.add(category);
   plugins.push({
@@ -110,7 +131,7 @@ for (const entry of entries) {
     ...(/^https:\/\/github\.com\/[^/]+\/[^/?#]+$/u.test(entry.url)
       ? { repository: { url: entry.url } }
       : {}),
-    metadata: { category, keywords: [] },
+    metadata: { category, keywords: [], ...(cert ? { labels: ['certified'] } : {}) },
     versions: [
       {
         version: hit.version,
@@ -135,7 +156,7 @@ const index = {
     categories: Object.fromEntries(
       [...usedCategories].sort().map((id) => [id, { title: { en: CATEGORIES[id].label, zh: CATEGORIES[id].zh } }]),
     ),
-    labels: {},
+    labels: certifiedCount > 0 ? { certified: { title: { en: 'Certified', zh: '已认证' } } } : {},
     sortKeys: {},
   },
   plugins,
@@ -146,8 +167,14 @@ writeFileSync(target, JSON.stringify(index, null, 2) + '\n');
 
 console.log(`源条目 ${entries.length}`);
 console.log(`本次请求 ${fetched} 个 packument（缓存命中 ${entries.length - fetched}）`);
-console.log(`产出 ${plugins.length} 条 → market-index.json`);
-console.log(`跳过 ${skipped.length} 条（无 npm 包）：${skipped.slice(0, 6).map((s) => s.name).join(', ')}${skipped.length > 6 ? ' …' : ''}`);
+console.log(`认证记录 ${certs === null ? '缺失（全量收录）' : Object.keys(certs).length} 条`);
+console.log(`产出 ${plugins.length} 条 → market-index.json${certifiedCount > 0 ? `（全部带 certified 标签）` : ''}`);
+const byReason = new Map();
+for (const s of skipped) byReason.set(s.reason, [...(byReason.get(s.reason) ?? []), s.name]);
+for (const [reason, names] of byReason) {
+  const head = names.slice(0, 4).join(', ');
+  console.log(`  跳过 ${names.length} 条 · ${reason}：${head}${names.length > 4 ? ' …' : ''}`);
+}
 if (skippedErrors.length > 0) {
   console.log(`重试 ${skippedErrors.length} 条（网络问题，未写缓存）：${skippedErrors.slice(0, 4).join(' / ')}`);
 }
