@@ -101,6 +101,130 @@
   },
   "plugins": [
     {
+      "name": "@1e0zj/dsh-plugin-mall",
+      "title": {
+        "en": "@1e0zj/dsh-plugin-mall",
+        "zh": "@1e0zj/dsh-plugin-mall"
+      },
+      "description": {
+        "en": "dsh 插件市场：搜索 GitHub dsh-plugin 话题下的插件仓库，一键安装到本地 dsh profile（agent 工具 + 设置页插件市场 tab）",
+        "zh": "dsh 插件市场：搜索 GitHub dsh-plugin 话题下的插件仓库，一键安装到本地 dsh profile（agent 工具 + 设置页插件市场 tab）"
+      },
+      "repository": {
+        "url": "https://github.com/1e0zj/dsh-plugin-mall"
+      },
+      "metadata": {
+        "category": "hub",
+        "keywords": [],
+        "labels": [
+          "certified"
+        ]
+      },
+      "versions": [
+        {
+          "version": "0.4.17",
+          "publishTimestamp": 1787837528,
+          "source": {
+            "type": "npm"
+          }
+        }
+      ]
+    },
+    {
+      "name": "@2nd1st/dsh-plugin-open-app",
+      "title": {
+        "en": "@2nd1st/dsh-plugin-open-app",
+        "zh": "@2nd1st/dsh-plugin-open-app"
+      },
+      "description": {
+        "en": "Brings open-mcp-apps into DeepSeek Harness (dsh): an Apps section in the sidebar, one container per app with its own workspace and conversation, an agent-presence strip under the app, and inline app rendering for MCP tool calls.",
+        "zh": "Brings open-mcp-apps into DeepSeek Harness (dsh): an Apps section in the sidebar, one container per app with its own workspace and conversation, an agent-presence strip under the app, and inline app rendering for MCP tool calls."
+      },
+      "author": "2nd1st",
+      "repository": {
+        "url": "https://github.com/2nd1st/dsh-plugin-open-app"
+      },
+      "metadata": {
+        "category": "other",
+        "keywords": [],
+        "labels": [
+          "certified"
+        ]
+      },
+      "versions": [
+        {
+          "version": "0.1.2",
+          "publishTimestamp": 1786815292,
+          "source": {
+            "type": "npm"
+          }
+        }
+      ]
+    },
+    {
+      "name": "@ace-zone/dsh-market",
+      "title": {
+        "en": "@ace-zone/dsh-market",
+        "zh": "@ace-zone/dsh-market"
+      },
+      "description": {
+        "en": "DSH 社区插件市场：设置内「插件市场」入口 + 卡片弹窗 + 一键安装/卸载/管理（bundle 走 dsh plugin add，pack 走 zip 落盘）",
+        "zh": "DSH 社区插件市场：设置内「插件市场」入口 + 卡片弹窗 + 一键安装/卸载/管理（bundle 走 dsh plugin add，pack 走 zip 落盘）"
+      },
+      "repository": {
+        "url": "https://github.com/losebird/dsh-plugin-market"
+      },
+      "metadata": {
+        "category": "hub",
+        "keywords": [],
+        "labels": [
+          "certified"
+        ]
+      },
+      "versions": [
+        {
+          "version": "0.1.67",
+          "publishTimestamp": 1793259522,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.1.0 <0.3.0"
+          }
+        }
+      ]
+    },
+    {
+      "name": "@anionex/dsh-turn-rewind",
+      "title": {
+        "en": "@anionex/dsh-turn-rewind",
+        "zh": "@anionex/dsh-turn-rewind"
+      },
+      "description": {
+        "en": "Turn-level conversation and workspace rewind for DeepSeek Harness, powered by a persistent Change Ledger",
+        "zh": "Turn-level conversation and workspace rewind for DeepSeek Harness, powered by a persistent Change Ledger"
+      },
+      "repository": {
+        "url": "https://github.com/Anionex/dsh-turn-rewind"
+      },
+      "metadata": {
+        "category": "agent",
+        "keywords": [],
+        "labels": [
+          "certified"
+        ]
+      },
+      "versions": [
+        {
+          "version": "0.3.14",
+          "publishTimestamp": 1795252327,
+          "source": {
+            "type": "npm"
+          }
+        }
+      ]
+    },
+    {
       "name": "@anionex/dsh-vision-toolkit",
       "title": {
         "en": "@anionex/dsh-vision-toolkit",
@@ -122,8 +246,68 @@
       },
       "versions": [
         {
-          "version": "0.1.48",
-          "publishTimestamp": 1792990678,
+          "version": "0.1.53",
+          "publishTimestamp": 1795255973,
+          "source": {
+            "type": "npm"
+          }
+        }
+      ]
+    },
+    {
+      "name": "@busabase/dsh-plugin",
+      "title": {
+        "en": "@busabase/dsh-plugin",
+        "zh": "@busabase/dsh-plugin"
+      },
+      "description": {
+        "en": "Busabase MCP, cards, and live inspector for DeepSeek Harness",
+        "zh": "Busabase MCP, cards, and live inspector for DeepSeek Harness"
+      },
+      "repository": {
+        "url": "https://github.com/busabase/busabase-dsh-plugin"
+      },
+      "metadata": {
+        "category": "other",
+        "keywords": [],
+        "labels": [
+          "certified"
+        ]
+      },
+      "versions": [
+        {
+          "version": "0.1.23",
+          "publishTimestamp": 1793476872,
+          "source": {
+            "type": "npm"
+          }
+        }
+      ]
+    },
+    {
+      "name": "@changfenhuang/dsh-annotation",
+      "title": {
+        "en": "@changfenhuang/dsh-annotation",
+        "zh": "@changfenhuang/dsh-annotation"
+      },
+      "description": {
+        "en": "DSH Web selection-annotation plugin: select assistant text, annotate (optional), and press Enter to send the annotation block with your message — the model replies to each annotation by number, with hoverable chips in the reply.",
+        "zh": "DSH Web selection-annotation plugin: select assistant text, annotate (optional), and press Enter to send the annotation block with your message — the model replies to each annotation by number, with hoverable chips in the reply."
+      },
+      "repository": {
+        "url": "https://github.com/omdsh-dev/dsh-annotation"
+      },
+      "metadata": {
+        "category": "other",
+        "keywords": [],
+        "labels": [
+          "certified"
+        ]
+      },
+      "versions": [
+        {
+          "version": "1.4.11",
+          "publishTimestamp": 1790841213,
           "source": {
             "type": "npm"
           }
@@ -152,13 +336,13 @@
       },
       "versions": [
         {
-          "version": "0.14.0",
-          "publishTimestamp": 1792585194,
+          "version": "0.17.0",
+          "publishTimestamp": 1795320758,
           "source": {
             "type": "npm"
           },
           "engines": {
-            "dsh": "^0.2.0-rc.1 || ^0.2.1-rc.1"
+            "dsh": "^0.2.0-rc.1 || ^0.2.1-rc.1 || ^0.2.2-alpha.2"
           }
         }
       ]
@@ -216,8 +400,38 @@
       },
       "versions": [
         {
-          "version": "0.17.0",
-          "publishTimestamp": 1792837048,
+          "version": "0.20.2",
+          "publishTimestamp": 1795062733,
+          "source": {
+            "type": "npm"
+          }
+        }
+      ]
+    },
+    {
+      "name": "@dhicoc/dsh-reverse-skill",
+      "title": {
+        "en": "@dhicoc/dsh-reverse-skill",
+        "zh": "@dhicoc/dsh-reverse-skill"
+      },
+      "description": {
+        "en": "Complete reverse-skill (88 skills) as a DeepSeek Harness Cordis plugin — reverse engineering, authorized pentesting and security research skill router pack.",
+        "zh": "Complete reverse-skill (88 skills) as a DeepSeek Harness Cordis plugin — reverse engineering, authorized pentesting and security research skill router pack."
+      },
+      "repository": {
+        "url": "https://github.com/dhicoc/dsh-reverse-skill"
+      },
+      "metadata": {
+        "category": "dev",
+        "keywords": [],
+        "labels": [
+          "certified"
+        ]
+      },
+      "versions": [
+        {
+          "version": "1.0.5",
+          "publishTimestamp": 1787388214,
           "source": {
             "type": "npm"
           }
@@ -256,6 +470,37 @@
       ]
     },
     {
+      "name": "@ericwang1358/dsh-daily-flashcard",
+      "title": {
+        "en": "@ericwang1358/dsh-daily-flashcard",
+        "zh": "@ericwang1358/dsh-daily-flashcard"
+      },
+      "description": {
+        "en": "StudyHub: turn your lecture slides into questions that each link back to their page; finish a round and see yourself getting it.",
+        "zh": "StudyHub: turn your lecture slides into questions that each link back to their page; finish a round and see yourself getting it."
+      },
+      "author": "ericwang1358",
+      "repository": {
+        "url": "https://github.com/EricWang1358/dsh-web-studyhub"
+      },
+      "metadata": {
+        "category": "memory",
+        "keywords": [],
+        "labels": [
+          "certified"
+        ]
+      },
+      "versions": [
+        {
+          "version": "4.13.0",
+          "publishTimestamp": 1794991366,
+          "source": {
+            "type": "npm"
+          }
+        }
+      ]
+    },
+    {
       "name": "@exagone313/dsh-podman",
       "title": {
         "en": "@exagone313/dsh-podman",
@@ -277,8 +522,8 @@
       },
       "versions": [
         {
-          "version": "1.8.1",
-          "publishTimestamp": 1793134843,
+          "version": "1.11.1",
+          "publishTimestamp": 1795305796,
           "source": {
             "type": "npm"
           }
@@ -307,8 +552,8 @@
       },
       "versions": [
         {
-          "version": "0.9.14",
-          "publishTimestamp": 1792931699,
+          "version": "0.11.1",
+          "publishTimestamp": 1795018760,
           "source": {
             "type": "npm"
           }
@@ -346,6 +591,276 @@
       ]
     },
     {
+      "name": "@graysilver/dsh-evolve-modes",
+      "title": {
+        "en": "@graysilver/dsh-evolve-modes",
+        "zh": "@graysilver/dsh-evolve-modes"
+      },
+      "description": {
+        "en": "Composable working, reasoning, quality, and human-reviewed self-evolution controls for DeepSeek Harness Web.",
+        "zh": "Composable working, reasoning, quality, and human-reviewed self-evolution controls for DeepSeek Harness Web."
+      },
+      "repository": {
+        "url": "https://github.com/GraySilver/dsh-evolve-modes"
+      },
+      "metadata": {
+        "category": "agent",
+        "keywords": [],
+        "labels": [
+          "certified"
+        ]
+      },
+      "versions": [
+        {
+          "version": "0.5.0",
+          "publishTimestamp": 1793868215,
+          "source": {
+            "type": "npm"
+          }
+        }
+      ]
+    },
+    {
+      "name": "@howmp/dsh-pentest",
+      "title": {
+        "en": "@howmp/dsh-pentest",
+        "zh": "@howmp/dsh-pentest"
+      },
+      "description": {
+        "en": "DSH 渗透测试模式：以探索链路记录目标、线索、资产与漏洞，并在 Web 中可视化展示。",
+        "zh": "DSH 渗透测试模式：以探索链路记录目标、线索、资产与漏洞，并在 Web 中可视化展示。"
+      },
+      "repository": {
+        "url": "https://github.com/howmp/dsh-pentest"
+      },
+      "metadata": {
+        "category": "dev",
+        "keywords": [],
+        "labels": [
+          "certified"
+        ]
+      },
+      "versions": [
+        {
+          "version": "0.1.0-rc.37",
+          "publishTimestamp": 1791540692,
+          "source": {
+            "type": "npm"
+          }
+        }
+      ]
+    },
+    {
+      "name": "@huanlin/dsh-plugin-aigc-canvas",
+      "title": {
+        "en": "@huanlin/dsh-plugin-aigc-canvas",
+        "zh": "@huanlin/dsh-plugin-aigc-canvas"
+      },
+      "description": {
+        "en": "DSH plugin: an infinite free canvas for the better-sidebar plus provider-agnostic generation. Exposes aigc_get_provider_info / aigc_http_request (endpoint + apiKey auto-attached) / aigc_provider_set_instructions / aigc_canvas_place / aigc_canvas_link / aigc_canvas_unlink / aigc_canvas_list_elements tools; generated files are placed at arbitrary canvas positions and can be double-clicked for prompt + params.",
+        "zh": "DSH plugin: an infinite free canvas for the better-sidebar plus provider-agnostic generation. Exposes aigc_get_provider_info / aigc_http_request (endpoint + apiKey auto-attached) / aigc_provider_set_instructions / aigc_canvas_place / aigc_canvas_link / aigc_canvas_unlink / aigc_canvas_list_elements tools; generated files are placed at arbitrary canvas positions and can be double-clicked for prompt + params."
+      },
+      "repository": {
+        "url": "https://github.com/HuanLinOTO/dsh-plugin-aigc-canvas"
+      },
+      "metadata": {
+        "category": "other",
+        "keywords": [],
+        "labels": [
+          "certified"
+        ]
+      },
+      "versions": [
+        {
+          "version": "0.2.2",
+          "publishTimestamp": 1792307560,
+          "source": {
+            "type": "npm"
+          }
+        }
+      ]
+    },
+    {
+      "name": "@huanlin/dsh-plugin-better-sidebar-plugin-office",
+      "title": {
+        "en": "@huanlin/dsh-plugin-better-sidebar-plugin-office",
+        "zh": "@huanlin/dsh-plugin-better-sidebar-plugin-office"
+      },
+      "description": {
+        "en": "DSH web plugin: Office file previewers (.docx/.xlsx/.pptx) for the better-sidebar editor. Registers the docx/xlsx/pptx file viewers through ctx.betterSidebar.registerFileViewer, keeping the heavy Office render libraries (docx-preview / Univer / SheetJS / pptx-renderer) out of the better-sidebar bundle.",
+        "zh": "DSH web plugin: Office file previewers (.docx/.xlsx/.pptx) for the better-sidebar editor. Registers the docx/xlsx/pptx file viewers through ctx.betterSidebar.registerFileViewer, keeping the heavy Office render libraries (docx-preview / Univer / SheetJS / pptx-renderer) out of the better-sidebar bundle."
+      },
+      "repository": {
+        "url": "https://github.com/HuanLinOTO/dsh-plugin-better-sidebar-plugin-office"
+      },
+      "metadata": {
+        "category": "ui",
+        "keywords": [],
+        "labels": [
+          "certified"
+        ]
+      },
+      "versions": [
+        {
+          "version": "0.2.0",
+          "publishTimestamp": 1788521119,
+          "source": {
+            "type": "npm"
+          }
+        }
+      ]
+    },
+    {
+      "name": "@huanlin/dsh-plugin-interpreters",
+      "title": {
+        "en": "@huanlin/dsh-plugin-interpreters",
+        "zh": "@huanlin/dsh-plugin-interpreters"
+      },
+      "description": {
+        "en": "Exposes run_python and run_node tools with configurable interpreter paths; settings card (via /interpreters/api HTTP route) lets users set the executable locations.",
+        "zh": "Exposes run_python and run_node tools with configurable interpreter paths; settings card (via /interpreters/api HTTP route) lets users set the executable locations."
+      },
+      "repository": {
+        "url": "https://github.com/HuanLinOTO/dsh-plugin-interpreters"
+      },
+      "metadata": {
+        "category": "other",
+        "keywords": [],
+        "labels": [
+          "certified"
+        ]
+      },
+      "versions": [
+        {
+          "version": "0.5.3",
+          "publishTimestamp": 1792307653,
+          "source": {
+            "type": "npm"
+          }
+        }
+      ]
+    },
+    {
+      "name": "@huanlin/dsh-plugin-merge-tool-calls",
+      "title": {
+        "en": "@huanlin/dsh-plugin-merge-tool-calls",
+        "zh": "@huanlin/dsh-plugin-merge-tool-calls"
+      },
+      "description": {
+        "en": "Merge consecutive same-tool calls in the DSH WebUI chat flow into one card with compact child rows (all built-in tools by default).",
+        "zh": "Merge consecutive same-tool calls in the DSH WebUI chat flow into one card with compact child rows (all built-in tools by default)."
+      },
+      "repository": {
+        "url": "https://github.com/HuanLinOTO/dsh-plugin-merge-tool-calls"
+      },
+      "metadata": {
+        "category": "other",
+        "keywords": [],
+        "labels": [
+          "certified"
+        ]
+      },
+      "versions": [
+        {
+          "version": "0.4.4",
+          "publishTimestamp": 1792307588,
+          "source": {
+            "type": "npm"
+          }
+        }
+      ]
+    },
+    {
+      "name": "@huanlin/dsh-plugin-mineru",
+      "title": {
+        "en": "@huanlin/dsh-plugin-mineru",
+        "zh": "@huanlin/dsh-plugin-mineru"
+      },
+      "description": {
+        "en": "DSH plugin exposing MinerU document parsing tools to the model, with a web UI settings page for the API base URL.",
+        "zh": "DSH plugin exposing MinerU document parsing tools to the model, with a web UI settings page for the API base URL."
+      },
+      "repository": {
+        "url": "https://github.com/HuanLinOTO/dsh-plugin-mineru"
+      },
+      "metadata": {
+        "category": "other",
+        "keywords": [],
+        "labels": [
+          "certified"
+        ]
+      },
+      "versions": [
+        {
+          "version": "0.4.2",
+          "publishTimestamp": 1792307557,
+          "source": {
+            "type": "npm"
+          }
+        }
+      ]
+    },
+    {
+      "name": "@huanlin/dsh-plugin-ya-workspace-sidebar",
+      "title": {
+        "en": "@huanlin/dsh-plugin-ya-workspace-sidebar",
+        "zh": "@huanlin/dsh-plugin-ya-workspace-sidebar"
+      },
+      "description": {
+        "en": "Two-level DSH workspace sidebar with global recent sessions and breadcrumb navigation.",
+        "zh": "Two-level DSH workspace sidebar with global recent sessions and breadcrumb navigation."
+      },
+      "repository": {
+        "url": "https://github.com/HuanLinOTO/dsh-plugin-ya-workspace-sidebar"
+      },
+      "metadata": {
+        "category": "other",
+        "keywords": [],
+        "labels": [
+          "certified"
+        ]
+      },
+      "versions": [
+        {
+          "version": "0.10.1",
+          "publishTimestamp": 1795076316,
+          "source": {
+            "type": "npm"
+          }
+        }
+      ]
+    },
+    {
+      "name": "@huanlin/dsh-plugin-yet-another-subagent",
+      "title": {
+        "en": "@huanlin/dsh-plugin-yet-another-subagent",
+        "zh": "@huanlin/dsh-plugin-yet-another-subagent"
+      },
+      "description": {
+        "en": "Configurable subagent profiles with web UI settings, real-time toolcall/token display, and click-to-navigate child sessions.",
+        "zh": "Configurable subagent profiles with web UI settings, real-time toolcall/token display, and click-to-navigate child sessions."
+      },
+      "repository": {
+        "url": "https://github.com/HuanLinOTO/dsh-plugin-yet-another-subagent"
+      },
+      "metadata": {
+        "category": "other",
+        "keywords": [],
+        "labels": [
+          "certified"
+        ]
+      },
+      "versions": [
+        {
+          "version": "0.5.1",
+          "publishTimestamp": 1790761796,
+          "source": {
+            "type": "npm"
+          }
+        }
+      ]
+    },
+    {
       "name": "@huiliyi37/dsh-tianshu-tui",
       "title": {
         "en": "@huiliyi37/dsh-tianshu-tui",
@@ -367,10 +882,46 @@
       },
       "versions": [
         {
-          "version": "1.0.0-rc.2",
-          "publishTimestamp": 1790766731,
+          "version": "1.0.0-rc.10",
+          "publishTimestamp": 1795336204,
           "source": {
             "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.3 <0.3.0-0"
+          }
+        }
+      ]
+    },
+    {
+      "name": "@hyzyn/dsh-plugin-kit",
+      "title": {
+        "en": "@hyzyn/dsh-plugin-kit",
+        "zh": "@hyzyn/dsh-plugin-kit"
+      },
+      "description": {
+        "en": "通用 DSH 插件库（pnpm monorepo）：模板插件、插件开发工具包、一键聚合安装包。根包同时是全家桶 bundle（dsh.bundle.patch），DSH 与插件市场可直接识别安装。",
+        "zh": "通用 DSH 插件库（pnpm monorepo）：模板插件、插件开发工具包、一键聚合安装包。根包同时是全家桶 bundle（dsh.bundle.patch），DSH 与插件市场可直接识别安装。"
+      },
+      "repository": {
+        "url": "https://github.com/hyzyn/dsh-plugin-kit"
+      },
+      "metadata": {
+        "category": "ui",
+        "keywords": [],
+        "labels": [
+          "certified"
+        ]
+      },
+      "versions": [
+        {
+          "version": "0.1.81",
+          "publishTimestamp": 1795013087,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": "^0.1.7-rc.2 || ^0.2.0-rc.1 || ^0.2.0-rc.2 || ^0.2.1-alpha.1 || ^0.2.1-alpha.2 || ^0.2.1-alpha.5 || ^0.2.1-rc.1 || ^0.2.1-rc.2 || ^0.2.1-rc.3 || ^0.2.1-rc.4 || ^0.2.1-rc.5 || ^0.2.2-alpha.3 || ^0.2.2-rc.1 || ^0.2.2-rc.2 || ^0.2.2-rc.3 || ^0.2.2-rc.4"
           }
         }
       ]
@@ -397,10 +948,74 @@
       },
       "versions": [
         {
-          "version": "0.1.37",
-          "publishTimestamp": 1793157751,
+          "version": "0.1.43",
+          "publishTimestamp": 1795099655,
           "source": {
             "type": "npm"
+          }
+        }
+      ]
+    },
+    {
+      "name": "@icelily/dsh-gitbash-preset",
+      "title": {
+        "en": "@icelily/dsh-gitbash-preset",
+        "zh": "@icelily/dsh-gitbash-preset"
+      },
+      "description": {
+        "en": "DeepSeek Harness plugin: installs the 'minimal-gitbash' agent preset — the Windows variant of the shipped minimal preset that routes the bash tool through Git for Windows bash (MSYS), with automatic shell discovery and sandbox-aware gating.",
+        "zh": "DeepSeek Harness plugin: installs the 'minimal-gitbash' agent preset — the Windows variant of the shipped minimal preset that routes the bash tool through Git for Windows bash (MSYS), with automatic shell discovery and sandbox-aware gating."
+      },
+      "author": "icelily",
+      "repository": {
+        "url": "https://github.com/liceses/dsh-gitbash-preset"
+      },
+      "metadata": {
+        "category": "agent",
+        "keywords": [],
+        "labels": [
+          "certified"
+        ]
+      },
+      "versions": [
+        {
+          "version": "0.1.2",
+          "publishTimestamp": 1786903954,
+          "source": {
+            "type": "npm"
+          }
+        }
+      ]
+    },
+    {
+      "name": "@jingyi0605/codingns4dsh",
+      "title": {
+        "en": "@jingyi0605/codingns4dsh",
+        "zh": "@jingyi0605/codingns4dsh"
+      },
+      "description": {
+        "en": "为 DSH 集成多种编程 Agent、项目管理、智能助理与远程访问。",
+        "zh": "为 DSH 集成多种编程 Agent、项目管理、智能助理与远程访问。"
+      },
+      "repository": {
+        "url": "https://github.com/jingyi0605/Codingns4DSH"
+      },
+      "metadata": {
+        "category": "dev",
+        "keywords": [],
+        "labels": [
+          "certified"
+        ]
+      },
+      "versions": [
+        {
+          "version": "0.2.0-rc.3",
+          "publishTimestamp": 1791114528,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.0-rc.2 <=0.2.0-rc.2"
           }
         }
       ]
@@ -427,8 +1042,8 @@
       },
       "versions": [
         {
-          "version": "0.1.12",
-          "publishTimestamp": 1792471353,
+          "version": "0.1.21",
+          "publishTimestamp": 1794806405,
           "source": {
             "type": "npm"
           }
@@ -458,8 +1073,8 @@
       },
       "versions": [
         {
-          "version": "3.27.2",
-          "publishTimestamp": 1792770154,
+          "version": "3.27.5",
+          "publishTimestamp": 1794753617,
           "source": {
             "type": "npm"
           }
@@ -488,10 +1103,73 @@
       },
       "versions": [
         {
-          "version": "0.25.5",
-          "publishTimestamp": 1792999622,
+          "version": "0.82.0",
+          "publishTimestamp": 1795341682,
           "source": {
             "type": "npm"
+          }
+        }
+      ]
+    },
+    {
+      "name": "@loongsuite/dsh-plugin",
+      "title": {
+        "en": "@loongsuite/dsh-plugin",
+        "zh": "@loongsuite/dsh-plugin"
+      },
+      "description": {
+        "en": "Standalone OpenTelemetry GenAI observability plugin for DeepSeek Harness",
+        "zh": "Standalone OpenTelemetry GenAI observability plugin for DeepSeek Harness"
+      },
+      "repository": {
+        "url": "https://github.com/loongsuite/dsh-plugin"
+      },
+      "metadata": {
+        "category": "agent",
+        "keywords": [],
+        "labels": [
+          "certified"
+        ]
+      },
+      "versions": [
+        {
+          "version": "0.1.3",
+          "publishTimestamp": 1791790806,
+          "source": {
+            "type": "npm"
+          }
+        }
+      ]
+    },
+    {
+      "name": "@mars-sea/dsh-commandcode-provider",
+      "title": {
+        "en": "@mars-sea/dsh-commandcode-provider",
+        "zh": "@mars-sea/dsh-commandcode-provider"
+      },
+      "description": {
+        "en": "Unofficial DeepSeek Harness LLM provider plugin for Command Code, ported from pi-commandcode-provider (MIT). Registers the 'commandcode' provider route with a Models-page card and live model catalog.",
+        "zh": "Unofficial DeepSeek Harness LLM provider plugin for Command Code, ported from pi-commandcode-provider (MIT). Registers the 'commandcode' provider route with a Models-page card and live model catalog."
+      },
+      "repository": {
+        "url": "https://github.com/Mars-Sea/dsh-commandcode-provider"
+      },
+      "metadata": {
+        "category": "tool",
+        "keywords": [],
+        "labels": [
+          "certified"
+        ]
+      },
+      "versions": [
+        {
+          "version": "0.19.0",
+          "publishTimestamp": 1795355233,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.1 <0.2.3-0 || >=0.2.3-alpha.2 <0.2.4-0"
           }
         }
       ]
@@ -506,6 +1184,7 @@
         "en": "DSH Agency Agents — 为 DeepSeek Harness 提供 331 名可召唤的专业智能体 · 331 summonable domain experts for DeepSeek Harness",
         "zh": "DSH Agency Agents — 为 DeepSeek Harness 提供 331 名可召唤的专业智能体 · 331 summonable domain experts for DeepSeek Harness"
       },
+      "author": "MichengAI",
       "repository": {
         "url": "https://github.com/MichengAI/dsh-agency-agents"
       },
@@ -518,13 +1197,13 @@
       },
       "versions": [
         {
-          "version": "1.2.15",
-          "publishTimestamp": 1793004263,
+          "version": "1.3.1",
+          "publishTimestamp": 1795233777,
           "source": {
             "type": "npm"
           },
           "engines": {
-            "dsh": ">=0.2.0-rc.1 <0.3.0-0"
+            "dsh": ">=0.2.2-rc.2 <0.3.0-0"
           }
         }
       ]
@@ -539,6 +1218,7 @@
         "en": "归档、恢复、收藏和永久删除会话，并诊断损坏的会话日志。 · Archive, restore, favorite, and permanently delete sessions, and diagnose damaged session logs.",
         "zh": "归档、恢复、收藏和永久删除会话，并诊断损坏的会话日志。 · Archive, restore, favorite, and permanently delete sessions, and diagnose damaged session logs."
       },
+      "author": "MichengAI",
       "repository": {
         "url": "https://github.com/MichengAI/dsh-archive-manager"
       },
@@ -551,13 +1231,13 @@
       },
       "versions": [
         {
-          "version": "1.1.16",
-          "publishTimestamp": 1793010133,
+          "version": "1.4.1",
+          "publishTimestamp": 1795142186,
           "source": {
             "type": "npm"
           },
           "engines": {
-            "dsh": ">=0.2.0-rc.1 <0.3.0-0"
+            "dsh": ">=0.2.2-rc.1 <0.3.0-0"
           }
         }
       ]
@@ -572,6 +1252,7 @@
         "en": "DSH Codex UI — 为 DeepSeek Harness Web 提供 Codex 风格侧栏、工作区会话树、全局搜索和轮次导航 · A Codex-style sidebar, workspace session tree, global search, and turn navigation for DSH",
         "zh": "DSH Codex UI — 为 DeepSeek Harness Web 提供 Codex 风格侧栏、工作区会话树、全局搜索和轮次导航 · A Codex-style sidebar, workspace session tree, global search, and turn navigation for DSH"
       },
+      "author": "MichengAI",
       "repository": {
         "url": "https://github.com/MichengAI/dsh-codex-ui"
       },
@@ -584,13 +1265,13 @@
       },
       "versions": [
         {
-          "version": "1.1.49",
-          "publishTimestamp": 1792864561,
+          "version": "2.4.3",
+          "publishTimestamp": 1795351217,
           "source": {
             "type": "npm"
           },
           "engines": {
-            "dsh": ">=0.2.0-rc.1 <0.3.0-0"
+            "dsh": ">=0.2.2-rc.1 <0.3.0-0"
           }
         }
       ]
@@ -605,6 +1286,7 @@
         "en": "把主流即时通讯平台接入本机 DSH，在聊天窗口里直接用 Agent。",
         "zh": "把主流即时通讯平台接入本机 DSH，在聊天窗口里直接用 Agent。"
       },
+      "author": "MichengAI",
       "repository": {
         "url": "https://github.com/MichengAI/dsh-im-connect"
       },
@@ -617,13 +1299,13 @@
       },
       "versions": [
         {
-          "version": "1.0.19",
-          "publishTimestamp": 1793099589,
+          "version": "1.0.51",
+          "publishTimestamp": 1795392700,
           "source": {
             "type": "npm"
           },
           "engines": {
-            "dsh": ">=0.2.0-rc.1 <0.3.0-0"
+            "dsh": ">=0.2.2-rc.1 <0.3.0-0"
           }
         }
       ]
@@ -638,6 +1320,7 @@
         "en": "DSH Skills Manager — 在 DeepSeek Harness 中统一加载并安全管理本机 Agent Skills · Load and safely manage local Agent Skills in DSH",
         "zh": "DSH Skills Manager — 在 DeepSeek Harness 中统一加载并安全管理本机 Agent Skills · Load and safely manage local Agent Skills in DSH"
       },
+      "author": "MichengAI",
       "repository": {
         "url": "https://github.com/MichengAI/dsh-skills-manager"
       },
@@ -650,13 +1333,43 @@
       },
       "versions": [
         {
-          "version": "1.2.20",
-          "publishTimestamp": 1792994604,
+          "version": "1.5.0",
+          "publishTimestamp": 1795068719,
           "source": {
             "type": "npm"
           },
           "engines": {
-            "dsh": ">=0.2.0-rc.1 <0.3.0-0"
+            "dsh": ">=0.2.2-rc.1 <0.3.0-0"
+          }
+        }
+      ]
+    },
+    {
+      "name": "@modusensus/dsh-mneme",
+      "title": {
+        "en": "@modusensus/dsh-mneme",
+        "zh": "@modusensus/dsh-mneme"
+      },
+      "description": {
+        "en": "Structured memory engine for DeepSeek Harness. Offline semantic search, entity-attribute-timeline, autoDream self-consolidation, and human-editable Markdown storage.",
+        "zh": "Structured memory engine for DeepSeek Harness. Offline semantic search, entity-attribute-timeline, autoDream self-consolidation, and human-editable Markdown storage."
+      },
+      "repository": {
+        "url": "https://github.com/modusensus/dsh-mneme"
+      },
+      "metadata": {
+        "category": "agent",
+        "keywords": [],
+        "labels": [
+          "certified"
+        ]
+      },
+      "versions": [
+        {
+          "version": "0.17.0",
+          "publishTimestamp": 1795359065,
+          "source": {
+            "type": "npm"
           }
         }
       ]
@@ -684,8 +1397,8 @@
       },
       "versions": [
         {
-          "version": "0.6.5",
-          "publishTimestamp": 1792945466,
+          "version": "0.7.4",
+          "publishTimestamp": 1795155365,
           "source": {
             "type": "npm"
           }
@@ -714,8 +1427,8 @@
       },
       "versions": [
         {
-          "version": "0.1.3",
-          "publishTimestamp": 1792611850,
+          "version": "0.1.6",
+          "publishTimestamp": 1794784276,
           "source": {
             "type": "npm"
           }
@@ -744,8 +1457,69 @@
       },
       "versions": [
         {
-          "version": "0.1.7",
-          "publishTimestamp": 1792305971,
+          "version": "0.1.10",
+          "publishTimestamp": 1794784220,
+          "source": {
+            "type": "npm"
+          }
+        }
+      ]
+    },
+    {
+      "name": "@nanmicoder/dsh-auto-mode",
+      "title": {
+        "en": "@nanmicoder/dsh-auto-mode",
+        "zh": "@nanmicoder/dsh-auto-mode"
+      },
+      "description": {
+        "en": "Sandbox-first automatic permission policy for DeepSeek Harness",
+        "zh": "Sandbox-first automatic permission policy for DeepSeek Harness"
+      },
+      "author": "程序员阿江",
+      "repository": {
+        "url": "https://github.com/NanmiCoder/dsh-auto-mode"
+      },
+      "metadata": {
+        "category": "other",
+        "keywords": [],
+        "labels": [
+          "certified"
+        ]
+      },
+      "versions": [
+        {
+          "version": "0.2.0",
+          "publishTimestamp": 1790690501,
+          "source": {
+            "type": "npm"
+          }
+        }
+      ]
+    },
+    {
+      "name": "@noob-stupid/dsh-plugin-console",
+      "title": {
+        "en": "@noob-stupid/dsh-plugin-console",
+        "zh": "@noob-stupid/dsh-plugin-console"
+      },
+      "description": {
+        "en": "DSH plugin management panel & marketplace: one-click enable/disable, multi-source market (GitHub/Gitee/custom), static-index market (500+ plugins / 300 skills), skills, suites, and one-click framework upgrade.",
+        "zh": "DSH plugin management panel & marketplace: one-click enable/disable, multi-source market (GitHub/Gitee/custom), static-index market (500+ plugins / 300 skills), skills, suites, and one-click framework upgrade."
+      },
+      "repository": {
+        "url": "https://github.com/Noob-stupid/dsh-plugin-hub"
+      },
+      "metadata": {
+        "category": "tool",
+        "keywords": [],
+        "labels": [
+          "certified"
+        ]
+      },
+      "versions": [
+        {
+          "version": "0.5.115",
+          "publishTimestamp": 1795191499,
           "source": {
             "type": "npm"
           }
@@ -775,13 +1549,44 @@
       },
       "versions": [
         {
-          "version": "0.7.5",
-          "publishTimestamp": 1793163299,
+          "version": "0.7.11",
+          "publishTimestamp": 1793714643,
           "source": {
             "type": "npm"
           },
           "engines": {
             "dsh": ">=0.2.1-0 <0.3.0"
+          }
+        }
+      ]
+    },
+    {
+      "name": "@picgo/dsh-plugin",
+      "title": {
+        "en": "@picgo/dsh-plugin",
+        "zh": "@picgo/dsh-plugin"
+      },
+      "description": {
+        "en": "Upload images and files to your image host from DeepSeek Harness, powered by PicGo",
+        "zh": "Upload images and files to your image host from DeepSeek Harness, powered by PicGo"
+      },
+      "author": "Molunerfinn",
+      "repository": {
+        "url": "https://github.com/PicGo/dsh-plugin"
+      },
+      "metadata": {
+        "category": "vision",
+        "keywords": [],
+        "labels": [
+          "certified"
+        ]
+      },
+      "versions": [
+        {
+          "version": "0.3.0",
+          "publishTimestamp": 1792998562,
+          "source": {
+            "type": "npm"
           }
         }
       ]
@@ -809,8 +1614,189 @@
       },
       "versions": [
         {
-          "version": "1.17.1",
-          "publishTimestamp": 1792902356,
+          "version": "1.35.0",
+          "publishTimestamp": 1795107920,
+          "source": {
+            "type": "npm"
+          }
+        }
+      ]
+    },
+    {
+      "name": "@rain-kl/dsh-preset-plus",
+      "title": {
+        "en": "@rain-kl/dsh-preset-plus",
+        "zh": "@rain-kl/dsh-preset-plus"
+      },
+      "description": {
+        "en": "DeepSeek Harness universal preset enhancement plugin: an editable preset editor (system/user/assistant entries + camouflage model output prepopulation)",
+        "zh": "DeepSeek Harness universal preset enhancement plugin: an editable preset editor (system/user/assistant entries + camouflage model output prepopulation)"
+      },
+      "author": "Rain-kl",
+      "repository": {
+        "url": "https://github.com/Rain-kl/dsh-preset-plus"
+      },
+      "metadata": {
+        "category": "agent",
+        "keywords": [],
+        "labels": [
+          "certified"
+        ]
+      },
+      "versions": [
+        {
+          "version": "0.2.0",
+          "publishTimestamp": 1793539176,
+          "source": {
+            "type": "npm"
+          }
+        }
+      ]
+    },
+    {
+      "name": "@riffkit/dsh-plugin",
+      "title": {
+        "en": "@riffkit/dsh-plugin",
+        "zh": "@riffkit/dsh-plugin"
+      },
+      "description": {
+        "en": "Riff winning short videos — give one source (a TikTok link, an uploaded video, or an analyzed template) and the backend riffs its emotion formula into your own AI video (post-ready short-form or UGC-style ad creative), with optional digital character, product placement, and language.",
+        "zh": "Riff winning short videos — give one source (a TikTok link, an uploaded video, or an analyzed template) and the backend riffs its emotion formula into your own AI video (post-ready short-form or UGC-style ad creative), with optional digital character, product placement, and language."
+      },
+      "repository": {
+        "url": "https://github.com/riffkit/dsh-plugin"
+      },
+      "metadata": {
+        "category": "agent",
+        "keywords": [],
+        "labels": [
+          "certified"
+        ]
+      },
+      "versions": [
+        {
+          "version": "1.10.10",
+          "publishTimestamp": 1794663836,
+          "source": {
+            "type": "npm"
+          }
+        }
+      ]
+    },
+    {
+      "name": "@sanqi-normal/dsh-webui-market-plugin",
+      "title": {
+        "en": "@sanqi-normal/dsh-webui-market-plugin",
+        "zh": "@sanqi-normal/dsh-webui-market-plugin"
+      },
+      "description": {
+        "en": "In-harness community plugin market for the dsh web GUI: browse awesome-dsh-plugin.com, install and uninstall plugins into a profile",
+        "zh": "In-harness community plugin market for the dsh web GUI: browse awesome-dsh-plugin.com, install and uninstall plugins into a profile"
+      },
+      "repository": {
+        "url": "https://github.com/Sanqi-normal/dsh-webui-market-plugin"
+      },
+      "metadata": {
+        "category": "agent",
+        "keywords": [],
+        "labels": [
+          "certified"
+        ]
+      },
+      "versions": [
+        {
+          "version": "0.5.5",
+          "publishTimestamp": 1787028194,
+          "source": {
+            "type": "npm"
+          }
+        }
+      ]
+    },
+    {
+      "name": "@senguoyun/dsh-arkme",
+      "title": {
+        "en": "@senguoyun/dsh-arkme",
+        "zh": "@senguoyun/dsh-arkme"
+      },
+      "description": {
+        "en": "Arkme login and send-to-self sidebar integration for DeepSeek Harness",
+        "zh": "Arkme login and send-to-self sidebar integration for DeepSeek Harness"
+      },
+      "repository": {
+        "url": "https://github.com/hamburgerjumps-sketch/arkme-dsh-plugin"
+      },
+      "metadata": {
+        "category": "other",
+        "keywords": [],
+        "labels": [
+          "certified"
+        ]
+      },
+      "versions": [
+        {
+          "version": "3.0.73",
+          "publishTimestamp": 1795371492,
+          "source": {
+            "type": "npm"
+          }
+        }
+      ]
+    },
+    {
+      "name": "@shengsheng/dsh-taskboard",
+      "title": {
+        "en": "@shengsheng/dsh-taskboard",
+        "zh": "@shengsheng/dsh-taskboard"
+      },
+      "description": {
+        "en": "Native local project taskboard bundle for DeepSeek Harness",
+        "zh": "Native local project taskboard bundle for DeepSeek Harness"
+      },
+      "repository": {
+        "url": "https://github.com/shengsheng90/DSH-taskboard"
+      },
+      "metadata": {
+        "category": "chat",
+        "keywords": [],
+        "labels": [
+          "certified"
+        ]
+      },
+      "versions": [
+        {
+          "version": "0.1.9",
+          "publishTimestamp": 1791876907,
+          "source": {
+            "type": "npm"
+          }
+        }
+      ]
+    },
+    {
+      "name": "@springbrand/dsh-plugin-marketplace",
+      "title": {
+        "en": "@springbrand/dsh-plugin-marketplace",
+        "zh": "@springbrand/dsh-plugin-marketplace"
+      },
+      "description": {
+        "en": "A visual plugin marketplace for DeepSeek Harness profiles.",
+        "zh": "A visual plugin marketplace for DeepSeek Harness profiles."
+      },
+      "repository": {
+        "url": "https://github.com/springbrand-lab/dsh-plugin-market"
+      },
+      "metadata": {
+        "category": "hub",
+        "keywords": [],
+        "labels": [
+          "certified"
+        ]
+      },
+      "versions": [
+        {
+          "version": "1.0.8",
+          "publishTimestamp": 1787054878,
           "source": {
             "type": "npm"
           }
@@ -839,8 +1825,68 @@
       },
       "versions": [
         {
-          "version": "0.5.2",
-          "publishTimestamp": 1791788671,
+          "version": "0.5.5",
+          "publishTimestamp": 1793375955,
+          "source": {
+            "type": "npm"
+          }
+        }
+      ]
+    },
+    {
+      "name": "@tencentcloudadp/dsh-adp",
+      "title": {
+        "en": "@tencentcloudadp/dsh-adp",
+        "zh": "@tencentcloudadp/dsh-adp"
+      },
+      "description": {
+        "en": "Tencent Cloud ADP as a DeepSeek Harness out-of-tree plugin bundle",
+        "zh": "Tencent Cloud ADP as a DeepSeek Harness out-of-tree plugin bundle"
+      },
+      "repository": {
+        "url": "https://github.com/TencentCloudADP/Tencent-ADP-dsh-plugin"
+      },
+      "metadata": {
+        "category": "other",
+        "keywords": [],
+        "labels": [
+          "certified"
+        ]
+      },
+      "versions": [
+        {
+          "version": "0.1.2",
+          "publishTimestamp": 1788942261,
+          "source": {
+            "type": "npm"
+          }
+        }
+      ]
+    },
+    {
+      "name": "@w2112515/dsh-plugin-marketplace",
+      "title": {
+        "en": "@w2112515/dsh-plugin-marketplace",
+        "zh": "@w2112515/dsh-plugin-marketplace"
+      },
+      "description": {
+        "en": "Out-of-tree installable plugin marketplace bundle for DeepSeek Harness",
+        "zh": "Out-of-tree installable plugin marketplace bundle for DeepSeek Harness"
+      },
+      "repository": {
+        "url": "https://github.com/w2112515/dsh-plugin-marketplace"
+      },
+      "metadata": {
+        "category": "hub",
+        "keywords": [],
+        "labels": [
+          "certified"
+        ]
+      },
+      "versions": [
+        {
+          "version": "0.2.4",
+          "publishTimestamp": 1787068680,
           "source": {
             "type": "npm"
           }
@@ -869,8 +1915,8 @@
       },
       "versions": [
         {
-          "version": "2.17.5",
-          "publishTimestamp": 1792820366,
+          "version": "2.17.10",
+          "publishTimestamp": 1795385055,
           "source": {
             "type": "npm"
           }
@@ -899,13 +1945,13 @@
       },
       "versions": [
         {
-          "version": "1.9.4",
-          "publishTimestamp": 1793167326,
+          "version": "1.16.0",
+          "publishTimestamp": 1795266256,
           "source": {
             "type": "npm"
           },
           "engines": {
-            "dsh": ">=0.1.7-rc.2"
+            "dsh": ">=0.1.7-rc.2 <0.3.0"
           }
         }
       ]
@@ -933,8 +1979,8 @@
       },
       "versions": [
         {
-          "version": "5.6.0",
-          "publishTimestamp": 1792806648,
+          "version": "5.10.0",
+          "publishTimestamp": 1793724813,
           "source": {
             "type": "npm"
           }
@@ -963,8 +2009,8 @@
       },
       "versions": [
         {
-          "version": "0.3.6",
-          "publishTimestamp": 1792463434,
+          "version": "0.3.8",
+          "publishTimestamp": 1794122465,
           "source": {
             "type": "npm"
           }
@@ -1024,8 +2070,8 @@
       },
       "versions": [
         {
-          "version": "2.0.3",
-          "publishTimestamp": 1792596172,
+          "version": "2.0.4",
+          "publishTimestamp": 1793974605,
           "source": {
             "type": "npm"
           }
@@ -1054,8 +2100,8 @@
       },
       "versions": [
         {
-          "version": "1.10.46",
-          "publishTimestamp": 1792947606,
+          "version": "1.13.22",
+          "publishTimestamp": 1795375410,
           "source": {
             "type": "npm"
           }
@@ -1084,8 +2130,38 @@
       },
       "versions": [
         {
-          "version": "0.1.0-rc.12",
-          "publishTimestamp": 1791452147,
+          "version": "0.1.0-rc.13",
+          "publishTimestamp": 1794325706,
+          "source": {
+            "type": "npm"
+          }
+        }
+      ]
+    },
+    {
+      "name": "@zseven-w/dsh-crew",
+      "title": {
+        "en": "@zseven-w/dsh-crew",
+        "zh": "@zseven-w/dsh-crew"
+      },
+      "description": {
+        "en": "DeepSeek Harness plugin: dispatch work to DSH agents from Claude Code / Codex, as native subagents with live progress",
+        "zh": "DeepSeek Harness plugin: dispatch work to DSH agents from Claude Code / Codex, as native subagents with live progress"
+      },
+      "repository": {
+        "url": "https://github.com/ZSeven-W/dsh-crew"
+      },
+      "metadata": {
+        "category": "agent",
+        "keywords": [],
+        "labels": [
+          "certified"
+        ]
+      },
+      "versions": [
+        {
+          "version": "0.1.0-rc.15",
+          "publishTimestamp": 1794325671,
           "source": {
             "type": "npm"
           }
@@ -1114,8 +2190,38 @@
       },
       "versions": [
         {
-          "version": "0.1.0-rc.10",
-          "publishTimestamp": 1789354555,
+          "version": "0.1.0-rc.12",
+          "publishTimestamp": 1794326112,
+          "source": {
+            "type": "npm"
+          }
+        }
+      ]
+    },
+    {
+      "name": "@zseven-w/dsh-noema",
+      "title": {
+        "en": "@zseven-w/dsh-noema",
+        "zh": "@zseven-w/dsh-noema"
+      },
+      "description": {
+        "en": "Noema long-term memory plugin for DSH: durable, inspectable agent memory with recall tools and a settings page.",
+        "zh": "Noema long-term memory plugin for DSH: durable, inspectable agent memory with recall tools and a settings page."
+      },
+      "repository": {
+        "url": "https://github.com/ZSeven-W/dsh-noema"
+      },
+      "metadata": {
+        "category": "agent",
+        "keywords": [],
+        "labels": [
+          "certified"
+        ]
+      },
+      "versions": [
+        {
+          "version": "0.1.0-rc.6",
+          "publishTimestamp": 1791260402,
           "source": {
             "type": "npm"
           }
@@ -1144,8 +2250,70 @@
       },
       "versions": [
         {
-          "version": "0.1.0-rc.13",
-          "publishTimestamp": 1791320605,
+          "version": "0.1.0-rc.15",
+          "publishTimestamp": 1794339526,
+          "source": {
+            "type": "npm"
+          }
+        }
+      ]
+    },
+    {
+      "name": "aegis",
+      "title": {
+        "en": "aegis",
+        "zh": "aegis"
+      },
+      "description": {
+        "en": "Make AI coding agents architecture-aware: baseline-first, evidence-verified, drift-checked, and safe across long tasks.",
+        "zh": "Make AI coding agents architecture-aware: baseline-first, evidence-verified, drift-checked, and safe across long tasks."
+      },
+      "author": "Quildreen Motta",
+      "repository": {
+        "url": "https://github.com/GanyuanRan/Aegis"
+      },
+      "metadata": {
+        "category": "dev",
+        "keywords": [],
+        "labels": [
+          "certified"
+        ]
+      },
+      "versions": [
+        {
+          "version": "0.1.0",
+          "publishTimestamp": 1339289317,
+          "source": {
+            "type": "npm"
+          }
+        }
+      ]
+    },
+    {
+      "name": "billion-context",
+      "title": {
+        "en": "billion-context",
+        "zh": "billion-context"
+      },
+      "description": {
+        "en": "A context-compression plugin — small context windows (a 100K context is enough), 5x fewer tokens, month-long single sessions (billions of tokens), and compressi",
+        "zh": "A context-compression plugin — small context windows (a 100K context is enough), 5x fewer tokens, month-long single sessions (billions of tokens), and compressi"
+      },
+      "author": "ranxianglei",
+      "repository": {
+        "url": "https://github.com/ranxianglei/billion-context"
+      },
+      "metadata": {
+        "category": "dev",
+        "keywords": [],
+        "labels": [
+          "certified"
+        ]
+      },
+      "versions": [
+        {
+          "version": "0.1.216",
+          "publishTimestamp": 1794905865,
           "source": {
             "type": "npm"
           }
@@ -1175,8 +2343,8 @@
       },
       "versions": [
         {
-          "version": "1.9.1",
-          "publishTimestamp": 1792806617,
+          "version": "2.0.0",
+          "publishTimestamp": 1794880381,
           "source": {
             "type": "npm"
           }
@@ -1206,8 +2374,8 @@
       },
       "versions": [
         {
-          "version": "2.6.19",
-          "publishTimestamp": 1792823838,
+          "version": "2.8.2",
+          "publishTimestamp": 1795336823,
           "source": {
             "type": "npm"
           }
@@ -1236,13 +2404,13 @@
       },
       "versions": [
         {
-          "version": "0.5.7",
-          "publishTimestamp": 1792805256,
+          "version": "0.6.0",
+          "publishTimestamp": 1794107838,
           "source": {
             "type": "npm"
           },
           "engines": {
-            "dsh": ">=0.2.0-rc.2"
+            "dsh": ">=0.2.2-rc.1"
           }
         }
       ]
@@ -1270,8 +2438,8 @@
       },
       "versions": [
         {
-          "version": "0.5.19",
-          "publishTimestamp": 1792945572,
+          "version": "0.6.7",
+          "publishTimestamp": 1795239817,
           "source": {
             "type": "npm"
           }
@@ -1301,8 +2469,8 @@
       },
       "versions": [
         {
-          "version": "0.5.2",
-          "publishTimestamp": 1792848024,
+          "version": "0.5.4",
+          "publishTimestamp": 1793032559,
           "source": {
             "type": "npm"
           }
@@ -1340,6 +2508,36 @@
       ]
     },
     {
+      "name": "dsh-at-file",
+      "title": {
+        "en": "dsh-at-file",
+        "zh": "dsh-at-file"
+      },
+      "description": {
+        "en": "Codex-style @path references for the DeepSeek Harness web GUI: search workspace paths without injecting file content",
+        "zh": "Codex-style @path references for the DeepSeek Harness web GUI: search workspace paths without injecting file content"
+      },
+      "repository": {
+        "url": "https://github.com/FSMargoo/dsh-at-file"
+      },
+      "metadata": {
+        "category": "tool",
+        "keywords": [],
+        "labels": [
+          "certified"
+        ]
+      },
+      "versions": [
+        {
+          "version": "0.6.3",
+          "publishTimestamp": 1787153426,
+          "source": {
+            "type": "npm"
+          }
+        }
+      ]
+    },
+    {
       "name": "dsh-auto-memory",
       "title": {
         "en": "dsh-auto-memory",
@@ -1361,10 +2559,44 @@
       },
       "versions": [
         {
-          "version": "1.2.0",
-          "publishTimestamp": 1793018102,
+          "version": "1.11.0",
+          "publishTimestamp": 1795117091,
           "source": {
             "type": "npm"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-auto-review",
+      "title": {
+        "en": "dsh-auto-review",
+        "zh": "dsh-auto-review"
+      },
+      "description": {
+        "en": "Second-model AI auto-review for DeepSeek Harness approval requests: a read-only reviewer subagent decides allow/deny on the approval answerer chain, with fail-closed fallback and full session-log audit.",
+        "zh": "Second-model AI auto-review for DeepSeek Harness approval requests: a read-only reviewer subagent decides allow/deny on the approval answerer chain, with fail-closed fallback and full session-log audit."
+      },
+      "author": "PerryLink",
+      "repository": {
+        "url": "https://github.com/PerryLink/dsh-auto-review"
+      },
+      "metadata": {
+        "category": "agent",
+        "keywords": [],
+        "labels": [
+          "certified"
+        ]
+      },
+      "versions": [
+        {
+          "version": "0.15.4",
+          "publishTimestamp": 1795334277,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-0 <0.3.0 || >=0.2.2-0 <0.3.0 || >=0.2.3-0 <0.3.0-0"
           }
         }
       ]
@@ -1391,8 +2623,41 @@
       },
       "versions": [
         {
-          "version": "0.3.8",
-          "publishTimestamp": 1791873248,
+          "version": "0.4.0",
+          "publishTimestamp": 1795182582,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-rc.1 <0.2.2-0 || >=0.2.2-rc.5 <0.2.3-0"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-better-sidebar",
+      "title": {
+        "en": "dsh-better-sidebar",
+        "zh": "dsh-better-sidebar"
+      },
+      "description": {
+        "en": "更顺手的侧边栏：文件树、快捷入口与多面板布局一次到位。",
+        "zh": "更顺手的侧边栏：文件树、快捷入口与多面板布局一次到位。"
+      },
+      "repository": {
+        "url": "https://github.com/omdsh-dev/DSH-better-sidebar"
+      },
+      "metadata": {
+        "category": "ui",
+        "keywords": [],
+        "labels": [
+          "certified"
+        ]
+      },
+      "versions": [
+        {
+          "version": "0.32.1",
+          "publishTimestamp": 1794491586,
           "source": {
             "type": "npm"
           }
@@ -1421,8 +2686,8 @@
       },
       "versions": [
         {
-          "version": "2.2.2",
-          "publishTimestamp": 1793018974,
+          "version": "2.5.2",
+          "publishTimestamp": 1794500423,
           "source": {
             "type": "npm"
           },
@@ -1455,8 +2720,8 @@
       },
       "versions": [
         {
-          "version": "0.4.0",
-          "publishTimestamp": 1792570271,
+          "version": "0.5.0",
+          "publishTimestamp": 1794232198,
           "source": {
             "type": "npm"
           }
@@ -1486,8 +2751,8 @@
       },
       "versions": [
         {
-          "version": "0.26.2",
-          "publishTimestamp": 1792463290,
+          "version": "0.26.8",
+          "publishTimestamp": 1795002620,
           "source": {
             "type": "npm"
           },
@@ -1520,10 +2785,75 @@
       },
       "versions": [
         {
-          "version": "1.5.19",
-          "publishTimestamp": 1793166868,
+          "version": "2.0.4",
+          "publishTimestamp": 1794956423,
           "source": {
             "type": "npm"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-chat-timeline",
+      "title": {
+        "en": "dsh-chat-timeline",
+        "zh": "dsh-chat-timeline"
+      },
+      "description": {
+        "en": "DeepSeek 官网风格右侧消息时间线：常驻显示当前会话的用户消息卡片，悬停高亮、重点标记、平滑跳转与回退联动。",
+        "zh": "DeepSeek 官网风格右侧消息时间线：常驻显示当前会话的用户消息卡片，悬停高亮、重点标记、平滑跳转与回退联动。"
+      },
+      "author": "jjxjjjjiik-bot",
+      "repository": {
+        "url": "https://github.com/jjxjjjjiik-bot/dsh-chat-timeline"
+      },
+      "metadata": {
+        "category": "chat",
+        "keywords": [],
+        "labels": [
+          "certified"
+        ]
+      },
+      "versions": [
+        {
+          "version": "0.1.5",
+          "publishTimestamp": 1787738169,
+          "source": {
+            "type": "npm"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-checkpoint-rewind",
+      "title": {
+        "en": "dsh-checkpoint-rewind",
+        "zh": "dsh-checkpoint-rewind"
+      },
+      "description": {
+        "en": "Unified DSH checkpoints: session + workspace + config three-state snapshots with one-shot rollback — /checkpoint and /rewind commands, a checkpoint tool, automatic interval snapshots, a Settings page timeline with pairwise diffs, and seed-replay session rollback via the official sessions.create API",
+        "zh": "Unified DSH checkpoints: session + workspace + config three-state snapshots with one-shot rollback — /checkpoint and /rewind commands, a checkpoint tool, automatic interval snapshots, a Settings page timeline with pairwise diffs, and seed-replay session rollback via the official sessions.create API"
+      },
+      "author": "PerryLink",
+      "repository": {
+        "url": "https://github.com/PerryLink/dsh-checkpoint-rewind"
+      },
+      "metadata": {
+        "category": "chat",
+        "keywords": [],
+        "labels": [
+          "certified"
+        ]
+      },
+      "versions": [
+        {
+          "version": "0.6.37",
+          "publishTimestamp": 1795333685,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-0 <0.3.0 || >=0.2.2-0 <0.3.0 || >=0.2.3-0 <0.3.0-0"
           }
         }
       ]
@@ -1551,8 +2881,8 @@
       },
       "versions": [
         {
-          "version": "0.19.3",
-          "publishTimestamp": 1792932064,
+          "version": "0.22.0",
+          "publishTimestamp": 1795377035,
           "source": {
             "type": "npm"
           }
@@ -1581,8 +2911,38 @@
       },
       "versions": [
         {
-          "version": "0.17.0",
-          "publishTimestamp": 1792747166,
+          "version": "0.20.2",
+          "publishTimestamp": 1795145530,
+          "source": {
+            "type": "npm"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-client-liang-intensity-skin",
+      "title": {
+        "en": "dsh-client-liang-intensity-skin",
+        "zh": "dsh-client-liang-intensity-skin"
+      },
+      "description": {
+        "en": "滑动变祖：an opt-in adaptive reasoning slider skin for DeepSeek Harness",
+        "zh": "滑动变祖：an opt-in adaptive reasoning slider skin for DeepSeek Harness"
+      },
+      "repository": {
+        "url": "https://github.com/kingOfSoySauce/dsh-liang-skin"
+      },
+      "metadata": {
+        "category": "other",
+        "keywords": [],
+        "labels": [
+          "certified"
+        ]
+      },
+      "versions": [
+        {
+          "version": "0.1.6",
+          "publishTimestamp": 1787153773,
           "source": {
             "type": "npm"
           }
@@ -1612,8 +2972,8 @@
       },
       "versions": [
         {
-          "version": "0.2.0-alpha.10",
-          "publishTimestamp": 1792752897,
+          "version": "0.2.0-alpha.16",
+          "publishTimestamp": 1795076173,
           "source": {
             "type": "npm"
           }
@@ -1630,6 +2990,7 @@
         "en": "Codex 风格的推理等级滑条：把 DSH 输入框工具行的推理等级档位换成一条可拖动的连续滑条 / A Codex-style reasoning-effort slider for DeepSeek Harness",
         "zh": "Codex 风格的推理等级滑条：把 DSH 输入框工具行的推理等级档位换成一条可拖动的连续滑条 / A Codex-style reasoning-effort slider for DeepSeek Harness"
       },
+      "author": "Microqian2th",
       "repository": {
         "url": "https://github.com/Microqian2th/dsh-codex-effort-slider"
       },
@@ -1642,8 +3003,8 @@
       },
       "versions": [
         {
-          "version": "1.1.3",
-          "publishTimestamp": 1792281566,
+          "version": "1.1.9",
+          "publishTimestamp": 1795028940,
           "source": {
             "type": "npm"
           }
@@ -1673,10 +3034,13 @@
       },
       "versions": [
         {
-          "version": "3.2.0",
-          "publishTimestamp": 1793172022,
+          "version": "3.2.29",
+          "publishTimestamp": 1795366819,
           "source": {
             "type": "npm"
+          },
+          "engines": {
+            "dsh": "0.1.7-rc.2 || 0.2.0-rc.1 || 0.2.0-rc.2 || 0.2.1-alpha.1 || 0.2.1-alpha.2 || 0.2.1-alpha.3 || 0.2.1-alpha.4 || 0.2.1-alpha.5 || 0.2.1-rc.1 || 0.2.1-rc.2 || 0.2.1-rc.3 || 0.2.1-rc.4 || 0.2.1-rc.5 || 0.2.2-alpha.2 || 0.2.2-alpha.3 || >=0.2.2-rc.1 <0.2.3-0 || 0.2.3-alpha.2"
           }
         }
       ]
@@ -1703,8 +3067,8 @@
       },
       "versions": [
         {
-          "version": "1.1.1",
-          "publishTimestamp": 1793165527,
+          "version": "1.1.2",
+          "publishTimestamp": 1795272039,
           "source": {
             "type": "npm"
           },
@@ -1737,8 +3101,8 @@
       },
       "versions": [
         {
-          "version": "0.5.2",
-          "publishTimestamp": 1792938067,
+          "version": "0.6.3",
+          "publishTimestamp": 1795342812,
           "source": {
             "type": "npm"
           }
@@ -1767,8 +3131,8 @@
       },
       "versions": [
         {
-          "version": "0.1.84",
-          "publishTimestamp": 1792951492,
+          "version": "0.12.0",
+          "publishTimestamp": 1795298885,
           "source": {
             "type": "npm"
           }
@@ -1798,8 +3162,8 @@
       },
       "versions": [
         {
-          "version": "4.6.1",
-          "publishTimestamp": 1792961114,
+          "version": "4.18.7",
+          "publishTimestamp": 1795364421,
           "source": {
             "type": "npm"
           }
@@ -1829,10 +3193,44 @@
       },
       "versions": [
         {
-          "version": "5.12.1",
-          "publishTimestamp": 1793019409,
+          "version": "5.31.0",
+          "publishTimestamp": 1795340885,
           "source": {
             "type": "npm"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-context",
+      "title": {
+        "en": "dsh-context",
+        "zh": "dsh-context"
+      },
+      "description": {
+        "en": "实时显示上下文占用，避免聊到一半被压缩。",
+        "zh": "实时显示上下文占用，避免聊到一半被压缩。"
+      },
+      "author": "bowenliang123",
+      "repository": {
+        "url": "https://github.com/bowenliang123/dsh-context"
+      },
+      "metadata": {
+        "category": "ui",
+        "keywords": [],
+        "labels": [
+          "certified"
+        ]
+      },
+      "versions": [
+        {
+          "version": "0.87.1",
+          "publishTimestamp": 1795371681,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.0-rc.2 || >=0.2.1-rc.2 || >=0.2.2-rc.1"
           }
         }
       ]
@@ -1859,8 +3257,8 @@
       },
       "versions": [
         {
-          "version": "1.9.41",
-          "publishTimestamp": 1792987849,
+          "version": "1.9.85",
+          "publishTimestamp": 1795358630,
           "source": {
             "type": "npm"
           },
@@ -1892,8 +3290,8 @@
       },
       "versions": [
         {
-          "version": "0.5.0",
-          "publishTimestamp": 1792579145,
+          "version": "0.6.1",
+          "publishTimestamp": 1795323957,
           "source": {
             "type": "npm"
           },
@@ -1926,8 +3324,8 @@
       },
       "versions": [
         {
-          "version": "0.2.0",
-          "publishTimestamp": 1792736038,
+          "version": "0.5.3",
+          "publishTimestamp": 1794962794,
           "source": {
             "type": "npm"
           }
@@ -1957,8 +3355,8 @@
       },
       "versions": [
         {
-          "version": "0.1.19",
-          "publishTimestamp": 1792993929,
+          "version": "0.1.23",
+          "publishTimestamp": 1793258903,
           "source": {
             "type": "npm"
           }
@@ -1987,8 +3385,8 @@
       },
       "versions": [
         {
-          "version": "4.3.0",
-          "publishTimestamp": 1792896564,
+          "version": "4.3.6",
+          "publishTimestamp": 1795098110,
           "source": {
             "type": "npm"
           }
@@ -2017,13 +3415,13 @@
       },
       "versions": [
         {
-          "version": "0.1.6-rc.4",
-          "publishTimestamp": 1792332118,
+          "version": "0.1.9-rc.1",
+          "publishTimestamp": 1793784491,
           "source": {
             "type": "npm"
           },
           "engines": {
-            "dsh": "0.2.1-rc.2"
+            "dsh": "0.2.1-rc.5 || >=0.2.2-alpha.3"
           }
         }
       ]
@@ -2050,10 +3448,13 @@
       },
       "versions": [
         {
-          "version": "0.23.1",
-          "publishTimestamp": 1792878440,
+          "version": "0.25.0",
+          "publishTimestamp": 1795297712,
           "source": {
             "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.0-rc.2"
           }
         }
       ]
@@ -2081,8 +3482,38 @@
       },
       "versions": [
         {
-          "version": "10.26.1",
-          "publishTimestamp": 1792991323,
+          "version": "11.16.0",
+          "publishTimestamp": 1794795967,
+          "source": {
+            "type": "npm"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-easyrewrite",
+      "title": {
+        "en": "dsh-easyrewrite",
+        "zh": "dsh-easyrewrite"
+      },
+      "description": {
+        "en": "DSH Web内目前最无感的消息撤回、重编辑插件，原版体验，兼容性强，功能简单可开关，设置丰富，现代化轻量ui框架。The most seamless message recall & re-edit plugin for DSH Web — native experience, strong compatibility, simple toggles, rich settings, modern lightweight UI. DSH Web で最もシームレスなメッセージ撤回・再編集プラグイン——ネイティブ体験、高い互換性、シンプルなトグル、充実した設定、モダンで軽量な UI。",
+        "zh": "DSH Web内目前最无感的消息撤回、重编辑插件，原版体验，兼容性强，功能简单可开关，设置丰富，现代化轻量ui框架。The most seamless message recall & re-edit plugin for DSH Web — native experience, strong compatibility, simple toggles, rich settings, modern lightweight UI. DSH Web で最もシームレスなメッセージ撤回・再編集プラグイン——ネイティブ体験、高い互換性、シンプルなトグル、充実した設定、モダンで軽量な UI。"
+      },
+      "repository": {
+        "url": "https://github.com/Renzic-Stone/DSH-EasyRewrite"
+      },
+      "metadata": {
+        "category": "tool",
+        "keywords": [],
+        "labels": [
+          "certified"
+        ]
+      },
+      "versions": [
+        {
+          "version": "3.1.0",
+          "publishTimestamp": 1794488100,
           "source": {
             "type": "npm"
           }
@@ -2111,10 +3542,44 @@
       },
       "versions": [
         {
-          "version": "0.9.3",
-          "publishTimestamp": 1793014967,
+          "version": "0.15.1",
+          "publishTimestamp": 1795262978,
           "source": {
             "type": "npm"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-engramory",
+      "title": {
+        "en": "dsh-engramory",
+        "zh": "dsh-engramory"
+      },
+      "description": {
+        "en": "Curated file-based long-term memory for DeepSeek Harness — discovery manifest for the installable plugin in adapters/dsh/plugin/",
+        "zh": "Curated file-based long-term memory for DeepSeek Harness — discovery manifest for the installable plugin in adapters/dsh/plugin/"
+      },
+      "author": "tinqiao-oss",
+      "repository": {
+        "url": "https://github.com/tinqiao-oss/engramory"
+      },
+      "metadata": {
+        "category": "agent",
+        "keywords": [],
+        "labels": [
+          "certified"
+        ]
+      },
+      "versions": [
+        {
+          "version": "2.1.0",
+          "publishTimestamp": 1795259192,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-alpha.5"
           }
         }
       ]
@@ -2153,6 +3618,40 @@
       ]
     },
     {
+      "name": "dsh-feiyu-mood",
+      "title": {
+        "en": "dsh-feiyu-mood",
+        "zh": "dsh-feiyu-mood"
+      },
+      "description": {
+        "en": "给 AI 伙伴一个会自己判断、你看得见的心情：每轮聊完自动判断涨跌，右下角挂饰点开看数值 + 情绪 + 时间线；心情怎么告诉她（不告诉 / 只说心情 / 说她刚才那件事）和可信度门槛都能在设置里改。",
+        "zh": "给 AI 伙伴一个会自己判断、你看得见的心情：每轮聊完自动判断涨跌，右下角挂饰点开看数值 + 情绪 + 时间线；心情怎么告诉她（不告诉 / 只说心情 / 说她刚才那件事）和可信度门槛都能在设置里改。"
+      },
+      "author": "Yuuyuko-uu",
+      "repository": {
+        "url": "https://github.com/Yuuyuko-uu/dsh-feiyu-mood"
+      },
+      "metadata": {
+        "category": "chat",
+        "keywords": [],
+        "labels": [
+          "certified"
+        ]
+      },
+      "versions": [
+        {
+          "version": "0.9.6",
+          "publishTimestamp": 1794905378,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-rc.2"
+          }
+        }
+      ]
+    },
+    {
       "name": "dsh-file-review",
       "title": {
         "en": "dsh-file-review",
@@ -2174,13 +3673,109 @@
       },
       "versions": [
         {
-          "version": "0.8.12",
-          "publishTimestamp": 1793179699,
+          "version": "0.9.1",
+          "publishTimestamp": 1794972608,
           "source": {
             "type": "npm"
           },
           "engines": {
-            "dsh": ">=0.2.1-rc.1 <0.2.2-0"
+            "dsh": ">=0.2.2-rc.1 <0.2.3-0"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-find-plugin",
+      "title": {
+        "en": "dsh-find-plugin",
+        "zh": "dsh-find-plugin"
+      },
+      "description": {
+        "en": "Find DeepSeek Harness plugins inside the agent — live GitHub dsh-plugin topic search, ranked by stars.",
+        "zh": "Find DeepSeek Harness plugins inside the agent — live GitHub dsh-plugin topic search, ranked by stars."
+      },
+      "repository": {
+        "url": "https://github.com/awesome-dsh-plugin/dsh-find-plugin"
+      },
+      "metadata": {
+        "category": "other",
+        "keywords": [],
+        "labels": [
+          "certified"
+        ]
+      },
+      "versions": [
+        {
+          "version": "0.4.0",
+          "publishTimestamp": 1790348384,
+          "source": {
+            "type": "npm"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-fish-memory",
+      "title": {
+        "en": "dsh-fish-memory",
+        "zh": "dsh-fish-memory"
+      },
+      "description": {
+        "en": "给 DSH 里的会话一份会淡忘的长期记忆，每条都带时间。",
+        "zh": "给 DSH 里的会话一份会淡忘的长期记忆，每条都带时间。"
+      },
+      "repository": {
+        "url": "https://github.com/Yuuyuko-uu/dsh-fish-memory"
+      },
+      "metadata": {
+        "category": "memory",
+        "keywords": [],
+        "labels": [
+          "certified"
+        ]
+      },
+      "versions": [
+        {
+          "version": "1.6.6",
+          "publishTimestamp": 1795200601,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-rc.2"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-free-search",
+      "title": {
+        "en": "dsh-free-search",
+        "zh": "dsh-free-search"
+      },
+      "description": {
+        "en": "Free web search for DeepSeek Harness: 10 engines (Bing/DuckDuckGo/AnySearch/SearXNG/Exa/Tavily/Keenable keyless) + time filtering + platform search + web_fetch, with web settings UI.",
+        "zh": "Free web search for DeepSeek Harness: 10 engines (Bing/DuckDuckGo/AnySearch/SearXNG/Exa/Tavily/Keenable keyless) + time filtering + platform search + web_fetch, with web settings UI."
+      },
+      "repository": {
+        "url": "https://github.com/DDDMUC/dsh-free-search"
+      },
+      "metadata": {
+        "category": "ui",
+        "keywords": [],
+        "labels": [
+          "certified"
+        ]
+      },
+      "versions": [
+        {
+          "version": "0.9.82",
+          "publishTimestamp": 1795347634,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-rc.2 <0.4.0-0"
           }
         }
       ]
@@ -2207,13 +3802,104 @@
       },
       "versions": [
         {
-          "version": "0.11.0",
-          "publishTimestamp": 1792989159,
+          "version": "0.11.2",
+          "publishTimestamp": 1793106037,
           "source": {
             "type": "npm"
           },
           "engines": {
             "dsh": ">=0.2.0-rc.2 <0.3.0-0"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-git-memory",
+      "title": {
+        "en": "dsh-git-memory",
+        "zh": "dsh-git-memory"
+      },
+      "description": {
+        "en": "A local Git-backed long-term memory bundle for DeepSeek Harness",
+        "zh": "A local Git-backed long-term memory bundle for DeepSeek Harness"
+      },
+      "repository": {
+        "url": "https://github.com/seriousz158/dsh-memory"
+      },
+      "metadata": {
+        "category": "memory",
+        "keywords": [],
+        "labels": [
+          "certified"
+        ]
+      },
+      "versions": [
+        {
+          "version": "0.8.1",
+          "publishTimestamp": 1787537703,
+          "source": {
+            "type": "npm"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-github",
+      "title": {
+        "en": "dsh-github",
+        "zh": "dsh-github"
+      },
+      "description": {
+        "en": "Source Control and GitHub panel for DeepSeek Harness.",
+        "zh": "Source Control and GitHub panel for DeepSeek Harness."
+      },
+      "repository": {
+        "url": "https://github.com/PivotStackIntelligence/dsh-github"
+      },
+      "metadata": {
+        "category": "dev",
+        "keywords": [],
+        "labels": [
+          "certified"
+        ]
+      },
+      "versions": [
+        {
+          "version": "0.1.0",
+          "publishTimestamp": 1786692451,
+          "source": {
+            "type": "npm"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-harmony",
+      "title": {
+        "en": "dsh-harmony",
+        "zh": "dsh-harmony"
+      },
+      "description": {
+        "en": "A library for patching, replacing and decorating DeepSeek Harness plugins during runtime",
+        "zh": "A library for patching, replacing and decorating DeepSeek Harness plugins during runtime"
+      },
+      "author": "CH4ACKO3",
+      "repository": {
+        "url": "https://github.com/memorax-ai/dsh-harmony"
+      },
+      "metadata": {
+        "category": "dev",
+        "keywords": [],
+        "labels": [
+          "certified"
+        ]
+      },
+      "versions": [
+        {
+          "version": "0.8.19",
+          "publishTimestamp": 1793227565,
+          "source": {
+            "type": "npm"
           }
         }
       ]
@@ -2241,13 +3927,13 @@
       },
       "versions": [
         {
-          "version": "0.10.0",
-          "publishTimestamp": 1793151044,
+          "version": "0.14.0",
+          "publishTimestamp": 1795326862,
           "source": {
             "type": "npm"
           },
           "engines": {
-            "dsh": ">=0.2.1-rc.3"
+            "dsh": ">=0.2.2-rc.3"
           }
         }
       ]
@@ -2275,8 +3961,8 @@
       },
       "versions": [
         {
-          "version": "0.9.3",
-          "publishTimestamp": 1792974499,
+          "version": "0.11.4",
+          "publishTimestamp": 1794996649,
           "source": {
             "type": "npm"
           }
@@ -2306,13 +3992,47 @@
       },
       "versions": [
         {
-          "version": "0.3.23",
-          "publishTimestamp": 1792347767,
+          "version": "0.3.28",
+          "publishTimestamp": 1795334479,
           "source": {
             "type": "npm"
           },
           "engines": {
-            "dsh": ">=0.2.1-0 <0.3.0"
+            "dsh": ">=0.2.1-0 <0.3.0 || >=0.2.2-0 <0.3.0 || >=0.2.3-0 <0.3.0-0"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-intelligent-ui",
+      "title": {
+        "en": "dsh-intelligent-ui",
+        "zh": "dsh-intelligent-ui"
+      },
+      "description": {
+        "en": "DSH 原生交互式回答：智能聊天与按需技能。",
+        "zh": "DSH 原生交互式回答：智能聊天与按需技能。"
+      },
+      "author": "yunyv",
+      "repository": {
+        "url": "https://github.com/gulagala001/dsh-intelligent-ui"
+      },
+      "metadata": {
+        "category": "data",
+        "keywords": [],
+        "labels": [
+          "certified"
+        ]
+      },
+      "versions": [
+        {
+          "version": "0.1.1",
+          "publishTimestamp": 1792229159,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-rc.1 <0.3.0-0"
           }
         }
       ]
@@ -2339,8 +4059,8 @@
       },
       "versions": [
         {
-          "version": "1.9.0-beta.25",
-          "publishTimestamp": 1793020112,
+          "version": "1.9.0-beta.33",
+          "publishTimestamp": 1793506957,
           "source": {
             "type": "npm"
           },
@@ -2381,6 +4101,96 @@
       ]
     },
     {
+      "name": "dsh-memory",
+      "title": {
+        "en": "dsh-memory",
+        "zh": "dsh-memory"
+      },
+      "description": {
+        "en": "Global memory plugin for the DeepSeek Harness: persistent cross-session memories, automatic per-task recall, and model-facing add/search/list/delete/summarize tools",
+        "zh": "Global memory plugin for the DeepSeek Harness: persistent cross-session memories, automatic per-task recall, and model-facing add/search/list/delete/summarize tools"
+      },
+      "repository": {
+        "url": "https://github.com/lifensame/dsh-plugin"
+      },
+      "metadata": {
+        "category": "agent",
+        "keywords": [],
+        "labels": [
+          "certified"
+        ]
+      },
+      "versions": [
+        {
+          "version": "0.1.0",
+          "publishTimestamp": 1786636909,
+          "source": {
+            "type": "npm"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-memory-evolve",
+      "title": {
+        "en": "dsh-memory-evolve",
+        "zh": "dsh-memory-evolve"
+      },
+      "description": {
+        "en": "为 DeepSeek Harness 带来分层记忆（全局 / 用户 / 项目 / GIT 分支 / 每日）与自我进化（经验沉淀 + 技能自动创建）和技能管理、待办管理、CLI 调度（kimi/codex/grok/hermes 等外部 AI 统一调度）、临时信息便签，带 WebUI 管理界面。Hermes-style ",
+        "zh": "为 DeepSeek Harness 带来分层记忆（全局 / 用户 / 项目 / GIT 分支 / 每日）与自我进化（经验沉淀 + 技能自动创建）和技能管理、待办管理、CLI 调度（kimi/codex/grok/hermes 等外部 AI 统一调度）、临时信息便签，带 WebUI 管理界面。Hermes-style "
+      },
+      "repository": {
+        "url": "https://github.com/csyangwen/dsh-memory-evolve"
+      },
+      "metadata": {
+        "category": "memory",
+        "keywords": [],
+        "labels": [
+          "certified"
+        ]
+      },
+      "versions": [
+        {
+          "version": "0.1.0",
+          "publishTimestamp": 1794631601,
+          "source": {
+            "type": "npm"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-message-edit",
+      "title": {
+        "en": "dsh-message-edit",
+        "zh": "dsh-message-edit"
+      },
+      "description": {
+        "en": "Branch-based editing, rerolling, retrying, and version navigation for DeepSeek Harness conversations",
+        "zh": "Branch-based editing, rerolling, retrying, and version navigation for DeepSeek Harness conversations"
+      },
+      "repository": {
+        "url": "https://github.com/Moeblack/dsh-message-edit"
+      },
+      "metadata": {
+        "category": "notify",
+        "keywords": [],
+        "labels": [
+          "certified"
+        ]
+      },
+      "versions": [
+        {
+          "version": "0.2.3",
+          "publishTimestamp": 1786880003,
+          "source": {
+            "type": "npm"
+          }
+        }
+      ]
+    },
+    {
       "name": "dsh-mnemon",
       "title": {
         "en": "dsh-mnemon",
@@ -2402,8 +4212,8 @@
       },
       "versions": [
         {
-          "version": "0.5.35",
-          "publishTimestamp": 1792966851,
+          "version": "0.5.53",
+          "publishTimestamp": 1795382429,
           "source": {
             "type": "npm"
           },
@@ -2435,8 +4245,8 @@
       },
       "versions": [
         {
-          "version": "0.6.18",
-          "publishTimestamp": 1793002180,
+          "version": "0.8.14",
+          "publishTimestamp": 1795272287,
           "source": {
             "type": "npm"
           }
@@ -2495,10 +4305,13 @@
       },
       "versions": [
         {
-          "version": "0.2.8",
-          "publishTimestamp": 1791949916,
+          "version": "0.2.11",
+          "publishTimestamp": 1793755165,
           "source": {
             "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.0-rc.2 <0.2.2"
           }
         }
       ]
@@ -2525,8 +4338,8 @@
       },
       "versions": [
         {
-          "version": "0.4.52",
-          "publishTimestamp": 1793183943,
+          "version": "0.4.72",
+          "publishTimestamp": 1795351757,
           "source": {
             "type": "npm"
           }
@@ -2556,10 +4369,133 @@
       },
       "versions": [
         {
-          "version": "0.8.8",
-          "publishTimestamp": 1792825002,
+          "version": "0.8.12",
+          "publishTimestamp": 1794712515,
           "source": {
             "type": "npm"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-network-settings",
+      "title": {
+        "en": "dsh-network-settings",
+        "zh": "dsh-network-settings"
+      },
+      "description": {
+        "en": "DSH Network Settings: Windows / WSL network status, diagnostics and safe repair for DeepSeek Harness.",
+        "zh": "DSH Network Settings: Windows / WSL network status, diagnostics and safe repair for DeepSeek Harness."
+      },
+      "repository": {
+        "url": "https://github.com/kanneiren/dsh-network-settings"
+      },
+      "metadata": {
+        "category": "other",
+        "keywords": [],
+        "labels": [
+          "certified"
+        ]
+      },
+      "versions": [
+        {
+          "version": "0.3.3",
+          "publishTimestamp": 1787321899,
+          "source": {
+            "type": "npm"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-notification",
+      "title": {
+        "en": "dsh-notification",
+        "zh": "dsh-notification"
+      },
+      "description": {
+        "en": "任务跑完发系统通知，长任务不用盯着屏幕。",
+        "zh": "任务跑完发系统通知，长任务不用盯着屏幕。"
+      },
+      "repository": {
+        "url": "https://github.com/omdsh-dev/dsh-notification"
+      },
+      "metadata": {
+        "category": "notify",
+        "keywords": [],
+        "labels": [
+          "certified"
+        ]
+      },
+      "versions": [
+        {
+          "version": "0.2.0",
+          "publishTimestamp": 1794483810,
+          "source": {
+            "type": "npm"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-notifier",
+      "title": {
+        "en": "dsh-notifier",
+        "zh": "dsh-notifier"
+      },
+      "description": {
+        "en": "DSH 统一通知推送插件：一个 notify() API 打天下 + 多渠道 adapter；远程审批/远程会话支持 telegram/feishu/qq/wxpusher/wechat/dingtalk 六通道双向回传；移动指挥中心（长任务心跳 / 疑似卡住提醒 / 通知按钮停止任务）；开放事件源（其他插件经 notifier 服务推送 + dsh-notifier/sent 事件订阅）；QQ/钉钉/飞书官方扫码授权；本机 Web 管理台（凭证/路由/扫码授权网页可管，移动端适配）。零运行时依赖（只用 fetch + node:crypto + 原生 WebSocket）。",
+        "zh": "DSH 统一通知推送插件：一个 notify() API 打天下 + 多渠道 adapter；远程审批/远程会话支持 telegram/feishu/qq/wxpusher/wechat/dingtalk 六通道双向回传；移动指挥中心（长任务心跳 / 疑似卡住提醒 / 通知按钮停止任务）；开放事件源（其他插件经 notifier 服务推送 + dsh-notifier/sent 事件订阅）；QQ/钉钉/飞书官方扫码授权；本机 Web 管理台（凭证/路由/扫码授权网页可管，移动端适配）。零运行时依赖（只用 fetch + node:crypto + 原生 WebSocket）。"
+      },
+      "repository": {
+        "url": "https://github.com/THEWOLFWALKER/dsh-notifier"
+      },
+      "metadata": {
+        "category": "ui",
+        "keywords": [],
+        "labels": [
+          "certified"
+        ]
+      },
+      "versions": [
+        {
+          "version": "0.13.1",
+          "publishTimestamp": 1790434489,
+          "source": {
+            "type": "npm"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-opencode-go",
+      "title": {
+        "en": "dsh-opencode-go",
+        "zh": "dsh-opencode-go"
+      },
+      "description": {
+        "en": "OpenCode Go model provider and settings UI for DeepSeek Harness",
+        "zh": "OpenCode Go model provider and settings UI for DeepSeek Harness"
+      },
+      "repository": {
+        "url": "https://github.com/Duskriver/dsh-opencode-go"
+      },
+      "metadata": {
+        "category": "dev",
+        "keywords": [],
+        "labels": [
+          "certified"
+        ]
+      },
+      "versions": [
+        {
+          "version": "0.4.7",
+          "publishTimestamp": 1795345634,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-rc.5"
           }
         }
       ]
@@ -2586,8 +4522,8 @@
       },
       "versions": [
         {
-          "version": "0.2.26",
-          "publishTimestamp": 1793018920,
+          "version": "0.2.40",
+          "publishTimestamp": 1795059599,
           "source": {
             "type": "npm"
           }
@@ -2616,13 +4552,77 @@
       },
       "versions": [
         {
-          "version": "0.4.1",
-          "publishTimestamp": 1792500020,
+          "version": "0.5.5",
+          "publishTimestamp": 1794657378,
           "source": {
             "type": "npm"
           },
           "engines": {
-            "dsh": "^0.2.0-rc.2"
+            "dsh": ">=0.2.2-rc.1 <0.2.3-0"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-our-free-model",
+      "title": {
+        "en": "dsh-our-free-model",
+        "zh": "dsh-our-free-model"
+      },
+      "description": {
+        "en": "Our Free Model — 在 dsh 里装上这个插件即可，无需登录、注册或填 API Key，就能使用包括 DeepSeek V4.1 Flash、Kimi K3 在内的前沿模型，桌面端另有 EAC 协付渠道；2.0 起接入 LobsterAI、Qoder、TRAE、Cline、Loomy、Raccoon、Mi",
+        "zh": "Our Free Model — 在 dsh 里装上这个插件即可，无需登录、注册或填 API Key，就能使用包括 DeepSeek V4.1 Flash、Kimi K3 在内的前沿模型，桌面端另有 EAC 协付渠道；2.0 起接入 LobsterAI、Qoder、TRAE、Cline、Loomy、Raccoon、Mi"
+      },
+      "repository": {
+        "url": "https://github.com/Ebony-Vinyl/dsh-our-free-model"
+      },
+      "metadata": {
+        "category": "usage",
+        "keywords": [],
+        "labels": [
+          "certified"
+        ]
+      },
+      "versions": [
+        {
+          "version": "2.1.0",
+          "publishTimestamp": 1791738621,
+          "source": {
+            "type": "npm"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-permission-rules",
+      "title": {
+        "en": "dsh-permission-rules",
+        "zh": "dsh-permission-rules"
+      },
+      "description": {
+        "en": "Declarative Claude Code-style permission rules plus a Codex-style process-level network policy for DeepSeek Harness: ordered allow/deny/ask rules with tool-name, argument (glob/regex), workspace-path, and network-target (domain/ip/port/scheme) matching on the tools/pre-execute waterfall, a built-in local HTTP/CONNECT proxy governing shell subprocess traffic, three network modes mapped onto the official sandbox presets, full session-log audit, HMR rule reload, and a settings page with a rule editor, block counters, and recent interception lists.",
+        "zh": "Declarative Claude Code-style permission rules plus a Codex-style process-level network policy for DeepSeek Harness: ordered allow/deny/ask rules with tool-name, argument (glob/regex), workspace-path, and network-target (domain/ip/port/scheme) matching on the tools/pre-execute waterfall, a built-in local HTTP/CONNECT proxy governing shell subprocess traffic, three network modes mapped onto the official sandbox presets, full session-log audit, HMR rule reload, and a settings page with a rule editor, block counters, and recent interception lists."
+      },
+      "author": "dsh-permission-rules contributors",
+      "repository": {
+        "url": "https://github.com/PerryLink/dsh-permission-rules"
+      },
+      "metadata": {
+        "category": "other",
+        "keywords": [],
+        "labels": [
+          "certified"
+        ]
+      },
+      "versions": [
+        {
+          "version": "0.8.5",
+          "publishTimestamp": 1795335657,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.1.2-rc.1 <0.2.0 || >=0.1.5-alpha.1 <0.2.0 || >=0.1.6-0 <0.2.0 || >=0.1.7-0 <0.2.0 || >=0.2.0-0 <0.3.0 || >=0.2.1-0 <0.3.0 || >=0.2.2-0 <0.3.0 || >=0.2.3-0 <0.3.0-0"
           }
         }
       ]
@@ -2649,8 +4649,100 @@
       },
       "versions": [
         {
-          "version": "0.5.0",
-          "publishTimestamp": 1792494193,
+          "version": "0.8.0",
+          "publishTimestamp": 1793782444,
+          "source": {
+            "type": "npm"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-personal-center",
+      "title": {
+        "en": "dsh-personal-center",
+        "zh": "dsh-personal-center"
+      },
+      "description": {
+        "en": "DSH 个人中心:设置 →「个人配置」分区(Token 用量统计 + 个性化自定义指令 + 外观/全局字号 + 成本估算 + 桌面宠物 + 会话状态概览)",
+        "zh": "DSH 个人中心:设置 →「个人配置」分区(Token 用量统计 + 个性化自定义指令 + 外观/全局字号 + 成本估算 + 桌面宠物 + 会话状态概览)"
+      },
+      "repository": {
+        "url": "https://github.com/PolinniZhong/dsh-personal-center"
+      },
+      "metadata": {
+        "category": "agent",
+        "keywords": [],
+        "labels": [
+          "certified"
+        ]
+      },
+      "versions": [
+        {
+          "version": "1.2.0",
+          "publishTimestamp": 1793341574,
+          "source": {
+            "type": "npm"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-plugin",
+      "title": {
+        "en": "dsh-plugin",
+        "zh": "dsh-plugin"
+      },
+      "description": {
+        "en": "A simple DeepSeek Harness example plugin that registers a greet tool.",
+        "zh": "A simple DeepSeek Harness example plugin that registers a greet tool."
+      },
+      "author": "DSH Plugin Hub contributors",
+      "repository": {
+        "url": "https://github.com/cacohe/dsh-plugin"
+      },
+      "metadata": {
+        "category": "other",
+        "keywords": [],
+        "labels": [
+          "certified"
+        ]
+      },
+      "versions": [
+        {
+          "version": "2.4.3",
+          "publishTimestamp": 1795268296,
+          "source": {
+            "type": "npm"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-plugin-appshot",
+      "title": {
+        "en": "dsh-plugin-appshot",
+        "zh": "dsh-plugin-appshot"
+      },
+      "description": {
+        "en": "dsh-plugin-appshot — a DeepSeek Harness plugin for macOS and Windows context screenshot capture.",
+        "zh": "dsh-plugin-appshot — a DeepSeek Harness plugin for macOS and Windows context screenshot capture."
+      },
+      "author": "TaurusWood",
+      "repository": {
+        "url": "https://github.com/TaurusWood/dsh-plugin-appshot"
+      },
+      "metadata": {
+        "category": "agent",
+        "keywords": [],
+        "labels": [
+          "certified"
+        ]
+      },
+      "versions": [
+        {
+          "version": "0.4.2",
+          "publishTimestamp": 1790577038,
           "source": {
             "type": "npm"
           }
@@ -2679,10 +4771,481 @@
       },
       "versions": [
         {
-          "version": "2.2.1",
-          "publishTimestamp": 1792603364,
+          "version": "2.3.3",
+          "publishTimestamp": 1795325553,
           "source": {
             "type": "npm"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-plugin-bridge",
+      "title": {
+        "en": "dsh-plugin-bridge",
+        "zh": "dsh-plugin-bridge"
+      },
+      "description": {
+        "en": "Previewable cross-preset session migration for DeepSeek Harness with bounded, fixed-schema handoffs",
+        "zh": "Previewable cross-preset session migration for DeepSeek Harness with bounded, fixed-schema handoffs"
+      },
+      "repository": {
+        "url": "https://github.com/Totoro-qaq/dsh-plugin-bridge"
+      },
+      "metadata": {
+        "category": "agent",
+        "keywords": [],
+        "labels": [
+          "certified"
+        ]
+      },
+      "versions": [
+        {
+          "version": "0.5.2",
+          "publishTimestamp": 1793966705,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.1.0-rc.7 <0.2.0-0 || 0.2.0-rc.2 || >=0.2.1-alpha.1 <0.2.2-0 || >=0.2.2-alpha <0.2.3-0"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-plugin-capabilities",
+      "title": {
+        "en": "dsh-plugin-capabilities",
+        "zh": "dsh-plugin-capabilities"
+      },
+      "description": {
+        "en": "Manage skills and MCP servers from the Web UI Settings. 在设置页管理 dsh 的技能与 MCP 服务器。",
+        "zh": "Manage skills and MCP servers from the Web UI Settings. 在设置页管理 dsh 的技能与 MCP 服务器。"
+      },
+      "repository": {
+        "url": "https://github.com/qinyre/dsh-plugin-capabilities"
+      },
+      "metadata": {
+        "category": "other",
+        "keywords": [],
+        "labels": [
+          "certified"
+        ]
+      },
+      "versions": [
+        {
+          "version": "0.4.1",
+          "publishTimestamp": 1792139865,
+          "source": {
+            "type": "npm"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-plugin-development",
+      "title": {
+        "en": "dsh-plugin-development",
+        "zh": "dsh-plugin-development"
+      },
+      "description": {
+        "en": "Portable Agent Skill for developing and auditing DeepSeek Harness plugins, with an optional DSH bundle adapter.",
+        "zh": "Portable Agent Skill for developing and auditing DeepSeek Harness plugins, with an optional DSH bundle adapter."
+      },
+      "repository": {
+        "url": "https://github.com/w2112515/dsh-plugin-development"
+      },
+      "metadata": {
+        "category": "agent",
+        "keywords": [],
+        "labels": [
+          "certified"
+        ]
+      },
+      "versions": [
+        {
+          "version": "0.1.4",
+          "publishTimestamp": 1789887504,
+          "source": {
+            "type": "npm"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-plugin-doctor",
+      "title": {
+        "en": "dsh-plugin-doctor",
+        "zh": "dsh-plugin-doctor"
+      },
+      "description": {
+        "en": "Health checks for DeepSeek Harness: manifest/patch/entry/build/pack/install verification, model-callable plugin_check, profile host-shadowing + manifest-BOM detection, environment diagnostics, supply-chain poison preflight, and broken tool-call-sequence detection (#2334).",
+        "zh": "Health checks for DeepSeek Harness: manifest/patch/entry/build/pack/install verification, model-callable plugin_check, profile host-shadowing + manifest-BOM detection, environment diagnostics, supply-chain poison preflight, and broken tool-call-sequence detection (#2334)."
+      },
+      "author": "Xrainsmile",
+      "repository": {
+        "url": "https://github.com/zoahdev/dsh-plugin-doctor"
+      },
+      "metadata": {
+        "category": "tool",
+        "keywords": [],
+        "labels": [
+          "certified"
+        ]
+      },
+      "versions": [
+        {
+          "version": "0.1.1",
+          "publishTimestamp": 1787126709,
+          "source": {
+            "type": "npm"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-plugin-genui",
+      "title": {
+        "en": "dsh-plugin-genui",
+        "zh": "dsh-plugin-genui"
+      },
+      "description": {
+        "en": "Task-specific React apps for DeepSeek Harness with state carried into the next Agent turn",
+        "zh": "Task-specific React apps for DeepSeek Harness with state carried into the next Agent turn"
+      },
+      "repository": {
+        "url": "https://github.com/pengyue-polaron/deepseek-harness-genui"
+      },
+      "metadata": {
+        "category": "ui",
+        "keywords": [],
+        "labels": [
+          "certified"
+        ]
+      },
+      "versions": [
+        {
+          "version": "0.15.4",
+          "publishTimestamp": 1795067807,
+          "source": {
+            "type": "npm"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-plugin-greet",
+      "title": {
+        "en": "dsh-plugin-greet",
+        "zh": "dsh-plugin-greet"
+      },
+      "description": {
+        "en": "A beginner-friendly configurable greet tool plugin for DeepSeek Harness.",
+        "zh": "A beginner-friendly configurable greet tool plugin for DeepSeek Harness."
+      },
+      "repository": {
+        "url": "https://github.com/0lidaxiang/dsh-plugin-greet"
+      },
+      "metadata": {
+        "category": "tool",
+        "keywords": [],
+        "labels": [
+          "certified"
+        ]
+      },
+      "versions": [
+        {
+          "version": "0.3.6",
+          "publishTimestamp": 1794379114,
+          "source": {
+            "type": "npm"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-plugin-guard",
+      "title": {
+        "en": "dsh-plugin-guard",
+        "zh": "dsh-plugin-guard"
+      },
+      "description": {
+        "en": "Install safety net for DeepSeek Harness: pre-install snapshots, one-click/automatic rollback, guarded boot, and incident reports that auto-trigger agent analysis. DeepSeek Harness 插件安装安全网：安装前自动快照、一键/自动回退、守护启动、事故报告自动触发 Agent 分析。",
+        "zh": "Install safety net for DeepSeek Harness: pre-install snapshots, one-click/automatic rollback, guarded boot, and incident reports that auto-trigger agent analysis. DeepSeek Harness 插件安装安全网：安装前自动快照、一键/自动回退、守护启动、事故报告自动触发 Agent 分析。"
+      },
+      "repository": {
+        "url": "https://github.com/lxzy-7/dsh-plugin-guard"
+      },
+      "metadata": {
+        "category": "other",
+        "keywords": [],
+        "labels": [
+          "certified"
+        ]
+      },
+      "versions": [
+        {
+          "version": "0.1.1",
+          "publishTimestamp": 1788531873,
+          "source": {
+            "type": "npm"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-plugin-guide",
+      "title": {
+        "en": "dsh-plugin-guide",
+        "zh": "dsh-plugin-guide"
+      },
+      "description": {
+        "en": "The dsh-plugin-guide knowledge base plus the dsh-plugin-dev CLI toolchain: official docs, Cordis primer, community deep-dives, and battle-tested pitfalls registered as an on-demand agent skill, with a scaffolder, static checker, and pack verifier for building DSH plugins.",
+        "zh": "The dsh-plugin-guide knowledge base plus the dsh-plugin-dev CLI toolchain: official docs, Cordis primer, community deep-dives, and battle-tested pitfalls registered as an on-demand agent skill, with a scaffolder, static checker, and pack verifier for building DSH plugins."
+      },
+      "repository": {
+        "url": "https://github.com/PerryLink/dsh-plugin-guide"
+      },
+      "metadata": {
+        "category": "tool",
+        "keywords": [],
+        "labels": [
+          "certified"
+        ]
+      },
+      "versions": [
+        {
+          "version": "0.5.11",
+          "publishTimestamp": 1795334765,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-0 <0.3.0 || >=0.2.3-0 <0.3.0-0"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-plugin-langfuse",
+      "title": {
+        "en": "dsh-plugin-langfuse",
+        "zh": "dsh-plugin-langfuse"
+      },
+      "description": {
+        "en": "Langfuse observability for DeepSeek Harness: OpenTelemetry traces, compaction, feedback Scores, and fork lineage",
+        "zh": "Langfuse observability for DeepSeek Harness: OpenTelemetry traces, compaction, feedback Scores, and fork lineage"
+      },
+      "author": "Yupeng Lin",
+      "repository": {
+        "url": "https://github.com/linyp/dsh-plugin-langfuse"
+      },
+      "metadata": {
+        "category": "agent",
+        "keywords": [],
+        "labels": [
+          "certified"
+        ]
+      },
+      "versions": [
+        {
+          "version": "0.9.0",
+          "publishTimestamp": 1792595190,
+          "source": {
+            "type": "npm"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-plugin-lookatstudy",
+      "title": {
+        "en": "dsh-plugin-lookatstudy",
+        "zh": "dsh-plugin-lookatstudy"
+      },
+      "description": {
+        "en": "Turn any markdown, local folder, or GitHub learning repo into a guided course inside DeepSeek Harness: gated skill-tree progression, BKT mastery tracking, SM-2 spaced repetition.",
+        "zh": "Turn any markdown, local folder, or GitHub learning repo into a guided course inside DeepSeek Harness: gated skill-tree progression, BKT mastery tracking, SM-2 spaced repetition."
+      },
+      "repository": {
+        "url": "https://github.com/Kaiji-Z/dsh-plugin-lookatstudy"
+      },
+      "metadata": {
+        "category": "other",
+        "keywords": [],
+        "labels": [
+          "certified"
+        ]
+      },
+      "versions": [
+        {
+          "version": "0.31.2",
+          "publishTimestamp": 1795104021,
+          "source": {
+            "type": "npm"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-plugin-marketplace",
+      "title": {
+        "en": "dsh-plugin-marketplace",
+        "zh": "dsh-plugin-marketplace"
+      },
+      "description": {
+        "en": "Verified DSH plugin marketplace with guided-install Agents, direct self-update, discovery and install management",
+        "zh": "Verified DSH plugin marketplace with guided-install Agents, direct self-update, discovery and install management"
+      },
+      "repository": {
+        "url": "https://github.com/YELEBAI/dsh-plugin-marketplace"
+      },
+      "metadata": {
+        "category": "other",
+        "keywords": [],
+        "labels": [
+          "certified"
+        ]
+      },
+      "versions": [
+        {
+          "version": "0.5.10",
+          "publishTimestamp": 1794712339,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.0-rc.2 || >=0.2.1-rc.1 || >=0.2.2-rc.1"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-plugin-memory",
+      "title": {
+        "en": "dsh-plugin-memory",
+        "zh": "dsh-plugin-memory"
+      },
+      "description": {
+        "en": "Long-term memory plugin for DeepSeek Harness: persistent cross-session markdown memory with a soul/persona file, auto-injected at every session start, plus remember/recall/consolidate/forget workflows and portable migration tooling.",
+        "zh": "Long-term memory plugin for DeepSeek Harness: persistent cross-session markdown memory with a soul/persona file, auto-injected at every session start, plus remember/recall/consolidate/forget workflows and portable migration tooling."
+      },
+      "repository": {
+        "url": "https://github.com/LittleBlackTong/dsh-plugin-memory"
+      },
+      "metadata": {
+        "category": "docs",
+        "keywords": [],
+        "labels": [
+          "certified"
+        ]
+      },
+      "versions": [
+        {
+          "version": "0.20.0",
+          "publishTimestamp": 1794825523,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": "^0.2.1-rc.5 || ^0.2.2-rc.2"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-plugin-message-edit",
+      "title": {
+        "en": "dsh-plugin-message-edit",
+        "zh": "dsh-plugin-message-edit"
+      },
+      "description": {
+        "en": "ChatGPT-style message editing for DeepSeek Harness: edit a past prompt to rewind and branch the conversation, switch versions with a counter under the bubble, and browse branches in a tree.",
+        "zh": "ChatGPT-style message editing for DeepSeek Harness: edit a past prompt to rewind and branch the conversation, switch versions with a counter under the bubble, and browse branches in a tree."
+      },
+      "repository": {
+        "url": "https://github.com/SpookySandwich/dsh-plugin-message-edit"
+      },
+      "metadata": {
+        "category": "ui",
+        "keywords": [],
+        "labels": [
+          "certified"
+        ]
+      },
+      "versions": [
+        {
+          "version": "1.6.5",
+          "publishTimestamp": 1795349231,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.0-rc.2 <0.3.0-0 || 0.2.1-rc.2 || 0.2.1-rc.5 || 0.2.2-rc.1 || 0.2.2-rc.3 || 0.2.2-rc.4 || 0.2.2-rc.5 || 0.2.3-alpha.1 || 0.2.3-alpha.2"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-plugin-mobile-gateway",
+      "title": {
+        "en": "dsh-plugin-mobile-gateway",
+        "zh": "dsh-plugin-mobile-gateway"
+      },
+      "description": {
+        "en": "Secure mobile gateway for DeepSeek Harness with split realtime/control channels, editable queues, stop/resume, archive/rename sync, tasks, goals, commands, approvals, and file transfers",
+        "zh": "Secure mobile gateway for DeepSeek Harness with split realtime/control channels, editable queues, stop/resume, archive/rename sync, tasks, goals, commands, approvals, and file transfers"
+      },
+      "repository": {
+        "url": "https://github.com/Clarklevis1995/dsh-plugin-mobile-gateway"
+      },
+      "metadata": {
+        "category": "other",
+        "keywords": [],
+        "labels": [
+          "certified"
+        ]
+      },
+      "versions": [
+        {
+          "version": "0.12.3",
+          "publishTimestamp": 1795346918,
+          "source": {
+            "type": "npm"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-plugin-notify",
+      "title": {
+        "en": "dsh-plugin-notify",
+        "zh": "dsh-plugin-notify"
+      },
+      "description": {
+        "en": "Message reminders for the DeepSeek Harness web GUI: browser, system, webhook (Feishu/DingTalk/WeCom/generic JSON) and sound notifications when a task turn finishes or execution waits for user confirmation, plus a settings section to manage channels.",
+        "zh": "Message reminders for the DeepSeek Harness web GUI: browser, system, webhook (Feishu/DingTalk/WeCom/generic JSON) and sound notifications when a task turn finishes or execution waits for user confirmation, plus a settings section to manage channels."
+      },
+      "author": "huguangyu666",
+      "repository": {
+        "url": "https://github.com/c-ling/dsh-plugin-notify"
+      },
+      "metadata": {
+        "category": "ui",
+        "keywords": [],
+        "labels": [
+          "certified"
+        ]
+      },
+      "versions": [
+        {
+          "version": "0.1.1",
+          "publishTimestamp": 1786795434,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.1.0-rc.6"
           }
         }
       ]
@@ -2709,8 +5272,68 @@
       },
       "versions": [
         {
-          "version": "0.0.63",
-          "publishTimestamp": 1793168682,
+          "version": "0.0.67",
+          "publishTimestamp": 1794823809,
+          "source": {
+            "type": "npm"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-plugin-omoslim",
+      "title": {
+        "en": "dsh-plugin-omoslim",
+        "zh": "dsh-plugin-omoslim"
+      },
+      "description": {
+        "en": "DeepSeek Harness bundle: oh-my-opencode-slim style Orchestrator agent preset with model-pinned specialist subagents (explorer/oracle/librarian/designer/fixer/council).",
+        "zh": "DeepSeek Harness bundle: oh-my-opencode-slim style Orchestrator agent preset with model-pinned specialist subagents (explorer/oracle/librarian/designer/fixer/council)."
+      },
+      "repository": {
+        "url": "https://github.com/tevenfeng/dsh-plugin-omoslim"
+      },
+      "metadata": {
+        "category": "agent",
+        "keywords": [],
+        "labels": [
+          "certified"
+        ]
+      },
+      "versions": [
+        {
+          "version": "0.5.2",
+          "publishTimestamp": 1787394889,
+          "source": {
+            "type": "npm"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-plugin-product-subagents",
+      "title": {
+        "en": "dsh-plugin-product-subagents",
+        "zh": "dsh-plugin-product-subagents"
+      },
+      "description": {
+        "en": "Role-based Codex / Claude Code / ACP subagent providers for the DeepSeek Harness: continuable children, durable session recovery, per-role product permissions, delegation with a permission ceiling, and a declarative role library.",
+        "zh": "Role-based Codex / Claude Code / ACP subagent providers for the DeepSeek Harness: continuable children, durable session recovery, per-role product permissions, delegation with a permission ceiling, and a declarative role library."
+      },
+      "repository": {
+        "url": "https://github.com/shaokeyibb/dsh-plugin-product-subagents"
+      },
+      "metadata": {
+        "category": "tool",
+        "keywords": [],
+        "labels": [
+          "certified"
+        ]
+      },
+      "versions": [
+        {
+          "version": "0.4.1",
+          "publishTimestamp": 1795371320,
           "source": {
             "type": "npm"
           }
@@ -2740,13 +5363,176 @@
       },
       "versions": [
         {
-          "version": "2.0.12",
-          "publishTimestamp": 1792770269,
+          "version": "2.0.18",
+          "publishTimestamp": 1794573726,
           "source": {
             "type": "npm"
           },
           "engines": {
             "dsh": ">=0.1.7-rc.2 <0.3.0-0"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-plugin-rollout-scout",
+      "title": {
+        "en": "dsh-plugin-rollout-scout",
+        "zh": "dsh-plugin-rollout-scout"
+      },
+      "description": {
+        "en": "Detect which conversation model your DeepSeek Harness account is served: score probe conversations' live chain-of-thought, cancel old-model probes in seconds, keep confident catches.",
+        "zh": "Detect which conversation model your DeepSeek Harness account is served: score probe conversations' live chain-of-thought, cancel old-model probes in seconds, keep confident catches."
+      },
+      "repository": {
+        "url": "https://github.com/SpookySandwich/dsh-plugin-rollout-scout"
+      },
+      "metadata": {
+        "category": "dev",
+        "keywords": [],
+        "labels": [
+          "certified"
+        ]
+      },
+      "versions": [
+        {
+          "version": "1.9.4",
+          "publishTimestamp": 1795350984,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.0-rc.2 <0.3.0-0 || 0.2.1-rc.2 || 0.2.1-rc.5 || 0.2.2-rc.1 || 0.2.2-rc.3 || 0.2.2-rc.4 || 0.2.2-rc.5 || 0.2.3-alpha.1 || 0.2.3-alpha.2"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-plugin-session-import",
+      "title": {
+        "en": "dsh-plugin-session-import",
+        "zh": "dsh-plugin-session-import"
+      },
+      "description": {
+        "en": "DeepSeek Harness 插件：导入 claude-code / codex / reasonix / zcode 的聊天记录为 dsh 会话（含工作区绑定）。",
+        "zh": "DeepSeek Harness 插件：导入 claude-code / codex / reasonix / zcode 的聊天记录为 dsh 会话（含工作区绑定）。"
+      },
+      "author": "huguangyu666",
+      "repository": {
+        "url": "https://github.com/huguangyu666/dsh-plugin-session-import"
+      },
+      "metadata": {
+        "category": "dev",
+        "keywords": [],
+        "labels": [
+          "certified"
+        ]
+      },
+      "versions": [
+        {
+          "version": "0.1.2",
+          "publishTimestamp": 1793933483,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.1.0-rc.6"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-plugin-smooth-stream",
+      "title": {
+        "en": "dsh-plugin-smooth-stream",
+        "zh": "dsh-plugin-smooth-stream"
+      },
+      "description": {
+        "en": "DeepSeek Harness plugin: paragraph-batched streaming reveals with 8 designed animations, smooth scroll-follow and a settings panel.",
+        "zh": "DeepSeek Harness plugin: paragraph-batched streaming reveals with 8 designed animations, smooth scroll-follow and a settings panel."
+      },
+      "repository": {
+        "url": "https://github.com/SpookySandwich/dsh-plugin-smooth-stream"
+      },
+      "metadata": {
+        "category": "ui",
+        "keywords": [],
+        "labels": [
+          "certified"
+        ]
+      },
+      "versions": [
+        {
+          "version": "1.6.7",
+          "publishTimestamp": 1795348488,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.0-rc.2 <0.3.0-0 || 0.2.1-rc.2 || 0.2.1-rc.5 || 0.2.2-rc.1 || 0.2.2-rc.3 || 0.2.2-rc.4 || 0.2.2-rc.5 || 0.2.3-alpha.1 || 0.2.3-alpha.2"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-plugin-store",
+      "title": {
+        "en": "dsh-plugin-store",
+        "zh": "dsh-plugin-store"
+      },
+      "description": {
+        "en": "DeepSeek Harness 插件商店：在「设置 → 插件」里浏览、搜索、筛选并一键安装 dsh-plugin 生态插件。",
+        "zh": "DeepSeek Harness 插件商店：在「设置 → 插件」里浏览、搜索、筛选并一键安装 dsh-plugin 生态插件。"
+      },
+      "repository": {
+        "url": "https://github.com/0xKcyzz/dsh-plugin-store"
+      },
+      "metadata": {
+        "category": "agent",
+        "keywords": [],
+        "labels": [
+          "certified"
+        ]
+      },
+      "versions": [
+        {
+          "version": "0.1.0",
+          "publishTimestamp": 1786712362,
+          "source": {
+            "type": "npm"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-plugin-subagent-director",
+      "title": {
+        "en": "dsh-plugin-subagent-director",
+        "zh": "dsh-plugin-subagent-director"
+      },
+      "description": {
+        "en": "Subagent Director: choose an LLM provider/model for each subagent (call args > role binding > plugin default > inherit parent) and plan main-agent/subagent responsibilities with role templates, plus a settings UI.",
+        "zh": "Subagent Director: choose an LLM provider/model for each subagent (call args > role binding > plugin default > inherit parent) and plan main-agent/subagent responsibilities with role templates, plus a settings UI."
+      },
+      "repository": {
+        "url": "https://github.com/SeverusZh/dsh-plugin-subagent-director"
+      },
+      "metadata": {
+        "category": "agent",
+        "keywords": [],
+        "labels": [
+          "certified"
+        ]
+      },
+      "versions": [
+        {
+          "version": "0.6.0",
+          "publishTimestamp": 1793889150,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-rc.1"
           }
         }
       ]
@@ -2773,8 +5559,38 @@
       },
       "versions": [
         {
-          "version": "0.9.11",
-          "publishTimestamp": 1793005316,
+          "version": "0.9.14",
+          "publishTimestamp": 1795190377,
+          "source": {
+            "type": "npm"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-plugin-swift-cycle",
+      "title": {
+        "en": "dsh-plugin-swift-cycle",
+        "zh": "dsh-plugin-swift-cycle"
+      },
+      "description": {
+        "en": "DeepSeek Harness adapter for the Swift Cycle governance skill.",
+        "zh": "DeepSeek Harness adapter for the Swift Cycle governance skill."
+      },
+      "repository": {
+        "url": "https://github.com/Solismuchengxue/dsh_plugin_swift_cycle"
+      },
+      "metadata": {
+        "category": "agent",
+        "keywords": [],
+        "labels": [
+          "certified"
+        ]
+      },
+      "versions": [
+        {
+          "version": "0.1.4",
+          "publishTimestamp": 1788160456,
           "source": {
             "type": "npm"
           }
@@ -2803,13 +5619,103 @@
       },
       "versions": [
         {
-          "version": "0.21.8",
-          "publishTimestamp": 1793154001,
+          "version": "0.22.8",
+          "publishTimestamp": 1794540112,
           "source": {
             "type": "npm"
           },
           "engines": {
-            "dsh": ">=0.2.1-rc.3 <0.2.2"
+            "dsh": ">=0.2.2-rc.2 <0.2.3"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-plugin-uisfx",
+      "title": {
+        "en": "dsh-plugin-uisfx",
+        "zh": "dsh-plugin-uisfx"
+      },
+      "description": {
+        "en": "dsh plugin: semantic UI sound effects powered by uisfx — per-scenario cues with a settings UI",
+        "zh": "dsh plugin: semantic UI sound effects powered by uisfx — per-scenario cues with a settings UI"
+      },
+      "repository": {
+        "url": "https://github.com/XanthanL/dsh-plugin-uisfx"
+      },
+      "metadata": {
+        "category": "ui",
+        "keywords": [],
+        "labels": [
+          "certified"
+        ]
+      },
+      "versions": [
+        {
+          "version": "0.1.1",
+          "publishTimestamp": 1786786200,
+          "source": {
+            "type": "npm"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-plugin-vetting",
+      "title": {
+        "en": "dsh-plugin-vetting",
+        "zh": "dsh-plugin-vetting"
+      },
+      "description": {
+        "en": "装插件前，先体检：第三方插件 = 进程内全权限代码，这个工具让'盲装'变成'知情安装'——恶意模式、越权路径、未检查依赖，一目了然。Static heuristic vetting for third-party DeepSeek Harness plugins: exfiltration, credential access, over-privileged paths, unvetted dependencies.",
+        "zh": "装插件前，先体检：第三方插件 = 进程内全权限代码，这个工具让'盲装'变成'知情安装'——恶意模式、越权路径、未检查依赖，一目了然。Static heuristic vetting for third-party DeepSeek Harness plugins: exfiltration, credential access, over-privileged paths, unvetted dependencies."
+      },
+      "repository": {
+        "url": "https://github.com/truelove-dreamer/dsh-plugin-vetting"
+      },
+      "metadata": {
+        "category": "other",
+        "keywords": [],
+        "labels": [
+          "certified"
+        ]
+      },
+      "versions": [
+        {
+          "version": "0.5.6",
+          "publishTimestamp": 1786859646,
+          "source": {
+            "type": "npm"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-plugin-vision",
+      "title": {
+        "en": "dsh-plugin-vision",
+        "zh": "dsh-plugin-vision"
+      },
+      "description": {
+        "en": "DeepSeek Harness native plugin: give text-only LLMs (e.g. DeepSeek) vision via free Gemini / GLM vision APIs — describe images, OCR, VQA, screenshots, charts; integrated browser paste & drop.",
+        "zh": "DeepSeek Harness native plugin: give text-only LLMs (e.g. DeepSeek) vision via free Gemini / GLM vision APIs — describe images, OCR, VQA, screenshots, charts; integrated browser paste & drop."
+      },
+      "repository": {
+        "url": "https://github.com/tdf1995/dsh-plugin-vision"
+      },
+      "metadata": {
+        "category": "ui",
+        "keywords": [],
+        "labels": [
+          "certified"
+        ]
+      },
+      "versions": [
+        {
+          "version": "0.1.0",
+          "publishTimestamp": 1787242436,
+          "source": {
+            "type": "npm"
           }
         }
       ]
@@ -2836,13 +5742,73 @@
       },
       "versions": [
         {
-          "version": "1.4.0",
-          "publishTimestamp": 1792662730,
+          "version": "1.4.3",
+          "publishTimestamp": 1795020990,
           "source": {
             "type": "npm"
           },
           "engines": {
             "dsh": "^0.2.0-rc.1"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-plugin-wiki-tools",
+      "title": {
+        "en": "dsh-plugin-wiki-tools",
+        "zh": "dsh-plugin-wiki-tools"
+      },
+      "description": {
+        "en": "Native DeepSeek Harness tools for an Obsidian wiki vault: wiki_query, wiki_write, and wiki_lint implement the mechanical core (path routing, delta tracking, index/log bookkeeping, health checks) of the wiki skill suite.",
+        "zh": "Native DeepSeek Harness tools for an Obsidian wiki vault: wiki_query, wiki_write, and wiki_lint implement the mechanical core (path routing, delta tracking, index/log bookkeeping, health checks) of the wiki skill suite."
+      },
+      "repository": {
+        "url": "https://github.com/Lion-1209/dsh-plugin-wiki-tools"
+      },
+      "metadata": {
+        "category": "tool",
+        "keywords": [],
+        "labels": [
+          "certified"
+        ]
+      },
+      "versions": [
+        {
+          "version": "0.14.2",
+          "publishTimestamp": 1788916383,
+          "source": {
+            "type": "npm"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-plugin-writing-guard",
+      "title": {
+        "en": "dsh-plugin-writing-guard",
+        "zh": "dsh-plugin-writing-guard"
+      },
+      "description": {
+        "en": "Scientific writing & document integrity guard for AI-assisted research - prompt-guided argument economy with deterministic scientific, delivery, journal, and Word integrity checks.",
+        "zh": "Scientific writing & document integrity guard for AI-assisted research - prompt-guided argument economy with deterministic scientific, delivery, journal, and Word integrity checks."
+      },
+      "repository": {
+        "url": "https://github.com/xmutfyh/dsh-plugin-writing-guard"
+      },
+      "metadata": {
+        "category": "docs",
+        "keywords": [],
+        "labels": [
+          "certified"
+        ]
+      },
+      "versions": [
+        {
+          "version": "2.0.1",
+          "publishTimestamp": 1788525376,
+          "source": {
+            "type": "npm"
           }
         }
       ]
@@ -2869,8 +5835,8 @@
       },
       "versions": [
         {
-          "version": "2.12.0",
-          "publishTimestamp": 1792230597,
+          "version": "2.13.2",
+          "publishTimestamp": 1795318348,
           "source": {
             "type": "npm"
           }
@@ -2938,6 +5904,36 @@
       ]
     },
     {
+      "name": "dsh-qq-bridge",
+      "title": {
+        "en": "dsh-qq-bridge",
+        "zh": "dsh-qq-bridge"
+      },
+      "description": {
+        "en": "通到 QQ：DSH 里的 AI 伙伴和 QQ 双向互通 —— 它说完话自动发到 QQ，你在 QQ 里说的话自动转进 DSH。走 OneBot 11 HTTP（SnowLuma / NapCat 都行）。",
+        "zh": "通到 QQ：DSH 里的 AI 伙伴和 QQ 双向互通 —— 它说完话自动发到 QQ，你在 QQ 里说的话自动转进 DSH。走 OneBot 11 HTTP（SnowLuma / NapCat 都行）。"
+      },
+      "repository": {
+        "url": "https://github.com/Yuuyuko-uu/dsh-qq-bridge"
+      },
+      "metadata": {
+        "category": "notify",
+        "keywords": [],
+        "labels": [
+          "certified"
+        ]
+      },
+      "versions": [
+        {
+          "version": "0.1.3",
+          "publishTimestamp": 1787042738,
+          "source": {
+            "type": "npm"
+          }
+        }
+      ]
+    },
+    {
       "name": "dsh-qq-plugin",
       "title": {
         "en": "dsh-qq-plugin",
@@ -2968,6 +5964,66 @@
       ]
     },
     {
+      "name": "dsh-reasoning-effort",
+      "title": {
+        "en": "dsh-reasoning-effort",
+        "zh": "dsh-reasoning-effort"
+      },
+      "description": {
+        "en": "Codex-style DeepSeek Harness model and reasoning selector with model-advertised effort levels, DSH-native themes, left-clipped radiation effects, and copy-ready reasoning-effort declaration guidance for custom-provider models.",
+        "zh": "Codex-style DeepSeek Harness model and reasoning selector with model-advertised effort levels, DSH-native themes, left-clipped radiation effects, and copy-ready reasoning-effort declaration guidance for custom-provider models."
+      },
+      "repository": {
+        "url": "https://github.com/HanaAyane/dsh-reasoning-effort"
+      },
+      "metadata": {
+        "category": "ui",
+        "keywords": [],
+        "labels": [
+          "certified"
+        ]
+      },
+      "versions": [
+        {
+          "version": "0.2.8",
+          "publishTimestamp": 1789536050,
+          "source": {
+            "type": "npm"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-recall-unread",
+      "title": {
+        "en": "dsh-recall-unread",
+        "zh": "dsh-recall-unread"
+      },
+      "description": {
+        "en": "DeepSeek Harness plugin: recall sent-but-unread text messages before the model reads them.",
+        "zh": "DeepSeek Harness plugin: recall sent-but-unread text messages before the model reads them."
+      },
+      "repository": {
+        "url": "https://github.com/hg1048596-pixel/dsh-recall-unread"
+      },
+      "metadata": {
+        "category": "memory",
+        "keywords": [],
+        "labels": [
+          "certified"
+        ]
+      },
+      "versions": [
+        {
+          "version": "1.2.1",
+          "publishTimestamp": 1793644135,
+          "source": {
+            "type": "npm"
+          }
+        }
+      ]
+    },
+    {
       "name": "dsh-remote",
       "title": {
         "en": "dsh-remote",
@@ -2990,8 +6046,8 @@
       },
       "versions": [
         {
-          "version": "0.8.51",
-          "publishTimestamp": 1792741302,
+          "version": "1.3.1",
+          "publishTimestamp": 1795338998,
           "source": {
             "type": "npm"
           }
@@ -3021,13 +6077,13 @@
       },
       "versions": [
         {
-          "version": "0.9.0",
-          "publishTimestamp": 1793150940,
+          "version": "0.13.0",
+          "publishTimestamp": 1795326711,
           "source": {
             "type": "npm"
           },
           "engines": {
-            "dsh": ">=0.2.1-rc.3"
+            "dsh": ">=0.2.2-rc.3"
           }
         }
       ]
@@ -3055,13 +6111,13 @@
       },
       "versions": [
         {
-          "version": "0.3.30",
-          "publishTimestamp": 1792677345,
+          "version": "0.4.4",
+          "publishTimestamp": 1795335083,
           "source": {
             "type": "npm"
           },
           "engines": {
-            "dsh": ">=0.1.6-0 <0.2.0 || >=0.2.0-0 <0.3.0 || >=0.2.1-0 <0.3.0"
+            "dsh": ">=0.1.6-0 <0.2.0 || >=0.2.0-0 <0.3.0 || >=0.2.1-0 <0.3.0 || >=0.2.2-0 <0.3.0 || >=0.2.3-0 <0.3.0-0"
           }
         }
       ]
@@ -3088,13 +6144,13 @@
       },
       "versions": [
         {
-          "version": "0.19.1",
-          "publishTimestamp": 1793012375,
+          "version": "0.23.0",
+          "publishTimestamp": 1795192719,
           "source": {
             "type": "npm"
           },
           "engines": {
-            "dsh": ">=0.2.1-rc.1 <0.3.0-0"
+            "dsh": ">=0.2.2-rc.1 <0.3.0-0"
           }
         }
       ]
@@ -3121,8 +6177,8 @@
       },
       "versions": [
         {
-          "version": "0.4.9",
-          "publishTimestamp": 1793166917,
+          "version": "0.4.10",
+          "publishTimestamp": 1793792687,
           "source": {
             "type": "npm"
           }
@@ -3152,13 +6208,73 @@
       },
       "versions": [
         {
-          "version": "0.9.4",
-          "publishTimestamp": 1793173781,
+          "version": "0.12.0",
+          "publishTimestamp": 1795326103,
           "source": {
             "type": "npm"
           },
           "engines": {
-            "dsh": ">=0.2.1-rc.3"
+            "dsh": ">=0.2.2-rc.3"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-run2skill",
+      "title": {
+        "en": "dsh-run2skill",
+        "zh": "dsh-run2skill"
+      },
+      "description": {
+        "en": "Turn explicit DSH session experience into reviewable native Skills",
+        "zh": "Turn explicit DSH session experience into reviewable native Skills"
+      },
+      "repository": {
+        "url": "https://github.com/qkycir-123/dsh-run2skill"
+      },
+      "metadata": {
+        "category": "agent",
+        "keywords": [],
+        "labels": [
+          "certified"
+        ]
+      },
+      "versions": [
+        {
+          "version": "1.0.0",
+          "publishTimestamp": 1794727161,
+          "source": {
+            "type": "npm"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-side-chat",
+      "title": {
+        "en": "dsh-side-chat",
+        "zh": "dsh-side-chat"
+      },
+      "description": {
+        "en": "DSH Side Chat — 并行侧边对话插件：真实并行 agent 会话、独立上下文、摘要带回主对话。",
+        "zh": "DSH Side Chat — 并行侧边对话插件：真实并行 agent 会话、独立上下文、摘要带回主对话。"
+      },
+      "repository": {
+        "url": "https://github.com/2031814001yuyue-tech/dsh-side-chat"
+      },
+      "metadata": {
+        "category": "other",
+        "keywords": [],
+        "labels": [
+          "certified"
+        ]
+      },
+      "versions": [
+        {
+          "version": "0.1.2",
+          "publishTimestamp": 1786769536,
+          "source": {
+            "type": "npm"
           }
         }
       ]
@@ -3185,13 +6301,76 @@
       },
       "versions": [
         {
-          "version": "2.3.5",
-          "publishTimestamp": 1792472981,
+          "version": "2.3.12",
+          "publishTimestamp": 1794327947,
           "source": {
             "type": "npm"
           },
           "engines": {
             "dsh": ">=0.2.0-rc.1 <0.3.0-0"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-skin-market",
+      "title": {
+        "en": "dsh-skin-market",
+        "zh": "dsh-skin-market"
+      },
+      "description": {
+        "en": "Native skin marketplace and lifecycle manager for DeepSeek Harness",
+        "zh": "Native skin marketplace and lifecycle manager for DeepSeek Harness"
+      },
+      "repository": {
+        "url": "https://github.com/kingOfSoySauce/dsh-skin-market"
+      },
+      "metadata": {
+        "category": "ui",
+        "keywords": [],
+        "labels": [
+          "certified"
+        ]
+      },
+      "versions": [
+        {
+          "version": "0.1.83",
+          "publishTimestamp": 1794494158,
+          "source": {
+            "type": "npm"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-speak-up",
+      "title": {
+        "en": "dsh-speak-up",
+        "zh": "dsh-speak-up"
+      },
+      "description": {
+        "en": "主动搭话（dsh-speak-up）：DSH 插件。没人在跟她说话的时候，她也会自己起个话头 —— 按你设的间隔掷一次本地骰子（不花模型），掷中了就走 DSH 自己的一轮（人格、历史、工具、记忆全都是她自己的）。",
+        "zh": "主动搭话（dsh-speak-up）：DSH 插件。没人在跟她说话的时候，她也会自己起个话头 —— 按你设的间隔掷一次本地骰子（不花模型），掷中了就走 DSH 自己的一轮（人格、历史、工具、记忆全都是她自己的）。"
+      },
+      "repository": {
+        "url": "https://github.com/Yuuyuko-uu/dsh-speak-up"
+      },
+      "metadata": {
+        "category": "chat",
+        "keywords": [],
+        "labels": [
+          "certified"
+        ]
+      },
+      "versions": [
+        {
+          "version": "0.3.3",
+          "publishTimestamp": 1794896679,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-rc.2"
           }
         }
       ]
@@ -3219,8 +6398,39 @@
       },
       "versions": [
         {
-          "version": "0.37.0",
-          "publishTimestamp": 1792216774,
+          "version": "0.38.0",
+          "publishTimestamp": 1793030244,
+          "source": {
+            "type": "npm"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-strata",
+      "title": {
+        "en": "dsh-strata",
+        "zh": "dsh-strata"
+      },
+      "description": {
+        "en": "Session strata for the DeepSeek Harness Web GUI: the transcript's scrollbar becomes a to-scale, colour-coded map of the whole run — user messages emphasised, clickable anchors, auto-loading history, and a hover deck of every prompt in the session.",
+        "zh": "Session strata for the DeepSeek Harness Web GUI: the transcript's scrollbar becomes a to-scale, colour-coded map of the whole run — user messages emphasised, clickable anchors, auto-loading history, and a hover deck of every prompt in the session."
+      },
+      "author": "jsdvjx",
+      "repository": {
+        "url": "https://github.com/jsdvjx/dsh-strata"
+      },
+      "metadata": {
+        "category": "chat",
+        "keywords": [],
+        "labels": [
+          "certified"
+        ]
+      },
+      "versions": [
+        {
+          "version": "0.12.1",
+          "publishTimestamp": 1789112941,
           "source": {
             "type": "npm"
           }
@@ -3249,8 +6459,38 @@
       },
       "versions": [
         {
-          "version": "0.5.4",
-          "publishTimestamp": 1792912537,
+          "version": "0.5.8",
+          "publishTimestamp": 1795327775,
+          "source": {
+            "type": "npm"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-tabbit",
+      "title": {
+        "en": "dsh-tabbit",
+        "zh": "dsh-tabbit"
+      },
+      "description": {
+        "en": "Tabbit Browser bundle for DeepSeek Harness: a code-first tabbit_browser tool, browser-backed web_fetch, @tab composer mentions, a dedicated page-access permission, an environment preflight with background installer download, and a daily plugin update check.",
+        "zh": "Tabbit Browser bundle for DeepSeek Harness: a code-first tabbit_browser tool, browser-backed web_fetch, @tab composer mentions, a dedicated page-access permission, an environment preflight with background installer download, and a daily plugin update check."
+      },
+      "repository": {
+        "url": "https://github.com/Tabbit-Browser/dsh-tabbit"
+      },
+      "metadata": {
+        "category": "other",
+        "keywords": [],
+        "labels": [
+          "certified"
+        ]
+      },
+      "versions": [
+        {
+          "version": "0.4.1",
+          "publishTimestamp": 1793681401,
           "source": {
             "type": "npm"
           }
@@ -3279,10 +6519,44 @@
       },
       "versions": [
         {
-          "version": "0.0.113",
-          "publishTimestamp": 1793151152,
+          "version": "0.2.6",
+          "publishTimestamp": 1795264070,
           "source": {
             "type": "npm"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-telegram-channel",
+      "title": {
+        "en": "dsh-telegram-channel",
+        "zh": "dsh-telegram-channel"
+      },
+      "description": {
+        "en": "DeepSeek Harness Telegram mobile remote: workspace→session, /last context, /model — dsh-plugin",
+        "zh": "DeepSeek Harness Telegram mobile remote: workspace→session, /last context, /model — dsh-plugin"
+      },
+      "author": "uwings",
+      "repository": {
+        "url": "https://github.com/hi-wenw/dsh-telegram-channel"
+      },
+      "metadata": {
+        "category": "agent",
+        "keywords": [],
+        "labels": [
+          "certified"
+        ]
+      },
+      "versions": [
+        {
+          "version": "0.5.1",
+          "publishTimestamp": 1794304176,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.1 <0.3.0"
           }
         }
       ]
@@ -3309,8 +6583,8 @@
       },
       "versions": [
         {
-          "version": "1.19.12",
-          "publishTimestamp": 1793128955,
+          "version": "1.54.0",
+          "publishTimestamp": 1795246883,
           "source": {
             "type": "npm"
           },
@@ -3342,13 +6616,43 @@
       },
       "versions": [
         {
-          "version": "4.4.9",
-          "publishTimestamp": 1793183363,
+          "version": "4.6.0",
+          "publishTimestamp": 1795289503,
           "source": {
             "type": "npm"
           },
           "engines": {
-            "dsh": "0.1.0-rc.8 || 0.1.1-rc.1 || 0.1.1-rc.2 || 0.1.2-rc.1 || 0.1.5-rc.1 || 0.1.5-rc.2 || 0.1.5-rc.3 || 0.1.7-rc.1 || 0.1.7-rc.2 || 0.2.0-rc.1 || 0.2.0-rc.2 || 0.2.1-rc.1 || 0.2.1-rc.2 || 0.2.1-rc.3 || 0.2.1-rc.4"
+            "dsh": ">=0.1.0-rc.8 <0.3.0-0"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-tokenledger",
+      "title": {
+        "en": "dsh-tokenledger",
+        "zh": "dsh-tokenledger"
+      },
+      "description": {
+        "en": "Token usage accounting for DeepSeek Harness, attributed to the relay site that served each request — no configuration, no credentials",
+        "zh": "Token usage accounting for DeepSeek Harness, attributed to the relay site that served each request — no configuration, no credentials"
+      },
+      "repository": {
+        "url": "https://github.com/zh667/TokenLedger"
+      },
+      "metadata": {
+        "category": "usage",
+        "keywords": [],
+        "labels": [
+          "certified"
+        ]
+      },
+      "versions": [
+        {
+          "version": "0.1.0",
+          "publishTimestamp": 1786798698,
+          "source": {
+            "type": "npm"
           }
         }
       ]
@@ -3375,13 +6679,73 @@
       },
       "versions": [
         {
-          "version": "0.7.4",
-          "publishTimestamp": 1792314295,
+          "version": "0.7.5",
+          "publishTimestamp": 1793882971,
           "source": {
             "type": "npm"
           },
           "engines": {
             "dsh": ">=0.2.0-rc.2 <0.3.0"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-tts-bridge",
+      "title": {
+        "en": "dsh-tts-bridge",
+        "zh": "dsh-tts-bridge"
+      },
+      "description": {
+        "en": "朗读桥：把 DSH 会话里的话，交给你自己浏览器里登录的 DeepSeek 网页端朗读出来",
+        "zh": "朗读桥：把 DSH 会话里的话，交给你自己浏览器里登录的 DeepSeek 网页端朗读出来"
+      },
+      "repository": {
+        "url": "https://github.com/Yuuyuko-uu/dsh-tts-bridge"
+      },
+      "metadata": {
+        "category": "chat",
+        "keywords": [],
+        "labels": [
+          "certified"
+        ]
+      },
+      "versions": [
+        {
+          "version": "1.3.4",
+          "publishTimestamp": 1794896563,
+          "source": {
+            "type": "npm"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-turn-delete",
+      "title": {
+        "en": "dsh-turn-delete",
+        "zh": "dsh-turn-delete"
+      },
+      "description": {
+        "en": "Delete one complete closed turn from a DeepSeek Harness session without deleting the session",
+        "zh": "Delete one complete closed turn from a DeepSeek Harness session without deleting the session"
+      },
+      "repository": {
+        "url": "https://github.com/hanshenmesen/dsh-turn-delete"
+      },
+      "metadata": {
+        "category": "chat",
+        "keywords": [],
+        "labels": [
+          "certified"
+        ]
+      },
+      "versions": [
+        {
+          "version": "0.1.0",
+          "publishTimestamp": 1787014935,
+          "source": {
+            "type": "npm"
           }
         }
       ]
@@ -3408,13 +6772,43 @@
       },
       "versions": [
         {
-          "version": "0.5.0",
-          "publishTimestamp": 1792506802,
+          "version": "0.5.1",
+          "publishTimestamp": 1794061937,
           "source": {
             "type": "npm"
           },
           "engines": {
-            "dsh": ">=0.0.1-0 || >=0.1.0-rc.2 || >=0.1.1-rc.1 || >=0.1.2-alpha.2 || >=0.1.2-rc.1 || >=0.1.5-rc.1 || >=0.1.5-rc.2 || >=0.2.0-rc.2"
+            "dsh": ">=0.0.1-0 || >=0.1.0-rc.2 || >=0.1.1-rc.1 || >=0.1.2-alpha.2 || >=0.1.2-rc.1 || >=0.1.5-rc.1 || >=0.1.5-rc.2 || >=0.2.0-rc.2 || >=0.2.1-0 || >=0.2.2-0"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-union-workspace",
+      "title": {
+        "en": "dsh-union-workspace",
+        "zh": "dsh-union-workspace"
+      },
+      "description": {
+        "en": "Union workspaces for the dsh web GUI: merge multiple directories into one session (primary + members), persist them under ~/.dsh/union-workspaces.json, apply a permission preset per union, browse member files in a right-side panel, and manage everything from a settings section and the /uw command. Hot-pluggable — mounted via ~/.dsh/cordis.patch.yml + a profile node_modules link, no dsh source changes.",
+        "zh": "Union workspaces for the dsh web GUI: merge multiple directories into one session (primary + members), persist them under ~/.dsh/union-workspaces.json, apply a permission preset per union, browse member files in a right-side panel, and manage everything from a settings section and the /uw command. Hot-pluggable — mounted via ~/.dsh/cordis.patch.yml + a profile node_modules link, no dsh source changes."
+      },
+      "repository": {
+        "url": "https://github.com/lcgash/dsh-plugin-uw"
+      },
+      "metadata": {
+        "category": "other",
+        "keywords": [],
+        "labels": [
+          "certified"
+        ]
+      },
+      "versions": [
+        {
+          "version": "0.6.2",
+          "publishTimestamp": 1790748672,
+          "source": {
+            "type": "npm"
           }
         }
       ]
@@ -3442,8 +6836,8 @@
       },
       "versions": [
         {
-          "version": "0.3.7",
-          "publishTimestamp": 1791449118,
+          "version": "0.5.1",
+          "publishTimestamp": 1795250873,
           "source": {
             "type": "npm"
           }
@@ -3473,13 +6867,105 @@
       },
       "versions": [
         {
-          "version": "1.14.7",
-          "publishTimestamp": 1793183036,
+          "version": "1.17.10",
+          "publishTimestamp": 1795138759,
           "source": {
             "type": "npm"
           },
           "engines": {
             "dsh": ">=0.2.0-rc.1"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-usage",
+      "title": {
+        "en": "dsh-usage",
+        "zh": "dsh-usage"
+      },
+      "description": {
+        "en": "Persistent balance badge and token usage panel for the dsh web GUI",
+        "zh": "Persistent balance badge and token usage panel for the dsh web GUI"
+      },
+      "repository": {
+        "url": "https://github.com/Aisland-SJL/dsh-usage"
+      },
+      "metadata": {
+        "category": "tool",
+        "keywords": [],
+        "labels": [
+          "certified"
+        ]
+      },
+      "versions": [
+        {
+          "version": "0.2.5",
+          "publishTimestamp": 1787698894,
+          "source": {
+            "type": "npm"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-usage-stats",
+      "title": {
+        "en": "dsh-usage-stats",
+        "zh": "dsh-usage-stats"
+      },
+      "description": {
+        "en": "DeepSeek Harness 应用用量统计插件:累计/峰值 Token、聊天时长、连续使用天数、Token 活动热力图、每日模型趋势图与模型用量占比环形图,独立 /usage-stats 仪表盘页面。App usage dashboard plugin for DeepSeek Harness: cumulative/peak tokens, chat duration, streak days, token activity heatmap, per-model daily trend and model share donut, served as a standalone /usage-stats page.",
+        "zh": "DeepSeek Harness 应用用量统计插件:累计/峰值 Token、聊天时长、连续使用天数、Token 活动热力图、每日模型趋势图与模型用量占比环形图,独立 /usage-stats 仪表盘页面。App usage dashboard plugin for DeepSeek Harness: cumulative/peak tokens, chat duration, streak days, token activity heatmap, per-model daily trend and model share donut, served as a standalone /usage-stats page."
+      },
+      "author": "lanlandeli",
+      "repository": {
+        "url": "https://github.com/cpolar-2/dsh-plugin"
+      },
+      "metadata": {
+        "category": "usage",
+        "keywords": [],
+        "labels": [
+          "certified"
+        ]
+      },
+      "versions": [
+        {
+          "version": "0.1.16",
+          "publishTimestamp": 1786978200,
+          "source": {
+            "type": "npm"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-video-lens",
+      "title": {
+        "en": "dsh-video-lens",
+        "zh": "dsh-video-lens"
+      },
+      "description": {
+        "en": "Give text-only DeepSeek Harness agents video understanding: scene-aware frame sampling + VLM + optional ASR transcript fused into timeline evidence. / 给纯文本模型的视频理解插件（场景感知抽帧 + VLM + 可选语音转录）",
+        "zh": "Give text-only DeepSeek Harness agents video understanding: scene-aware frame sampling + VLM + optional ASR transcript fused into timeline evidence. / 给纯文本模型的视频理解插件（场景感知抽帧 + VLM + 可选语音转录）"
+      },
+      "author": "dundunhan",
+      "repository": {
+        "url": "https://github.com/dundunhan/dsh-video-lens"
+      },
+      "metadata": {
+        "category": "vision",
+        "keywords": [],
+        "labels": [
+          "certified"
+        ]
+      },
+      "versions": [
+        {
+          "version": "0.3.2",
+          "publishTimestamp": 1789750081,
+          "source": {
+            "type": "npm"
           }
         }
       ]
@@ -3507,8 +6993,8 @@
       },
       "versions": [
         {
-          "version": "0.1.5",
-          "publishTimestamp": 1792981827,
+          "version": "0.1.6",
+          "publishTimestamp": 1793717176,
           "source": {
             "type": "npm"
           }
@@ -3537,13 +7023,13 @@
       },
       "versions": [
         {
-          "version": "3.1.0",
-          "publishTimestamp": 1792824530,
+          "version": "3.4.0",
+          "publishTimestamp": 1794885637,
           "source": {
             "type": "npm"
           },
           "engines": {
-            "dsh": ">=0.1.5-rc.1 <0.2.0-0 || >=0.2.0-rc.2 <0.3.0-0"
+            "dsh": ">=0.2.1-rc.5 <0.3.0-0"
           }
         }
       ]
@@ -3571,8 +7057,38 @@
       },
       "versions": [
         {
-          "version": "3.2.1",
-          "publishTimestamp": 1792504507,
+          "version": "3.3.6",
+          "publishTimestamp": 1795098664,
+          "source": {
+            "type": "npm"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-web-plugin-manager",
+      "title": {
+        "en": "dsh-web-plugin-manager",
+        "zh": "dsh-web-plugin-manager"
+      },
+      "description": {
+        "en": "Web 端插件开关管理面板，按分组批量启用/停用。",
+        "zh": "Web 端插件开关管理面板，按分组批量启用/停用。"
+      },
+      "repository": {
+        "url": "https://github.com/LX2000WASD/dsh-web-plugin-manager"
+      },
+      "metadata": {
+        "category": "hub",
+        "keywords": [],
+        "labels": [
+          "certified"
+        ]
+      },
+      "versions": [
+        {
+          "version": "0.6.3",
+          "publishTimestamp": 1789242971,
           "source": {
             "type": "npm"
           }
@@ -3601,13 +7117,13 @@
       },
       "versions": [
         {
-          "version": "2.5.0",
-          "publishTimestamp": 1792659508,
+          "version": "2.5.3",
+          "publishTimestamp": 1794114959,
           "source": {
             "type": "npm"
           },
           "engines": {
-            "dsh": ">=0.1.0-rc.6 <0.2.0-rc.1 || 0.2.0-rc.2 || 0.2.1-rc.1 || 0.2.1-rc.2"
+            "dsh": ">=0.1.0-rc.6 <0.3.0-0"
           }
         }
       ]
@@ -3665,13 +7181,140 @@
       },
       "versions": [
         {
-          "version": "2.4.6",
-          "publishTimestamp": 1792757006,
+          "version": "3.0.2",
+          "publishTimestamp": 1795358442,
           "source": {
             "type": "npm"
           },
           "engines": {
             "dsh": ">=0.1.5-rc.1 <0.3.0"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-xiaomi-tts",
+      "title": {
+        "en": "dsh-xiaomi-tts",
+        "zh": "dsh-xiaomi-tts"
+      },
+      "description": {
+        "en": "Xiaomi MiMo text-to-speech controls for DeepSeek Harness Web assistant messages",
+        "zh": "Xiaomi MiMo text-to-speech controls for DeepSeek Harness Web assistant messages"
+      },
+      "repository": {
+        "url": "https://github.com/ppy-web/dsh-plugin-xiaomi-mimo-tts"
+      },
+      "metadata": {
+        "category": "other",
+        "keywords": [],
+        "labels": [
+          "certified"
+        ]
+      },
+      "versions": [
+        {
+          "version": "5.6.1",
+          "publishTimestamp": 1795252534,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-0 <0.3.0-0"
+          }
+        }
+      ]
+    },
+    {
+      "name": "eac-design-world",
+      "title": {
+        "en": "eac-design-world",
+        "zh": "eac-design-world"
+      },
+      "description": {
+        "en": "EAC design world: autonomous video production for DeepSeek Harness",
+        "zh": "EAC design world: autonomous video production for DeepSeek Harness"
+      },
+      "author": "Ebony-Vinyl",
+      "repository": {
+        "url": "https://github.com/Ebony-Vinyl/EAC-design-world"
+      },
+      "metadata": {
+        "category": "vision",
+        "keywords": [],
+        "labels": [
+          "certified"
+        ]
+      },
+      "versions": [
+        {
+          "version": "0.6.1",
+          "publishTimestamp": 1794124494,
+          "source": {
+            "type": "npm"
+          }
+        }
+      ]
+    },
+    {
+      "name": "jacky-creator",
+      "title": {
+        "en": "jacky-creator",
+        "zh": "jacky-creator"
+      },
+      "description": {
+        "en": "Jacky Creator: a local-first content and operations cockpit for DeepSeek Harness",
+        "zh": "Jacky Creator: a local-first content and operations cockpit for DeepSeek Harness"
+      },
+      "repository": {
+        "url": "https://github.com/Jackywxsz/DSH-Creator"
+      },
+      "metadata": {
+        "category": "tool",
+        "keywords": [],
+        "labels": [
+          "certified"
+        ]
+      },
+      "versions": [
+        {
+          "version": "0.1.0-beta.9",
+          "publishTimestamp": 1791524811,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": "0.2.0-rc.2"
+          }
+        }
+      ]
+    },
+    {
+      "name": "managed-agents",
+      "title": {
+        "en": "managed-agents",
+        "zh": "managed-agents"
+      },
+      "description": {
+        "en": "Local-first, self-hosted AI agent runtime with Claude Managed Agents-style APIs, sandboxed sessions, memory, tools, audit, replay, and a local Console.",
+        "zh": "Local-first, self-hosted AI agent runtime with Claude Managed Agents-style APIs, sandboxed sessions, memory, tools, audit, replay, and a local Console."
+      },
+      "repository": {
+        "url": "https://github.com/sandbaseai/sandbase-harness"
+      },
+      "metadata": {
+        "category": "dev",
+        "keywords": [],
+        "labels": [
+          "certified"
+        ]
+      },
+      "versions": [
+        {
+          "version": "0.0.1",
+          "publishTimestamp": 1785388190,
+          "source": {
+            "type": "npm"
           }
         }
       ]
@@ -3699,8 +7342,8 @@
       },
       "versions": [
         {
-          "version": "0.18.2",
-          "publishTimestamp": 1793018353,
+          "version": "0.49.11",
+          "publishTimestamp": 1794838838,
           "source": {
             "type": "npm"
           },
@@ -3732,8 +7375,8 @@
       },
       "versions": [
         {
-          "version": "0.32.0",
-          "publishTimestamp": 1792972235,
+          "version": "0.33.2",
+          "publishTimestamp": 1795320957,
           "source": {
             "type": "npm"
           }
@@ -3762,8 +7405,38 @@
       },
       "versions": [
         {
-          "version": "2.50.1",
-          "publishTimestamp": 1792902544,
+          "version": "3.19.0",
+          "publishTimestamp": 1794927450,
+          "source": {
+            "type": "npm"
+          }
+        }
+      ]
+    },
+    {
+      "name": "my-app",
+      "title": {
+        "en": "my-app",
+        "zh": "my-app"
+      },
+      "description": {
+        "en": "面向金融与产业研究的一屏式实时行情大屏：A股/港股/美股指数、大宗商品、美债收益率、板块热点、主力资金流、7×24 快讯、产业链自选股、AI 大模型 Token 追踪。A real-time market research cockpit on a single screen: CN/HK/US indices, co",
+        "zh": "面向金融与产业研究的一屏式实时行情大屏：A股/港股/美股指数、大宗商品、美债收益率、板块热点、主力资金流、7×24 快讯、产业链自选股、AI 大模型 Token 追踪。A real-time market research cockpit on a single screen: CN/HK/US indices, co"
+      },
+      "repository": {
+        "url": "https://github.com/theBigGavin/marketingdashboard"
+      },
+      "metadata": {
+        "category": "usage",
+        "keywords": [],
+        "labels": [
+          "certified"
+        ]
+      },
+      "versions": [
+        {
+          "version": "0.1.0",
+          "publishTimestamp": 1369942258,
           "source": {
             "type": "npm"
           }
@@ -3792,8 +7465,8 @@
       },
       "versions": [
         {
-          "version": "1.2.6",
-          "publishTimestamp": 1792497775,
+          "version": "1.2.7",
+          "publishTimestamp": 1793482823,
           "source": {
             "type": "npm"
           }
@@ -3824,6 +7497,66 @@
         {
           "version": "0.27.1",
           "publishTimestamp": 1793009075,
+          "source": {
+            "type": "npm"
+          }
+        }
+      ]
+    },
+    {
+      "name": "relay-dsh-plugin-claude",
+      "title": {
+        "en": "relay-dsh-plugin-claude",
+        "zh": "relay-dsh-plugin-claude"
+      },
+      "description": {
+        "en": "Claude Code integration plugin for DeepSeek Harness, providing native Claude conversations powered by the Claude Agent SDK, with model selection, approvals, questions, tools, and session continuation.",
+        "zh": "Claude Code integration plugin for DeepSeek Harness, providing native Claude conversations powered by the Claude Agent SDK, with model selection, approvals, questions, tools, and session continuation."
+      },
+      "repository": {
+        "url": "https://github.com/yangbobo2021/relay-dsh-plugin-claude"
+      },
+      "metadata": {
+        "category": "agent",
+        "keywords": [],
+        "labels": [
+          "certified"
+        ]
+      },
+      "versions": [
+        {
+          "version": "0.2.4",
+          "publishTimestamp": 1789857611,
+          "source": {
+            "type": "npm"
+          }
+        }
+      ]
+    },
+    {
+      "name": "relay-dsh-plugin-codex",
+      "title": {
+        "en": "relay-dsh-plugin-codex",
+        "zh": "relay-dsh-plugin-codex"
+      },
+      "description": {
+        "en": "Codex conversation backend for DeepSeek Harness, powered by the Codex App Server with approvals and DSH tool support.",
+        "zh": "Codex conversation backend for DeepSeek Harness, powered by the Codex App Server with approvals and DSH tool support."
+      },
+      "repository": {
+        "url": "https://github.com/yangbobo2021/relay-dsh-plugin-codex"
+      },
+      "metadata": {
+        "category": "agent",
+        "keywords": [],
+        "labels": [
+          "certified"
+        ]
+      },
+      "versions": [
+        {
+          "version": "0.2.4",
+          "publishTimestamp": 1789822217,
           "source": {
             "type": "npm"
           }
@@ -3882,8 +7615,68 @@
       },
       "versions": [
         {
-          "version": "1.3.1",
-          "publishTimestamp": 1793165755,
+          "version": "1.3.4",
+          "publishTimestamp": 1794974476,
+          "source": {
+            "type": "npm"
+          }
+        }
+      ]
+    },
+    {
+      "name": "weshop-dsh-plugin",
+      "title": {
+        "en": "weshop-dsh-plugin",
+        "zh": "weshop-dsh-plugin"
+      },
+      "description": {
+        "en": "Native Cordis WeShop canvas, tools, skills, and Web UI for DeepSeek Harness",
+        "zh": "Native Cordis WeShop canvas, tools, skills, and Web UI for DeepSeek Harness"
+      },
+      "repository": {
+        "url": "https://github.com/weshopai/weshop-dsh-plugin"
+      },
+      "metadata": {
+        "category": "tool",
+        "keywords": [],
+        "labels": [
+          "certified"
+        ]
+      },
+      "versions": [
+        {
+          "version": "1.0.2",
+          "publishTimestamp": 1787232414,
+          "source": {
+            "type": "npm"
+          }
+        }
+      ]
+    },
+    {
+      "name": "whale-girl",
+      "title": {
+        "en": "whale-girl",
+        "zh": "whale-girl"
+      },
+      "description": {
+        "en": "DSH Web GUI 内的桌面宠物（QQ 宠物形态）",
+        "zh": "DSH Web GUI 内的桌面宠物（QQ 宠物形态）"
+      },
+      "repository": {
+        "url": "https://github.com/vlln/whale-girl"
+      },
+      "metadata": {
+        "category": "ui",
+        "keywords": [],
+        "labels": [
+          "certified"
+        ]
+      },
+      "versions": [
+        {
+          "version": "0.2.4",
+          "publishTimestamp": 1793363051,
           "source": {
             "type": "npm"
           }

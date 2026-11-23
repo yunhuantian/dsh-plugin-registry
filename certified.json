@@ -1,862 +1,1222 @@
 {
   "source": "plugin-store:certs",
-  "exportedAt": "2026-10-28T10:59:52.483Z",
-  "count": 171,
+  "exportedAt": "2026-11-23T00:26:17.893Z",
+  "count": 243,
   "certs": {
     "dsh-our-free-model": {
-      "version": "2.7.1",
+      "version": "2.1.0",
       "publisher": "云幻天",
-      "certifiedAt": "2026-10-26T01:13:58.541Z"
-    },
-    "answer-me-with-html": {
-      "version": "0.5.7",
-      "publisher": "云幻天",
-      "certifiedAt": "2026-10-26T01:13:58.541Z"
+      "certifiedAt": "2026-11-23T00:26:17.183Z"
     },
     "billion-context": {
-      "version": "0.1.207",
+      "version": "0.1.216",
       "publisher": "云幻天",
-      "certifiedAt": "2026-10-26T01:13:58.541Z"
+      "certifiedAt": "2026-11-23T00:26:17.183Z"
     },
     "dsh-whale-widget": {
       "version": "0.4.2",
       "publisher": "云幻天",
-      "certifiedAt": "2026-10-26T01:13:58.541Z"
+      "certifiedAt": "2026-11-23T00:26:17.183Z"
     },
     "dsh-ops": {
-      "version": "0.4.1",
+      "version": "0.5.5",
       "publisher": "云幻天",
-      "certifiedAt": "2026-10-26T01:13:58.541Z"
+      "certifiedAt": "2026-11-23T00:26:17.183Z"
     },
     "@deepseek-harness-tui/dsh-tui": {
-      "version": "0.17.0",
+      "version": "0.20.2",
       "publisher": "云幻天",
-      "certifiedAt": "2026-10-26T01:13:58.541Z"
-    },
-    "@dsh-external/dsh-super-injector": {
-      "version": "0.3.3",
-      "publisher": "云幻天",
-      "certifiedAt": "2026-10-26T01:13:58.541Z"
+      "certifiedAt": "2026-11-23T00:26:17.183Z"
     },
     "dsh-plugin-wallpaper-engine": {
-      "version": "1.4.0",
+      "version": "1.4.3",
       "publisher": "云幻天",
-      "certifiedAt": "2026-10-26T01:13:58.541Z"
+      "certifiedAt": "2026-11-23T00:26:17.183Z"
     },
     "@xmanrui/dsh-im": {
-      "version": "5.6.0",
+      "version": "5.10.0",
       "publisher": "云幻天",
-      "certifiedAt": "2026-10-26T01:13:58.541Z"
-    },
-    "treg-dsh": {
-      "version": "0.27.0",
-      "publisher": "云幻天",
-      "certifiedAt": "2026-10-26T01:13:58.541Z"
+      "certifiedAt": "2026-11-23T00:26:17.183Z"
     },
     "dsh-pocket": {
-      "version": "2.12.0",
+      "version": "2.13.2",
       "publisher": "云幻天",
-      "certifiedAt": "2026-10-26T01:13:58.541Z"
-    },
-    "@dsh-external/dsh-blender-plugin": {
-      "version": "2.6.1",
-      "publisher": "云幻天",
-      "certifiedAt": "2026-10-26T01:13:58.541Z"
+      "certifiedAt": "2026-11-23T00:26:17.183Z"
     },
     "dsh-vision-router": {
-      "version": "3.1.0",
+      "version": "3.4.0",
       "publisher": "云幻天",
-      "certifiedAt": "2026-10-26T01:13:58.541Z"
+      "certifiedAt": "2026-11-23T00:26:17.183Z"
     },
     "dsh-cost-meter": {
-      "version": "1.9.41",
+      "version": "1.9.85",
       "publisher": "云幻天",
-      "certifiedAt": "2026-10-28T10:52:19.427Z"
+      "certifiedAt": "2026-11-23T00:26:17.183Z"
     },
     "dsh-mnemon": {
-      "version": "0.5.35",
+      "version": "0.5.53",
       "publisher": "云幻天",
-      "certifiedAt": "2026-10-26T01:13:58.541Z"
+      "certifiedAt": "2026-11-23T00:26:17.183Z"
     },
     "@changfenhuang/dsh-genui": {
-      "version": "0.14.0",
+      "version": "0.17.0",
       "publisher": "云幻天",
-      "certifiedAt": "2026-10-26T01:13:58.541Z"
+      "certifiedAt": "2026-11-23T00:26:17.183Z"
     },
     "@michengai/dsh-skills-manager": {
-      "version": "1.2.20",
+      "version": "1.5.0",
       "publisher": "云幻天",
-      "certifiedAt": "2026-10-28T10:52:19.427Z"
+      "certifiedAt": "2026-11-23T00:26:17.183Z"
     },
     "dsh-bili-scroll": {
-      "version": "2.2.2",
+      "version": "2.5.2",
       "publisher": "云幻天",
-      "certifiedAt": "2026-10-28T10:52:19.427Z"
+      "certifiedAt": "2026-11-23T00:26:17.183Z"
     },
     "dsh-univer-office": {
-      "version": "0.3.7",
+      "version": "0.5.1",
       "publisher": "云幻天",
-      "certifiedAt": "2026-10-26T01:13:58.541Z"
+      "certifiedAt": "2026-11-23T00:26:17.183Z"
     },
     "dsh-image-gen": {
-      "version": "0.9.3",
+      "version": "0.11.4",
       "publisher": "云幻天",
-      "certifiedAt": "2026-10-26T01:13:58.541Z"
-    },
-    "@dsh-external/dsh-redteam-model": {
-      "version": "1.1.1",
-      "publisher": "云幻天",
-      "certifiedAt": "2026-10-26T01:13:58.541Z"
+      "certifiedAt": "2026-11-23T00:26:17.183Z"
     },
     "@liustack/modlens": {
-      "version": "3.27.2",
+      "version": "3.27.5",
       "publisher": "云幻天",
-      "certifiedAt": "2026-10-26T01:13:58.541Z"
+      "certifiedAt": "2026-11-23T00:26:17.183Z"
     },
     "dsh-connect-workbuddy": {
-      "version": "5.12.1",
+      "version": "5.31.0",
       "publisher": "云幻天",
-      "certifiedAt": "2026-10-28T10:52:19.427Z"
+      "certifiedAt": "2026-11-23T00:26:17.183Z"
     },
     "@anionex/dsh-vision-toolkit": {
-      "version": "0.1.48",
+      "version": "0.1.53",
       "publisher": "云幻天",
-      "certifiedAt": "2026-10-28T10:52:19.427Z"
+      "certifiedAt": "2026-11-23T00:26:17.183Z"
     },
     "dsh-dafeiyu": {
-      "version": "0.1.19",
+      "version": "0.1.23",
       "publisher": "云幻天",
-      "certifiedAt": "2026-10-28T10:52:19.427Z"
+      "certifiedAt": "2026-11-23T00:26:17.183Z"
     },
     "@yunmiao/studymate": {
-      "version": "2.0.3",
+      "version": "2.0.4",
       "publisher": "云幻天",
-      "certifiedAt": "2026-10-26T01:13:58.541Z"
-    },
-    "dsh-wechat-workspace": {
-      "version": "",
-      "publisher": "云幻天",
-      "certifiedAt": "2026-10-26T01:13:58.541Z"
+      "certifiedAt": "2026-11-23T00:26:17.183Z"
     },
     "dsh-synapse": {
-      "version": "0.5.4",
+      "version": "0.5.8",
       "publisher": "云幻天",
-      "certifiedAt": "2026-10-26T01:13:58.541Z"
+      "certifiedAt": "2026-11-23T00:26:17.183Z"
     },
     "dsh-mobile": {
-      "version": "0.6.18",
+      "version": "0.8.14",
       "publisher": "云幻天",
-      "certifiedAt": "2026-10-28T10:52:19.427Z"
+      "certifiedAt": "2026-11-23T00:26:17.183Z"
     },
     "@furongjun1999/dsh-memory": {
-      "version": "0.9.14",
+      "version": "0.11.1",
       "publisher": "云幻天",
-      "certifiedAt": "2026-10-26T01:13:58.541Z"
+      "certifiedAt": "2026-11-23T00:26:17.183Z"
     },
     "ds-harness-remote": {
-      "version": "0.5.19",
+      "version": "0.6.7",
       "publisher": "云幻天",
-      "certifiedAt": "2026-10-26T01:13:58.541Z"
+      "certifiedAt": "2026-11-23T00:26:17.183Z"
     },
     "dsh-memory-evolve": {
       "version": "0.1.0",
       "publisher": "云幻天",
-      "certifiedAt": "2026-10-26T01:13:58.541Z"
+      "certifiedAt": "2026-11-23T00:26:17.183Z"
     },
     "dsh-plugin-subscriptions": {
-      "version": "0.9.11",
+      "version": "0.9.14",
       "publisher": "云幻天",
-      "certifiedAt": "2026-10-28T10:52:19.427Z"
+      "certifiedAt": "2026-11-23T00:26:17.183Z"
     },
     "clearai-dsh": {
-      "version": "0.5.7",
+      "version": "0.6.0",
       "publisher": "云幻天",
-      "certifiedAt": "2026-10-26T01:13:58.541Z"
+      "certifiedAt": "2026-11-23T00:26:17.183Z"
     },
     "dsh-claude-style": {
-      "version": "0.19.3",
+      "version": "0.22.0",
       "publisher": "云幻天",
-      "certifiedAt": "2026-10-26T01:13:58.541Z"
+      "certifiedAt": "2026-11-23T00:26:17.183Z"
     },
     "dsh-codex-effort-slider": {
-      "version": "1.1.3",
+      "version": "1.1.9",
       "publisher": "云幻天",
-      "certifiedAt": "2026-10-28T10:52:19.427Z"
-    },
-    "@dsh-jev/plugin": {
-      "version": "0.1.0",
-      "publisher": "云幻天",
-      "certifiedAt": "2026-10-26T01:13:58.541Z"
+      "certifiedAt": "2026-11-23T00:26:17.183Z"
     },
     "dsh-profile-tavern": {
       "version": "3.1.3",
       "publisher": "云幻天",
-      "certifiedAt": "2026-10-28T10:52:19.427Z"
-    },
-    "opencode2dsh": {
-      "version": "",
-      "publisher": "云幻天",
-      "certifiedAt": "2026-10-26T01:13:58.541Z"
+      "certifiedAt": "2026-11-23T00:26:17.183Z"
     },
     "dsh-rewind-plugin": {
-      "version": "0.19.1",
+      "version": "0.23.0",
       "publisher": "云幻天",
-      "certifiedAt": "2026-10-28T10:52:19.427Z"
+      "certifiedAt": "2026-11-23T00:26:17.183Z"
     },
     "@shengsheng/dsh-taskboard": {
-      "version": "0.1.10",
+      "version": "0.1.9",
       "publisher": "云幻天",
-      "certifiedAt": "2026-10-26T01:13:58.541Z"
+      "certifiedAt": "2026-11-23T00:26:17.183Z"
     },
     "@leon___/dsh-client-liang-intensity-skin": {
-      "version": "0.1.12",
+      "version": "0.1.21",
       "publisher": "云幻天",
-      "certifiedAt": "2026-10-26T01:13:58.541Z"
+      "certifiedAt": "2026-11-23T00:26:17.183Z"
     },
     "dsh-550c-boot": {
-      "version": "0.5.2",
+      "version": "0.5.4",
       "publisher": "云幻天",
-      "certifiedAt": "2026-10-26T01:13:58.541Z"
+      "certifiedAt": "2026-11-23T00:26:17.183Z"
     },
     "open-sea-skin": {
-      "version": "1.2.6",
+      "version": "1.2.7",
       "publisher": "云幻天",
-      "certifiedAt": "2026-10-26T01:13:58.541Z"
-    },
-    "dsh-bili-humanism": {
-      "version": "1.11.0",
-      "publisher": "云幻天",
-      "certifiedAt": "2026-10-26T01:13:58.541Z"
+      "certifiedAt": "2026-11-23T00:26:17.183Z"
     },
     "@nagi-ovo/dsh-ads": {
-      "version": "0.1.3",
+      "version": "0.1.6",
       "publisher": "云幻天",
-      "certifiedAt": "2026-10-26T01:13:58.541Z"
+      "certifiedAt": "2026-11-23T00:26:17.183Z"
     },
     "@dhicoc/dsh-reverse-skill": {
-      "version": "1.2.0",
+      "version": "1.0.5",
       "publisher": "云幻天",
-      "certifiedAt": "2026-10-26T01:13:58.541Z"
+      "certifiedAt": "2026-11-23T00:26:17.183Z"
     },
     "@huiliyi37/dsh-tianshu-tui": {
-      "version": "1.0.0-rc.2",
+      "version": "1.0.0-rc.10",
       "publisher": "云幻天",
-      "certifiedAt": "2026-10-26T01:13:58.541Z"
+      "certifiedAt": "2026-11-23T00:26:17.183Z"
     },
     "meow-memory": {
-      "version": "0.32.0",
+      "version": "0.33.2",
       "publisher": "云幻天",
-      "certifiedAt": "2026-10-26T01:13:58.541Z"
-    },
-    "easyeda-agent-dsh": {
-      "version": "1.13.1",
-      "publisher": "云幻天",
-      "certifiedAt": "2026-10-26T01:13:58.541Z"
+      "certifiedAt": "2026-11-23T00:26:17.183Z"
     },
     "dsh-dream-skin": {
-      "version": "10.26.1",
+      "version": "11.16.0",
       "publisher": "云幻天",
-      "certifiedAt": "2026-10-28T10:52:19.427Z"
+      "certifiedAt": "2026-11-23T00:26:17.183Z"
     },
     "dsh-xdpool": {
-      "version": "2.4.6",
+      "version": "3.0.2",
       "publisher": "云幻天",
-      "certifiedAt": "2026-10-26T01:13:58.541Z"
+      "certifiedAt": "2026-11-23T00:26:17.183Z"
     },
     "dsh-damage-pulse": {
-      "version": "4.3.0",
+      "version": "4.3.6",
       "publisher": "云幻天",
-      "certifiedAt": "2026-10-26T01:13:58.541Z"
-    },
-    "eac-plugin-suite": {
-      "version": "0.2.4",
-      "publisher": "云幻天",
-      "certifiedAt": "2026-10-26T01:13:58.541Z"
+      "certifiedAt": "2026-11-23T00:26:17.183Z"
     },
     "dsh-at-file": {
-      "version": "0.7.0",
+      "version": "0.6.3",
       "publisher": "云幻天",
-      "certifiedAt": "2026-10-26T01:13:58.541Z"
+      "certifiedAt": "2026-11-23T00:26:17.183Z"
     },
     "dsh-ego-browser": {
-      "version": "0.9.3",
+      "version": "0.15.1",
       "publisher": "云幻天",
-      "certifiedAt": "2026-10-28T10:52:19.427Z"
+      "certifiedAt": "2026-11-23T00:26:17.183Z"
     },
     "dsh-deja": {
-      "version": "0.23.1",
+      "version": "0.25.0",
       "publisher": "云幻天",
-      "certifiedAt": "2026-10-26T01:13:58.541Z"
+      "certifiedAt": "2026-11-23T00:26:17.183Z"
     },
     "@ljwei-stak/dsh-model-router": {
-      "version": "0.25.5",
+      "version": "0.82.0",
       "publisher": "云幻天",
-      "certifiedAt": "2026-10-28T10:52:19.427Z"
+      "certifiedAt": "2026-11-23T00:26:17.183Z"
     },
     "dsh-chat-import": {
-      "version": "0.26.2",
+      "version": "0.26.8",
       "publisher": "云幻天",
-      "certifiedAt": "2026-10-26T01:13:58.541Z"
+      "certifiedAt": "2026-11-23T00:26:17.183Z"
     },
     "@tencent-connect/dsh-qqbot": {
-      "version": "0.5.2",
+      "version": "0.5.5",
       "publisher": "云幻天",
-      "certifiedAt": "2026-10-26T01:13:58.541Z"
+      "certifiedAt": "2026-11-23T00:26:17.183Z"
     },
     "@fylar/dsh-fylar-office-editor": {
       "version": "0.1.6",
       "publisher": "云幻天",
-      "certifiedAt": "2026-10-26T01:13:58.541Z"
+      "certifiedAt": "2026-11-23T00:26:17.183Z"
     },
     "whale-girl": {
-      "version": "0.2.3",
+      "version": "0.2.4",
       "publisher": "云幻天",
-      "certifiedAt": "2026-10-26T01:13:58.541Z"
+      "certifiedAt": "2026-11-23T00:26:17.183Z"
     },
     "dsh-config-manager": {
-      "version": "0.1.84",
+      "version": "0.12.0",
       "publisher": "云幻天",
-      "certifiedAt": "2026-10-26T01:13:58.541Z"
+      "certifiedAt": "2026-11-23T00:26:17.183Z"
     },
     "@michengai/dsh-archive-manager": {
-      "version": "1.1.16",
+      "version": "1.4.1",
       "publisher": "云幻天",
-      "certifiedAt": "2026-10-28T10:52:19.427Z"
+      "certifiedAt": "2026-11-23T00:26:17.183Z"
     },
     "dsh-mattpocock-skills-deck": {
-      "version": "1.9.0-beta.25",
+      "version": "1.9.0-beta.33",
       "publisher": "云幻天",
-      "certifiedAt": "2026-10-28T10:52:19.427Z"
+      "certifiedAt": "2026-11-23T00:26:17.183Z"
     },
     "dsh-skill-mcp-panel": {
-      "version": "2.3.5",
+      "version": "2.3.12",
       "publisher": "云幻天",
-      "certifiedAt": "2026-10-26T01:13:58.541Z"
+      "certifiedAt": "2026-11-23T00:26:17.183Z"
     },
     "dsh-codex-connect": {
-      "version": "0.2.0-alpha.10",
+      "version": "0.2.0-alpha.16",
       "publisher": "云幻天",
-      "certifiedAt": "2026-10-26T01:13:58.541Z"
+      "certifiedAt": "2026-11-23T00:26:17.183Z"
     },
     "@nagi-ovo/dsh-visualize": {
-      "version": "0.1.7",
+      "version": "0.1.10",
       "publisher": "云幻天",
-      "certifiedAt": "2026-10-26T01:13:58.541Z"
-    },
-    "dsh-liketavern": {
-      "version": "0.5.7",
-      "publisher": "云幻天",
-      "certifiedAt": "2026-10-26T01:13:58.541Z"
+      "certifiedAt": "2026-11-23T00:26:17.183Z"
     },
     "dsh-connect-trae": {
-      "version": "4.6.1",
+      "version": "4.18.7",
       "publisher": "云幻天",
-      "certifiedAt": "2026-10-26T01:13:58.541Z"
+      "certifiedAt": "2026-11-23T00:26:17.183Z"
     },
     "@wenbin_wb/dsh-bridge": {
-      "version": "2.17.5",
+      "version": "2.17.10",
       "publisher": "云幻天",
-      "certifiedAt": "2026-10-26T01:13:58.541Z"
+      "certifiedAt": "2026-11-23T00:26:17.183Z"
     },
     "dsh-industry-research": {
-      "version": "0.3.23",
+      "version": "0.3.28",
       "publisher": "云幻天",
-      "certifiedAt": "2026-10-26T01:13:58.541Z"
+      "certifiedAt": "2026-11-23T00:26:17.183Z"
     },
     "dsh-research-report": {
-      "version": "0.3.30",
+      "version": "0.4.4",
       "publisher": "云幻天",
-      "certifiedAt": "2026-10-26T01:13:58.541Z"
+      "certifiedAt": "2026-11-23T00:26:17.183Z"
     },
     "@yejiming/dsh-data-agent": {
       "version": "0.2.2",
       "publisher": "云幻天",
-      "certifiedAt": "2026-10-26T01:13:58.541Z"
+      "certifiedAt": "2026-11-23T00:26:17.183Z"
     },
     "@michengai/dsh-codex-ui": {
-      "version": "1.1.49",
+      "version": "2.4.3",
       "publisher": "云幻天",
-      "certifiedAt": "2026-10-26T01:13:58.541Z"
+      "certifiedAt": "2026-11-23T00:26:17.183Z"
     },
     "dsh-status-rotator": {
-      "version": "0.37.0",
+      "version": "0.38.0",
       "publisher": "云幻天",
-      "certifiedAt": "2026-10-26T01:13:58.541Z"
+      "certifiedAt": "2026-11-23T00:26:17.183Z"
     },
     "cc-safety-net": {
-      "version": "2.6.19",
+      "version": "2.8.2",
       "publisher": "云幻天",
-      "certifiedAt": "2026-10-26T01:13:58.541Z"
+      "certifiedAt": "2026-11-23T00:26:17.183Z"
     },
     "dsh-popout-sidebar": {
       "version": "1.0.1",
       "publisher": "云幻天",
-      "certifiedAt": "2026-10-26T01:13:58.541Z"
-    },
-    "dsh-oil-creator": {
-      "version": "0.2.1",
-      "publisher": "云幻天",
-      "certifiedAt": "2026-10-26T01:13:58.541Z"
+      "certifiedAt": "2026-11-23T00:26:17.183Z"
     },
     "@zseven-w/dsh-android": {
-      "version": "0.1.0-rc.12",
+      "version": "0.1.0-rc.13",
       "publisher": "云幻天",
-      "certifiedAt": "2026-10-26T01:13:58.541Z"
+      "certifiedAt": "2026-11-23T00:26:17.183Z"
     },
     "seektty": {
       "version": "1.3.0",
       "publisher": "云幻天",
-      "certifiedAt": "2026-10-26T01:13:58.541Z"
+      "certifiedAt": "2026-11-23T00:26:17.183Z"
     },
     "@zseven-w/dsh-openpencil": {
-      "version": "0.1.0-rc.13",
+      "version": "0.1.0-rc.15",
       "publisher": "云幻天",
-      "certifiedAt": "2026-10-26T01:13:58.541Z"
+      "certifiedAt": "2026-11-23T00:26:17.183Z"
     },
     "dsh-undo-savepoint": {
-      "version": "0.5.0",
+      "version": "0.5.1",
       "publisher": "云幻天",
-      "certifiedAt": "2026-10-26T01:13:58.541Z"
+      "certifiedAt": "2026-11-23T00:26:17.183Z"
     },
     "dsh-computer-use-win": {
-      "version": "0.5.2",
+      "version": "0.6.3",
       "publisher": "云幻天",
-      "certifiedAt": "2026-10-26T01:13:58.541Z"
+      "certifiedAt": "2026-11-23T00:26:17.183Z"
     },
     "dsh-fish-memory": {
-      "version": "1.3.1",
+      "version": "1.6.6",
       "publisher": "云幻天",
-      "certifiedAt": "2026-10-26T01:13:58.541Z"
+      "certifiedAt": "2026-11-23T00:26:17.183Z"
     },
     "misakanet": {
-      "version": "2.50.1",
+      "version": "3.19.0",
       "publisher": "云幻天",
-      "certifiedAt": "2026-10-26T01:13:58.541Z"
+      "certifiedAt": "2026-11-23T00:26:17.183Z"
     },
     "dsh-opencode-go": {
-      "version": "0.1.25-pre",
+      "version": "0.4.7",
       "publisher": "云幻天",
-      "certifiedAt": "2026-10-26T01:13:58.541Z"
+      "certifiedAt": "2026-11-23T00:26:17.183Z"
     },
     "@ychris12138/dsh-usage-stats": {
-      "version": "0.3.6",
+      "version": "0.3.8",
       "publisher": "云幻天",
-      "certifiedAt": "2026-10-26T01:13:58.541Z"
+      "certifiedAt": "2026-11-23T00:26:17.183Z"
     },
     "dsh-feiyu-mood": {
-      "version": "0.7.2",
+      "version": "0.9.6",
       "publisher": "云幻天",
-      "certifiedAt": "2026-10-26T01:13:58.541Z"
+      "certifiedAt": "2026-11-23T00:26:17.183Z"
     },
     "dsh-tool-todo-plus": {
-      "version": "0.7.4",
+      "version": "0.7.5",
       "publisher": "云幻天",
-      "certifiedAt": "2026-10-26T01:13:58.541Z"
+      "certifiedAt": "2026-11-23T00:26:17.183Z"
     },
     "dsh-remote": {
-      "version": "0.8.51",
+      "version": "1.3.1",
       "publisher": "云幻天",
-      "certifiedAt": "2026-10-26T01:13:58.541Z"
+      "certifiedAt": "2026-11-23T00:26:17.183Z"
     },
     "brooks-lint": {
-      "version": "1.9.1",
+      "version": "2.0.0",
       "publisher": "云幻天",
-      "certifiedAt": "2026-10-26T01:13:58.541Z"
+      "certifiedAt": "2026-11-23T00:26:17.183Z"
     },
     "@michengai/dsh-agency-agents": {
-      "version": "1.2.15",
+      "version": "1.3.1",
       "publisher": "云幻天",
-      "certifiedAt": "2026-10-28T10:52:19.427Z"
+      "certifiedAt": "2026-11-23T00:26:17.183Z"
     },
     "@zseven-w/dsh-ios": {
-      "version": "0.1.0-rc.10",
+      "version": "0.1.0-rc.12",
       "publisher": "云幻天",
-      "certifiedAt": "2026-10-26T01:13:58.541Z"
+      "certifiedAt": "2026-11-23T00:26:17.183Z"
     },
     "dsh-speak-up": {
-      "version": "0.2.3",
+      "version": "0.3.3",
       "publisher": "云幻天",
-      "certifiedAt": "2026-10-26T01:13:58.541Z"
+      "certifiedAt": "2026-11-23T00:26:17.183Z"
     },
     "dsh-git-memory": {
-      "version": "0.10.0",
+      "version": "0.8.1",
       "publisher": "云幻天",
-      "certifiedAt": "2026-10-26T01:13:58.541Z"
+      "certifiedAt": "2026-11-23T00:26:17.183Z"
     },
     "dsh-web-mobile": {
-      "version": "3.2.1",
+      "version": "3.3.6",
       "publisher": "云幻天",
-      "certifiedAt": "2026-10-26T01:13:58.541Z"
+      "certifiedAt": "2026-11-23T00:26:17.183Z"
     },
     "dsh-whale-musume": {
-      "version": "2.5.0",
+      "version": "2.5.3",
       "publisher": "云幻天",
-      "certifiedAt": "2026-10-26T01:13:58.541Z"
+      "certifiedAt": "2026-11-23T00:26:17.183Z"
     },
     "@cocofhu/anime-find": {
       "version": "0.1.12",
       "publisher": "云幻天",
-      "certifiedAt": "2026-10-26T01:13:58.541Z"
+      "certifiedAt": "2026-11-23T00:26:17.183Z"
     },
     "dsh-client-auto-continue": {
-      "version": "0.17.0",
+      "version": "0.20.2",
       "publisher": "云幻天",
-      "certifiedAt": "2026-10-26T01:13:58.541Z"
-    },
-    "@oh-dsh/desktop": {
-      "version": "0.2.0",
-      "publisher": "云幻天",
-      "certifiedAt": "2026-10-26T01:13:58.541Z"
+      "certifiedAt": "2026-11-23T00:26:17.183Z"
     },
     "pi2dsh": {
       "version": "0.27.1",
       "publisher": "云幻天",
-      "certifiedAt": "2026-10-28T10:52:19.427Z"
+      "certifiedAt": "2026-11-23T00:26:17.183Z"
     },
     "eac-design-world": {
-      "version": "0.6.0",
+      "version": "0.6.1",
       "publisher": "云幻天",
-      "certifiedAt": "2026-10-26T01:13:58.541Z"
+      "certifiedAt": "2026-11-23T00:26:17.183Z"
     },
     "my-app": {
-      "version": "1.4.0",
+      "version": "0.1.0",
       "publisher": "云幻天",
-      "certifiedAt": "2026-10-26T01:13:58.541Z"
+      "certifiedAt": "2026-11-23T00:26:17.183Z"
     },
     "@ericwang1358/dsh-daily-flashcard": {
-      "version": "3.6.3",
+      "version": "4.13.0",
       "publisher": "云幻天",
-      "certifiedAt": "2026-10-26T01:13:58.541Z"
-    },
-    "@dsh-external/dsh-wish-specializer": {
-      "version": "0.9.0-stable",
-      "publisher": "云幻天",
-      "certifiedAt": "2026-10-26T01:13:58.541Z"
-    },
-    "dsh-jev-decision-model": {
-      "version": "0.1.2",
-      "publisher": "云幻天",
-      "certifiedAt": "2026-10-26T01:13:58.541Z"
+      "certifiedAt": "2026-11-23T00:26:17.183Z"
     },
     "dsh-model-fusion": {
-      "version": "0.2.8",
+      "version": "0.2.11",
       "publisher": "云幻天",
-      "certifiedAt": "2026-10-26T01:13:58.541Z"
+      "certifiedAt": "2026-11-23T00:26:17.183Z"
     },
     "dsh-qq-bridge": {
-      "version": "1.0.1",
+      "version": "0.1.3",
       "publisher": "云幻天",
-      "certifiedAt": "2026-10-26T01:13:58.541Z"
+      "certifiedAt": "2026-11-23T00:26:17.183Z"
     },
     "@momasiku/dsh-pilot": {
-      "version": "0.6.5",
+      "version": "0.7.4",
       "publisher": "云幻天",
-      "certifiedAt": "2026-10-26T01:13:58.541Z"
+      "certifiedAt": "2026-11-23T00:26:17.183Z"
     },
     "@jingyi0605/codingns4dsh": {
-      "version": "0.2.1-rc.5",
+      "version": "0.2.0-rc.3",
       "publisher": "云幻天",
-      "certifiedAt": "2026-10-26T01:13:58.541Z"
+      "certifiedAt": "2026-11-23T00:26:17.183Z"
     },
     "dsh-video-skin": {
-      "version": "0.1.5",
+      "version": "0.1.6",
       "publisher": "云幻天",
-      "certifiedAt": "2026-10-28T10:52:19.427Z"
+      "certifiedAt": "2026-11-23T00:26:17.183Z"
     },
     "@zaofan/dsh-qqbot": {
-      "version": "1.10.46",
+      "version": "1.13.22",
       "publisher": "云幻天",
-      "certifiedAt": "2026-10-26T01:13:58.541Z"
-    },
-    "dsh-whale-girl-live2d": {
-      "version": "0.4.6",
-      "publisher": "云幻天",
-      "certifiedAt": "2026-10-26T01:13:58.541Z"
+      "certifiedAt": "2026-11-23T00:26:17.183Z"
     },
     "dsh-persona-dafeiyu": {
-      "version": "0.5.0",
+      "version": "0.8.0",
       "publisher": "云幻天",
-      "certifiedAt": "2026-10-26T01:13:58.541Z"
+      "certifiedAt": "2026-11-23T00:26:17.183Z"
     },
     "dsh-auto-memory": {
-      "version": "1.2.0",
+      "version": "1.11.0",
       "publisher": "云幻天",
-      "certifiedAt": "2026-10-28T10:52:19.427Z"
-    },
-    "gal-view": {
-      "version": "0.3.3",
-      "publisher": "云幻天",
-      "certifiedAt": "2026-10-26T01:13:58.541Z"
+      "certifiedAt": "2026-11-23T00:26:17.183Z"
     },
     "dsh-api-relay-audit": {
       "version": "2.5.0",
       "publisher": "云幻天",
-      "certifiedAt": "2026-10-26T01:13:58.541Z"
+      "certifiedAt": "2026-11-23T00:26:17.183Z"
     },
     "dsh-cuigengji-plugin": {
-      "version": "0.5.0",
+      "version": "0.6.1",
       "publisher": "云幻天",
-      "certifiedAt": "2026-10-26T01:13:58.541Z"
+      "certifiedAt": "2026-11-23T00:26:17.183Z"
     },
     "dsh-openwrite": {
-      "version": "0.2.26",
+      "version": "0.2.40",
       "publisher": "云幻天",
-      "certifiedAt": "2026-10-28T10:52:19.427Z"
+      "certifiedAt": "2026-11-23T00:26:17.183Z"
     },
     "dsh-tokenledger": {
-      "version": "0.1.1-blue.0",
-      "publisher": "云幻天",
-      "certifiedAt": "2026-10-26T01:13:58.541Z"
-    },
-    "dsh-tts-bridge": {
-      "version": "1.3.0",
-      "publisher": "云幻天",
-      "certifiedAt": "2026-10-26T01:13:58.541Z"
-    },
-    "@q253595422/dsh-imagegen-video": {
-      "version": "1.17.1",
-      "publisher": "云幻天",
-      "certifiedAt": "2026-10-26T01:13:58.541Z"
-    },
-    "dsh-block-ptc": {
-      "version": "0.4.0",
-      "publisher": "云幻天",
-      "certifiedAt": "2026-10-26T01:13:58.541Z"
-    },
-    "dsh-game-material-master": {
-      "version": "0.11.0",
-      "publisher": "云幻天",
-      "certifiedAt": "2026-10-28T10:52:19.427Z"
-    },
-    "dsh-boot-animation-pro": {
-      "version": "1.0.0",
-      "publisher": "云幻天",
-      "certifiedAt": "2026-10-26T01:13:58.541Z"
-    },
-    "qiaomu-rss-dsh": {
-      "version": "0.9.0",
-      "publisher": "云幻天",
-      "certifiedAt": "2026-10-26T01:13:58.541Z"
-    },
-    "dsh-deepcanary": {
-      "version": "0.1.6-rc.4",
-      "publisher": "云幻天",
-      "certifiedAt": "2026-10-26T01:13:58.541Z"
-    },
-    "dsh-better-display": {
-      "version": "0.3.8",
-      "publisher": "云幻天",
-      "certifiedAt": "2026-10-26T01:13:58.541Z"
-    },
-    "dsh-raw-html-v2": {
-      "version": "0.8.0",
-      "publisher": "云幻天",
-      "certifiedAt": "2026-10-26T01:13:58.541Z"
-    },
-    "dsh-cyrene-theme": {
-      "version": "0.2.0",
-      "publisher": "云幻天",
-      "certifiedAt": "2026-10-26T01:13:58.541Z"
-    },
-    "dsh-workbuddy-trae-qoder-connect": {
-      "version": "0.3.2",
-      "publisher": "云幻天",
-      "certifiedAt": "2026-10-26T01:13:58.541Z"
-    },
-    "dsh-plugin-beyond-simulator": {
-      "version": "2.2.1",
-      "publisher": "云幻天",
-      "certifiedAt": "2026-10-26T01:13:58.541Z"
-    },
-    "@mnemon-dev/dsh-mnemon": {
       "version": "0.1.0",
       "publisher": "云幻天",
-      "certifiedAt": "2026-10-26T01:13:58.541Z"
+      "certifiedAt": "2026-11-23T00:26:17.183Z"
     },
-    "tydora": {
-      "version": "0.3.2",
+    "dsh-tts-bridge": {
+      "version": "1.3.4",
       "publisher": "云幻天",
-      "certifiedAt": "2026-10-26T01:13:58.541Z"
+      "certifiedAt": "2026-11-23T00:26:17.183Z"
     },
-    "dsh-splash-animation": {
-      "version": "0.4.5",
+    "@q253595422/dsh-imagegen-video": {
+      "version": "1.35.0",
       "publisher": "云幻天",
-      "certifiedAt": "2026-10-26T01:13:58.541Z"
+      "certifiedAt": "2026-11-23T00:26:17.183Z"
+    },
+    "dsh-block-ptc": {
+      "version": "0.5.0",
+      "publisher": "云幻天",
+      "certifiedAt": "2026-11-23T00:26:17.183Z"
+    },
+    "dsh-game-material-master": {
+      "version": "0.11.2",
+      "publisher": "云幻天",
+      "certifiedAt": "2026-11-23T00:26:17.183Z"
+    },
+    "dsh-deepcanary": {
+      "version": "0.1.9-rc.1",
+      "publisher": "云幻天",
+      "certifiedAt": "2026-11-23T00:26:17.183Z"
+    },
+    "dsh-better-display": {
+      "version": "0.4.0",
+      "publisher": "云幻天",
+      "certifiedAt": "2026-11-23T00:26:17.183Z"
+    },
+    "dsh-cyrene-theme": {
+      "version": "0.5.3",
+      "publisher": "云幻天",
+      "certifiedAt": "2026-11-23T00:26:17.183Z"
+    },
+    "dsh-plugin-beyond-simulator": {
+      "version": "2.3.3",
+      "publisher": "云幻天",
+      "certifiedAt": "2026-11-23T00:26:17.183Z"
     },
     "dsh-qq-plugin": {
       "version": "1.0.5",
       "publisher": "云幻天",
-      "certifiedAt": "2026-10-26T01:13:58.541Z"
+      "certifiedAt": "2026-11-23T00:26:17.183Z"
     },
     "aegis": {
-      "version": "2.14.2",
+      "version": "0.1.0",
       "publisher": "云幻天",
-      "certifiedAt": "2026-10-26T01:13:58.541Z"
+      "certifiedAt": "2026-11-23T00:26:17.183Z"
     },
     "dsh-mech-workbench": {
       "version": "0.3.1",
       "publisher": "云幻天",
-      "certifiedAt": "2026-10-26T01:13:58.541Z"
+      "certifiedAt": "2026-11-23T00:26:17.183Z"
     },
     "dsh-eval-control": {
       "version": "0.5.0",
       "publisher": "云幻天",
-      "certifiedAt": "2026-10-28T10:52:19.427Z"
+      "certifiedAt": "2026-11-23T00:26:17.183Z"
     },
     "dsh-intelligent-ui": {
-      "version": "0.2.1-rc.3.iui.1.0.13",
+      "version": "0.1.1",
       "publisher": "云幻天",
-      "certifiedAt": "2026-10-26T01:13:58.541Z"
+      "certifiedAt": "2026-11-23T00:26:17.183Z"
     },
     "dsh-model-context-catalog": {
       "version": "0.5.0",
       "publisher": "云幻天",
-      "certifiedAt": "2026-10-26T01:13:58.541Z"
+      "certifiedAt": "2026-11-23T00:26:17.183Z"
     },
     "dsh-motion-ui": {
-      "version": "0.8.8",
+      "version": "0.8.12",
       "publisher": "云幻天",
-      "certifiedAt": "2026-10-26T01:13:58.541Z"
+      "certifiedAt": "2026-11-23T00:26:17.183Z"
     },
     "dsh-plugin-rea": {
-      "version": "2.0.12",
+      "version": "2.0.18",
       "publisher": "云幻天",
-      "certifiedAt": "2026-10-26T01:13:58.541Z"
+      "certifiedAt": "2026-11-23T00:26:17.183Z"
     },
     "@dsh-packforge/dsh-pack-plugin": {
       "version": "0.3.5",
       "publisher": "云幻天",
-      "certifiedAt": "2026-10-26T01:13:58.541Z"
-    },
-    "dsh-host-rsi": {
-      "version": "0.3.0",
-      "publisher": "云幻天",
-      "certifiedAt": "2026-10-26T01:13:58.541Z"
-    },
-    "@dsh-eac/skin-loader-pack": {
-      "version": "1.2.0",
-      "publisher": "云幻天",
-      "certifiedAt": "2026-10-26T01:13:58.541Z"
-    },
-    "dsh-decision-review": {
-      "version": "0.1.0",
-      "publisher": "云幻天",
-      "certifiedAt": "2026-10-26T01:13:58.541Z"
+      "certifiedAt": "2026-11-23T00:26:17.183Z"
     },
     "managed-agents": {
-      "version": "0.3.8",
+      "version": "0.0.1",
       "publisher": "云幻天",
-      "certifiedAt": "2026-10-26T01:13:58.541Z"
+      "certifiedAt": "2026-11-23T00:26:17.183Z"
     },
     "memory-eternal": {
-      "version": "0.18.2",
+      "version": "0.49.11",
       "publisher": "云幻天",
-      "certifiedAt": "2026-10-28T10:52:19.427Z"
+      "certifiedAt": "2026-11-23T00:26:17.183Z"
     },
     "dsh-hyperframes": {
-      "version": "0.10.0",
+      "version": "0.14.0",
       "publisher": "云幻天",
-      "certifiedAt": "2026-10-28T10:59:51.471Z"
+      "certifiedAt": "2026-11-23T00:26:17.183Z"
     },
     "dsh-remotion": {
-      "version": "0.9.0",
+      "version": "0.13.0",
       "publisher": "云幻天",
-      "certifiedAt": "2026-10-28T10:59:51.471Z"
+      "certifiedAt": "2026-11-23T00:26:17.183Z"
     },
     "dsh-unlag": {
-      "version": "1.14.7",
+      "version": "1.17.10",
       "publisher": "云幻天",
-      "certifiedAt": "2026-10-28T10:59:51.471Z"
+      "certifiedAt": "2026-11-23T00:26:17.183Z"
     },
     "dsh-rss": {
-      "version": "0.9.4",
+      "version": "0.12.0",
       "publisher": "云幻天",
-      "certifiedAt": "2026-10-28T10:59:51.471Z"
+      "certifiedAt": "2026-11-23T00:26:17.183Z"
     },
     "dsh-codex-subscription": {
-      "version": "3.2.0",
+      "version": "3.2.29",
       "publisher": "云幻天",
-      "certifiedAt": "2026-10-28T10:59:51.471Z"
+      "certifiedAt": "2026-11-23T00:26:17.183Z"
     },
     "dsh-chat-manager": {
-      "version": "1.5.19",
+      "version": "2.0.4",
       "publisher": "云幻天",
-      "certifiedAt": "2026-10-28T10:59:51.471Z"
+      "certifiedAt": "2026-11-23T00:26:17.183Z"
     },
     "dsh-file-review": {
-      "version": "0.8.12",
+      "version": "0.9.1",
       "publisher": "云幻天",
-      "certifiedAt": "2026-10-28T10:59:51.471Z"
+      "certifiedAt": "2026-11-23T00:26:17.183Z"
     },
     "dsh-model-switch": {
-      "version": "0.4.52",
+      "version": "0.4.72",
       "publisher": "云幻天",
-      "certifiedAt": "2026-10-28T10:59:51.471Z"
+      "certifiedAt": "2026-11-23T00:26:17.183Z"
     },
     "dsh-thinking-levels": {
-      "version": "4.4.9",
+      "version": "4.6.0",
       "publisher": "云幻天",
-      "certifiedAt": "2026-10-28T10:59:51.471Z"
+      "certifiedAt": "2026-11-23T00:26:17.183Z"
     },
     "@xbzbing/dsh-git-panel": {
-      "version": "1.9.4",
+      "version": "1.16.0",
       "publisher": "云幻天",
-      "certifiedAt": "2026-10-28T10:59:51.471Z"
+      "certifiedAt": "2026-11-23T00:26:17.183Z"
     },
     "dsh-composer-glass": {
-      "version": "1.1.1",
+      "version": "1.1.2",
       "publisher": "云幻天",
-      "certifiedAt": "2026-10-28T10:59:51.471Z"
+      "certifiedAt": "2026-11-23T00:26:17.183Z"
     },
     "dsh-tg-bridge": {
-      "version": "1.19.12",
+      "version": "1.54.0",
       "publisher": "云幻天",
-      "certifiedAt": "2026-10-28T10:59:51.471Z"
+      "certifiedAt": "2026-11-23T00:26:17.183Z"
     },
     "@michengai/dsh-im-connect": {
-      "version": "1.0.19",
+      "version": "1.0.51",
       "publisher": "云幻天",
-      "certifiedAt": "2026-10-28T10:59:51.471Z"
+      "certifiedAt": "2026-11-23T00:26:17.183Z"
     },
     "dsh-plugin-tool-management": {
-      "version": "0.21.8",
+      "version": "0.22.8",
       "publisher": "云幻天",
-      "certifiedAt": "2026-10-28T10:59:51.471Z"
+      "certifiedAt": "2026-11-23T00:26:17.183Z"
     },
     "@perrylink/dsh-plugin-doctor": {
-      "version": "0.7.5",
+      "version": "0.7.11",
       "publisher": "云幻天",
-      "certifiedAt": "2026-10-28T10:59:51.471Z"
+      "certifiedAt": "2026-11-23T00:26:17.183Z"
     },
     "@exagone313/dsh-podman": {
-      "version": "1.8.1",
+      "version": "1.11.1",
       "publisher": "云幻天",
-      "certifiedAt": "2026-10-28T10:59:51.471Z"
+      "certifiedAt": "2026-11-23T00:26:17.183Z"
     },
     "dsh-task-ledger": {
-      "version": "0.0.113",
+      "version": "0.2.6",
       "publisher": "云幻天",
-      "certifiedAt": "2026-10-28T10:59:51.471Z"
+      "certifiedAt": "2026-11-23T00:26:17.183Z"
     },
     "@iasiv5/dsh-quota-watch": {
-      "version": "0.1.37",
+      "version": "0.1.43",
       "publisher": "云幻天",
-      "certifiedAt": "2026-10-28T10:59:51.471Z"
+      "certifiedAt": "2026-11-23T00:26:17.183Z"
     },
     "dsh-plugin-om": {
-      "version": "0.0.63",
+      "version": "0.0.67",
       "publisher": "云幻天",
-      "certifiedAt": "2026-10-28T10:59:51.471Z"
+      "certifiedAt": "2026-11-23T00:26:17.183Z"
     },
     "dsh-router-core": {
-      "version": "0.4.9",
+      "version": "0.4.10",
       "publisher": "云幻天",
-      "certifiedAt": "2026-10-28T10:59:51.471Z"
+      "certifiedAt": "2026-11-23T00:26:17.183Z"
     },
     "wechat-clawbot": {
-      "version": "1.3.1",
+      "version": "1.3.4",
       "publisher": "云幻天",
-      "certifiedAt": "2026-10-28T10:59:51.471Z"
+      "certifiedAt": "2026-11-23T00:26:17.183Z"
+    },
+    "@1e0zj/dsh-plugin-mall": {
+      "version": "0.4.17",
+      "publisher": "云幻天",
+      "certifiedAt": "2026-11-23T00:26:17.183Z"
+    },
+    "@2nd1st/dsh-plugin-open-app": {
+      "version": "0.1.2",
+      "publisher": "云幻天",
+      "certifiedAt": "2026-11-23T00:26:17.183Z"
+    },
+    "@ace-zone/dsh-market": {
+      "version": "0.1.67",
+      "publisher": "云幻天",
+      "certifiedAt": "2026-11-23T00:26:17.183Z"
+    },
+    "@anionex/dsh-turn-rewind": {
+      "version": "0.3.14",
+      "publisher": "云幻天",
+      "certifiedAt": "2026-11-23T00:26:17.183Z"
+    },
+    "@busabase/dsh-plugin": {
+      "version": "0.1.23",
+      "publisher": "云幻天",
+      "certifiedAt": "2026-11-23T00:26:17.183Z"
+    },
+    "@changfenhuang/dsh-annotation": {
+      "version": "1.4.11",
+      "publisher": "云幻天",
+      "certifiedAt": "2026-11-23T00:26:17.183Z"
+    },
+    "@graysilver/dsh-evolve-modes": {
+      "version": "0.5.0",
+      "publisher": "云幻天",
+      "certifiedAt": "2026-11-23T00:26:17.183Z"
+    },
+    "@howmp/dsh-pentest": {
+      "version": "0.1.0-rc.37",
+      "publisher": "云幻天",
+      "certifiedAt": "2026-11-23T00:26:17.183Z"
+    },
+    "@huanlin/dsh-plugin-aigc-canvas": {
+      "version": "0.2.2",
+      "publisher": "云幻天",
+      "certifiedAt": "2026-11-23T00:26:17.183Z"
+    },
+    "@huanlin/dsh-plugin-better-sidebar-plugin-office": {
+      "version": "0.2.0",
+      "publisher": "云幻天",
+      "certifiedAt": "2026-11-23T00:26:17.183Z"
+    },
+    "@huanlin/dsh-plugin-interpreters": {
+      "version": "0.5.3",
+      "publisher": "云幻天",
+      "certifiedAt": "2026-11-23T00:26:17.183Z"
+    },
+    "@huanlin/dsh-plugin-merge-tool-calls": {
+      "version": "0.4.4",
+      "publisher": "云幻天",
+      "certifiedAt": "2026-11-23T00:26:17.183Z"
+    },
+    "@huanlin/dsh-plugin-mineru": {
+      "version": "0.4.2",
+      "publisher": "云幻天",
+      "certifiedAt": "2026-11-23T00:26:17.183Z"
+    },
+    "@huanlin/dsh-plugin-ya-workspace-sidebar": {
+      "version": "0.10.1",
+      "publisher": "云幻天",
+      "certifiedAt": "2026-11-23T00:26:17.183Z"
+    },
+    "@huanlin/dsh-plugin-yet-another-subagent": {
+      "version": "0.5.1",
+      "publisher": "云幻天",
+      "certifiedAt": "2026-11-23T00:26:17.183Z"
+    },
+    "@hyzyn/dsh-plugin-kit": {
+      "version": "0.1.81",
+      "publisher": "云幻天",
+      "certifiedAt": "2026-11-23T00:26:17.183Z"
+    },
+    "@icelily/dsh-gitbash-preset": {
+      "version": "0.1.2",
+      "publisher": "云幻天",
+      "certifiedAt": "2026-11-23T00:26:17.183Z"
+    },
+    "@loongsuite/dsh-plugin": {
+      "version": "0.1.3",
+      "publisher": "云幻天",
+      "certifiedAt": "2026-11-23T00:26:17.183Z"
+    },
+    "@mars-sea/dsh-commandcode-provider": {
+      "version": "0.19.0",
+      "publisher": "云幻天",
+      "certifiedAt": "2026-11-23T00:26:17.183Z"
+    },
+    "@modusensus/dsh-mneme": {
+      "version": "0.17.0",
+      "publisher": "云幻天",
+      "certifiedAt": "2026-11-23T00:26:17.183Z"
+    },
+    "@nanmicoder/dsh-auto-mode": {
+      "version": "0.2.0",
+      "publisher": "云幻天",
+      "certifiedAt": "2026-11-23T00:26:17.183Z"
+    },
+    "@noob-stupid/dsh-plugin-console": {
+      "version": "0.5.115",
+      "publisher": "云幻天",
+      "certifiedAt": "2026-11-23T00:26:17.183Z"
+    },
+    "@picgo/dsh-plugin": {
+      "version": "0.3.0",
+      "publisher": "云幻天",
+      "certifiedAt": "2026-11-23T00:26:17.183Z"
+    },
+    "@rain-kl/dsh-preset-plus": {
+      "version": "0.2.0",
+      "publisher": "云幻天",
+      "certifiedAt": "2026-11-23T00:26:17.183Z"
+    },
+    "@riffkit/dsh-plugin": {
+      "version": "1.10.10",
+      "publisher": "云幻天",
+      "certifiedAt": "2026-11-23T00:26:17.183Z"
+    },
+    "@sanqi-normal/dsh-webui-market-plugin": {
+      "version": "0.5.5",
+      "publisher": "云幻天",
+      "certifiedAt": "2026-11-23T00:26:17.183Z"
+    },
+    "@senguoyun/dsh-arkme": {
+      "version": "3.0.73",
+      "publisher": "云幻天",
+      "certifiedAt": "2026-11-23T00:26:17.183Z"
+    },
+    "@springbrand/dsh-plugin-marketplace": {
+      "version": "1.0.8",
+      "publisher": "云幻天",
+      "certifiedAt": "2026-11-23T00:26:17.183Z"
+    },
+    "@tencentcloudadp/dsh-adp": {
+      "version": "0.1.2",
+      "publisher": "云幻天",
+      "certifiedAt": "2026-11-23T00:26:17.183Z"
+    },
+    "@w2112515/dsh-plugin-marketplace": {
+      "version": "0.2.4",
+      "publisher": "云幻天",
+      "certifiedAt": "2026-11-23T00:26:17.183Z"
+    },
+    "@zseven-w/dsh-crew": {
+      "version": "0.1.0-rc.15",
+      "publisher": "云幻天",
+      "certifiedAt": "2026-11-23T00:26:17.183Z"
+    },
+    "@zseven-w/dsh-noema": {
+      "version": "0.1.0-rc.6",
+      "publisher": "云幻天",
+      "certifiedAt": "2026-11-23T00:26:17.183Z"
+    },
+    "dsh-auto-review": {
+      "version": "0.15.4",
+      "publisher": "云幻天",
+      "certifiedAt": "2026-11-23T00:26:17.183Z"
+    },
+    "dsh-better-sidebar": {
+      "version": "0.32.1",
+      "publisher": "云幻天",
+      "certifiedAt": "2026-11-23T00:26:17.183Z"
+    },
+    "dsh-chat-timeline": {
+      "version": "0.1.5",
+      "publisher": "云幻天",
+      "certifiedAt": "2026-11-23T00:26:17.183Z"
+    },
+    "dsh-checkpoint-rewind": {
+      "version": "0.6.37",
+      "publisher": "云幻天",
+      "certifiedAt": "2026-11-23T00:26:17.183Z"
+    },
+    "dsh-client-liang-intensity-skin": {
+      "version": "0.1.6",
+      "publisher": "云幻天",
+      "certifiedAt": "2026-11-23T00:26:17.183Z"
+    },
+    "dsh-context": {
+      "version": "0.87.1",
+      "publisher": "云幻天",
+      "certifiedAt": "2026-11-23T00:26:17.183Z"
+    },
+    "dsh-easyrewrite": {
+      "version": "3.1.0",
+      "publisher": "云幻天",
+      "certifiedAt": "2026-11-23T00:26:17.183Z"
+    },
+    "dsh-engramory": {
+      "version": "2.1.0",
+      "publisher": "云幻天",
+      "certifiedAt": "2026-11-23T00:26:17.183Z"
+    },
+    "dsh-find-plugin": {
+      "version": "0.4.0",
+      "publisher": "云幻天",
+      "certifiedAt": "2026-11-23T00:26:17.183Z"
+    },
+    "dsh-free-search": {
+      "version": "0.9.82",
+      "publisher": "云幻天",
+      "certifiedAt": "2026-11-23T00:26:17.183Z"
+    },
+    "dsh-github": {
+      "version": "0.1.0",
+      "publisher": "云幻天",
+      "certifiedAt": "2026-11-23T00:26:17.183Z"
+    },
+    "dsh-harmony": {
+      "version": "0.8.19",
+      "publisher": "云幻天",
+      "certifiedAt": "2026-11-23T00:26:17.183Z"
+    },
+    "dsh-memory": {
+      "version": "0.1.0",
+      "publisher": "云幻天",
+      "certifiedAt": "2026-11-23T00:26:17.183Z"
+    },
+    "dsh-message-edit": {
+      "version": "0.2.3",
+      "publisher": "云幻天",
+      "certifiedAt": "2026-11-23T00:26:17.183Z"
+    },
+    "dsh-network-settings": {
+      "version": "0.3.3",
+      "publisher": "云幻天",
+      "certifiedAt": "2026-11-23T00:26:17.183Z"
+    },
+    "dsh-notification": {
+      "version": "0.2.0",
+      "publisher": "云幻天",
+      "certifiedAt": "2026-11-23T00:26:17.183Z"
+    },
+    "dsh-notifier": {
+      "version": "0.13.1",
+      "publisher": "云幻天",
+      "certifiedAt": "2026-11-23T00:26:17.183Z"
+    },
+    "dsh-permission-rules": {
+      "version": "0.8.5",
+      "publisher": "云幻天",
+      "certifiedAt": "2026-11-23T00:26:17.183Z"
+    },
+    "dsh-personal-center": {
+      "version": "1.2.0",
+      "publisher": "云幻天",
+      "certifiedAt": "2026-11-23T00:26:17.183Z"
+    },
+    "dsh-plugin": {
+      "version": "2.4.3",
+      "publisher": "云幻天",
+      "certifiedAt": "2026-11-23T00:26:17.183Z"
+    },
+    "dsh-plugin-appshot": {
+      "version": "0.4.2",
+      "publisher": "云幻天",
+      "certifiedAt": "2026-11-23T00:26:17.183Z"
+    },
+    "dsh-plugin-bridge": {
+      "version": "0.5.2",
+      "publisher": "云幻天",
+      "certifiedAt": "2026-11-23T00:26:17.183Z"
+    },
+    "dsh-plugin-capabilities": {
+      "version": "0.4.1",
+      "publisher": "云幻天",
+      "certifiedAt": "2026-11-23T00:26:17.183Z"
+    },
+    "dsh-plugin-development": {
+      "version": "0.1.4",
+      "publisher": "云幻天",
+      "certifiedAt": "2026-11-23T00:26:17.183Z"
+    },
+    "dsh-plugin-doctor": {
+      "version": "0.1.1",
+      "publisher": "云幻天",
+      "certifiedAt": "2026-11-23T00:26:17.183Z"
+    },
+    "dsh-plugin-genui": {
+      "version": "0.15.4",
+      "publisher": "云幻天",
+      "certifiedAt": "2026-11-23T00:26:17.183Z"
+    },
+    "dsh-plugin-greet": {
+      "version": "0.3.6",
+      "publisher": "云幻天",
+      "certifiedAt": "2026-11-23T00:26:17.183Z"
+    },
+    "dsh-plugin-guard": {
+      "version": "0.1.1",
+      "publisher": "云幻天",
+      "certifiedAt": "2026-11-23T00:26:17.183Z"
+    },
+    "dsh-plugin-guide": {
+      "version": "0.5.11",
+      "publisher": "云幻天",
+      "certifiedAt": "2026-11-23T00:26:17.183Z"
+    },
+    "dsh-plugin-langfuse": {
+      "version": "0.9.0",
+      "publisher": "云幻天",
+      "certifiedAt": "2026-11-23T00:26:17.183Z"
+    },
+    "dsh-plugin-lookatstudy": {
+      "version": "0.31.2",
+      "publisher": "云幻天",
+      "certifiedAt": "2026-11-23T00:26:17.183Z"
+    },
+    "dsh-plugin-marketplace": {
+      "version": "0.5.10",
+      "publisher": "云幻天",
+      "certifiedAt": "2026-11-23T00:26:17.183Z"
+    },
+    "dsh-plugin-memory": {
+      "version": "0.20.0",
+      "publisher": "云幻天",
+      "certifiedAt": "2026-11-23T00:26:17.183Z"
+    },
+    "dsh-plugin-message-edit": {
+      "version": "1.6.5",
+      "publisher": "云幻天",
+      "certifiedAt": "2026-11-23T00:26:17.183Z"
+    },
+    "dsh-plugin-mobile-gateway": {
+      "version": "0.12.3",
+      "publisher": "云幻天",
+      "certifiedAt": "2026-11-23T00:26:17.183Z"
+    },
+    "dsh-plugin-notify": {
+      "version": "0.1.1",
+      "publisher": "云幻天",
+      "certifiedAt": "2026-11-23T00:26:17.183Z"
+    },
+    "dsh-plugin-omoslim": {
+      "version": "0.5.2",
+      "publisher": "云幻天",
+      "certifiedAt": "2026-11-23T00:26:17.183Z"
+    },
+    "dsh-plugin-product-subagents": {
+      "version": "0.4.1",
+      "publisher": "云幻天",
+      "certifiedAt": "2026-11-23T00:26:17.183Z"
+    },
+    "dsh-plugin-rollout-scout": {
+      "version": "1.9.4",
+      "publisher": "云幻天",
+      "certifiedAt": "2026-11-23T00:26:17.183Z"
+    },
+    "dsh-plugin-session-import": {
+      "version": "0.1.2",
+      "publisher": "云幻天",
+      "certifiedAt": "2026-11-23T00:26:17.183Z"
+    },
+    "dsh-plugin-smooth-stream": {
+      "version": "1.6.7",
+      "publisher": "云幻天",
+      "certifiedAt": "2026-11-23T00:26:17.183Z"
+    },
+    "dsh-plugin-store": {
+      "version": "0.1.0",
+      "publisher": "云幻天",
+      "certifiedAt": "2026-11-23T00:26:17.183Z"
+    },
+    "dsh-plugin-subagent-director": {
+      "version": "0.6.0",
+      "publisher": "云幻天",
+      "certifiedAt": "2026-11-23T00:26:17.183Z"
+    },
+    "dsh-plugin-swift-cycle": {
+      "version": "0.1.4",
+      "publisher": "云幻天",
+      "certifiedAt": "2026-11-23T00:26:17.183Z"
+    },
+    "dsh-plugin-uisfx": {
+      "version": "0.1.1",
+      "publisher": "云幻天",
+      "certifiedAt": "2026-11-23T00:26:17.183Z"
+    },
+    "dsh-plugin-vetting": {
+      "version": "0.5.6",
+      "publisher": "云幻天",
+      "certifiedAt": "2026-11-23T00:26:17.183Z"
+    },
+    "dsh-plugin-vision": {
+      "version": "0.1.0",
+      "publisher": "云幻天",
+      "certifiedAt": "2026-11-23T00:26:17.183Z"
+    },
+    "dsh-plugin-wiki-tools": {
+      "version": "0.14.2",
+      "publisher": "云幻天",
+      "certifiedAt": "2026-11-23T00:26:17.183Z"
+    },
+    "dsh-plugin-writing-guard": {
+      "version": "2.0.1",
+      "publisher": "云幻天",
+      "certifiedAt": "2026-11-23T00:26:17.183Z"
+    },
+    "dsh-reasoning-effort": {
+      "version": "0.2.8",
+      "publisher": "云幻天",
+      "certifiedAt": "2026-11-23T00:26:17.183Z"
+    },
+    "dsh-recall-unread": {
+      "version": "1.2.1",
+      "publisher": "云幻天",
+      "certifiedAt": "2026-11-23T00:26:17.183Z"
+    },
+    "dsh-run2skill": {
+      "version": "1.0.0",
+      "publisher": "云幻天",
+      "certifiedAt": "2026-11-23T00:26:17.183Z"
+    },
+    "dsh-side-chat": {
+      "version": "0.1.2",
+      "publisher": "云幻天",
+      "certifiedAt": "2026-11-23T00:26:17.183Z"
+    },
+    "dsh-skin-market": {
+      "version": "0.1.83",
+      "publisher": "云幻天",
+      "certifiedAt": "2026-11-23T00:26:17.183Z"
+    },
+    "dsh-strata": {
+      "version": "0.12.1",
+      "publisher": "云幻天",
+      "certifiedAt": "2026-11-23T00:26:17.183Z"
+    },
+    "dsh-tabbit": {
+      "version": "0.4.1",
+      "publisher": "云幻天",
+      "certifiedAt": "2026-11-23T00:26:17.183Z"
+    },
+    "dsh-telegram-channel": {
+      "version": "0.5.1",
+      "publisher": "云幻天",
+      "certifiedAt": "2026-11-23T00:26:17.183Z"
+    },
+    "dsh-turn-delete": {
+      "version": "0.1.0",
+      "publisher": "云幻天",
+      "certifiedAt": "2026-11-23T00:26:17.183Z"
+    },
+    "dsh-union-workspace": {
+      "version": "0.6.2",
+      "publisher": "云幻天",
+      "certifiedAt": "2026-11-23T00:26:17.183Z"
+    },
+    "dsh-usage": {
+      "version": "0.2.5",
+      "publisher": "云幻天",
+      "certifiedAt": "2026-11-23T00:26:17.183Z"
+    },
+    "dsh-usage-stats": {
+      "version": "0.1.16",
+      "publisher": "云幻天",
+      "certifiedAt": "2026-11-23T00:26:17.183Z"
+    },
+    "dsh-video-lens": {
+      "version": "0.3.2",
+      "publisher": "云幻天",
+      "certifiedAt": "2026-11-23T00:26:17.183Z"
+    },
+    "dsh-web-plugin-manager": {
+      "version": "0.6.3",
+      "publisher": "云幻天",
+      "certifiedAt": "2026-11-23T00:26:17.183Z"
+    },
+    "dsh-xiaomi-tts": {
+      "version": "5.6.1",
+      "publisher": "云幻天",
+      "certifiedAt": "2026-11-23T00:26:17.183Z"
+    },
+    "jacky-creator": {
+      "version": "0.1.0-beta.9",
+      "publisher": "云幻天",
+      "certifiedAt": "2026-11-23T00:26:17.183Z"
+    },
+    "relay-dsh-plugin-claude": {
+      "version": "0.2.4",
+      "publisher": "云幻天",
+      "certifiedAt": "2026-11-23T00:26:17.183Z"
+    },
+    "relay-dsh-plugin-codex": {
+      "version": "0.2.4",
+      "publisher": "云幻天",
+      "certifiedAt": "2026-11-23T00:26:17.183Z"
+    },
+    "weshop-dsh-plugin": {
+      "version": "1.0.2",
+      "publisher": "云幻天",
+      "certifiedAt": "2026-11-23T00:26:17.183Z"
     }
   }
 }
