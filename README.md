@@ -14,13 +14,13 @@ DSH 插件商店（[dsh-plugin-hub](https://github.com/yunhuantian/dsh-plugin-hu
 
 | 路径 | 类型 | 条数 | 说明 |
 |---|---|---|---|
-| `plugin-table.dpmidx` | 列表（kind=0） | 243 | 精选插件表：热度、用量、新颖、活跃四维打分 |
+| `plugin-table.dpmidx` | 列表（kind=0） | 343 | 精选插件表：热度、用量、新颖、活跃四维打分 |
 | `modpack-creator.dpmidx` | 整合包（kind=1） | 11 | 读写与创作 |
 | `modpack-builder.dpmidx` | 整合包（kind=1） | 14 | 开发与调试 |
 | `modpack-daily.dpmidx` | 整合包（kind=1） | 13 | 日常增强 |
 | `sources.json` | 入口清单 | — | 一次列出上面全部资源，商店按它批量注册 |
-| `market-index.json` | 官方格式 1 | 243 | 给 DSH 内置「插件 → 发现」页的索引，**只收认证通过的条目** |
-| `certified.json` | 认证记录 | 243 | 从商店数据库导出的认证快照（包名 + 认证版本 + 认证人） |
+| `market-index.json` | 官方格式 1 | 343 | 给 DSH 内置「插件 → 发现」页的索引，**只收认证通过的条目** |
+| `certified.json` | 认证记录 | 343 | 从商店数据库导出的认证快照（包名 + 认证版本 + 认证人） |
 | `entries/*.json` | 构建输入 | — | 可编辑的源数据；改完跑一下脚本就得到 `.dpmidx` |
 | `verification.json` | 校验结果 | — | 整合包成员的安装可用性验证记录 |
 | `*.json` / `*.md`（根目录） | 可读报告 | — | 统计与分类，给人看的，商店不读 |
@@ -74,7 +74,7 @@ node scripts/build-official-market-index.mjs
   "version": 1,
   "updatedAt": "2026-10-26",
   "sources": [
-    { "kind": 0, "name": "插件表", "file": "plugin-table.dpmidx", "entries": 243 },
+    { "kind": 0, "name": "插件表", "file": "plugin-table.dpmidx", "entries": 343 },
     { "kind": 1, "name": "读写与创作", "file": "modpack-creator.dpmidx", "entries": 11 }
   ]
 }

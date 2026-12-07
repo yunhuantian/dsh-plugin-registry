@@ -122,7 +122,10 @@ const now = Date.now();
 
 /** 编辑黑名单：越狱/绕过安全机制类插件不做认证背书。 */
 const BLOCKLIST = new Set([
-  'dsh-purge', // 「破甲」类：绕过模型安全机制，不予认证
+  'dsh-purge',            // 「破甲」类：绕过模型安全机制，不予认证
+  'fujiang-armor',        // 富江破甲：同上
+  '@xqpsec/dsh-jailbreak',// LLM 红队越狱请求变换内核
+  'dsh-qwen-studio',      // 适配 purge 的 NSFW 内容创作
 ]);
 
 function scoreOf(row, hit) {
